@@ -394,7 +394,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "RedCube:MP_Wurth_WP-PFICFA_786201136"
+		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-PFICFA_786201136"
 			(at 276.86 29.21 0)
 			(effects
 				(font

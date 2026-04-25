@@ -2563,7 +2563,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "TUPA_Inverter_GateDriver:SOIC127P1150X331-8N"
+		(property "Footprint" "Inverter_Footprints:SOIC127P1150X331-8N"
 			(at 139.7 144.78 0)
 			(effects
 				(font
@@ -4208,7 +4208,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "TUPA_Inverter_GateDriver:LDK320ADU30R"
+		(property "Footprint" "Inverter_Footprints:LDK320ADU30R"
 			(at 45.72 55.88 0)
 			(effects
 				(font

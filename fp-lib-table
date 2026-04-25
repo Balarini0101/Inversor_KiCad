@@ -1,5 +1,5 @@
 (fp_lib_table
   (version 7)
-  (lib (name "TUPA_Inverter_GateDriver")(type "KiCad")(uri "C:/Users/Public/Documents/Altium/TUPA_Inverter_GateDriver/Inverter_Footprints.pretty/")(options "")(descr ""))
-  (lib (name "RedCube")(type "KiCad")(uri "D:/DESKTOP/ul_786201136/KiCad/footprints/REDCUBE_THT_Wurth.pretty")(options "")(descr ""))
+  (lib (name "Inverter_Footprints")(type "KiCad")(uri "${KIPRJMOD}/Inverter_Footprints.pretty")(options "")(descr ""))
+  (lib (name "REDCUBE_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/REDCUBE_THT_Wurth.pretty")(options "")(descr ""))
 )
