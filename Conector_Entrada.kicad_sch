@@ -5,289 +5,6 @@
 	(uuid "d9d00919-a1cf-46fa-b9d6-588c62275247")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Altium Content Vault:U_Conector_Entrada_0_5bcf9b9f640e542cf0359d10258e979_Altium Content Vault"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "FUSE BOARD MNT 2A 125VAC/VDC SMD"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "*FP-0451-MFG*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "U_Conector_Entrada_0_5bcf9b9f640e542cf0359d10258e979_Altium Content Vault_1_0"
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 4.318 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 5.842 0)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 6.604 0) (xy 8.382 3.81) (xy 9.398 -3.81) (xy 11.176 0)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 11.938 0)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 0) (xy 13.462 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 0 180)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Altium Content Vault:U_Conector_Entrada_0_DIOD-D-A1K2-2_Altium Content Vault"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Surface Mount Glass Passivated Rectifier, 1000V, 1 A, -65 to 125 degC, 2-Pin SMA Package, RoHS, Tape and Reel"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "*DIOD-S1M-13-F-SMA-2_V*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "U_Conector_Entrada_0_DIOD-D-A1K2-2_Altium Content Vault_1_0"
-				(polyline
-					(pts
-						(xy 0 -5.08) (xy 2.54 -2.54) (xy 0 0) (xy 0 -5.08)
-					)
-					(stroke
-						(width -0.0001)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 2.54 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 5.08)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 5.08)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Altium Content Vault:U_Conector_Entrada_0_Header_Male_1R_02P_Altium Content Vault"
 			(pin_names
 				(hide yes)
@@ -1275,23 +992,26 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Conector_Entrada_1_WE-TVSP_Unidirectional_Altium Content Vault"
-			(pin_names
+		(symbol "Device:FerriteBead"
+			(pin_numbers
 				(hide yes)
+			)
+			(pin_names
+				(offset 0)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" ""
-				(at 0 0 0)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "FerriteBead"
+				(at 3.81 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1299,6 +1019,15 @@
 				)
 			)
 			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1307,7 +1036,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Description" "Ferrite bead"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1316,7 +1045,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "WE-TVSP Power TVS Diode"
+			(property "ki_keywords" "L ferrite bead inductor filter"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1325,7 +1054,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "*WE-TVSP_DO-214AC_Unidirectional*"
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1334,14 +1063,14 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Conector_Entrada_1_WE-TVSP_Unidirectional_Altium Content Vault_1_0"
+			(symbol "FerriteBead_0_1"
 				(polyline
 					(pts
-						(xy -2.54 8.636) (xy -1.524 7.62) (xy 1.524 7.62) (xy 2.54 6.604)
+						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
 					)
 					(stroke
 						(width 0)
-						(type solid)
+						(type default)
 					)
 					(fill
 						(type none)
@@ -1349,20 +1078,34 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 5.08) (xy 0 7.62) (xy 2.54 5.08) (xy -2.54 5.08)
+						(xy 0 1.27) (xy 0 1.2954)
 					)
 					(stroke
-						(width -0.0001)
-						(type solid)
+						(width 0)
+						(type default)
 					)
 					(fill
-						(type outline)
+						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.2192)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
 				(pin passive line
-					(at 0 12.7 270)
-					(length 5.08)
-					(name "K"
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1378,9 +1121,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 0 90)
-					(length 5.08)
-					(name "A"
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1486,111 +1229,6 @@
 					(length 0)
 					(hide yes)
 					(name "+3.3V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Inv_Pot-altium-import:5V_GLV_BAR"
-			(power)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "5V_GLV"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "O símbolo de energia cria um rótulo global com o nome '5V_GLV'"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "5V_GLV_BAR_0_0"
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy 1.27 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "5V_GLV"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1854,10 +1492,180 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "L4931CDT33-TR:L4931CDT33-TR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "IC"
+				(at 26.67 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "L4931CDT33-TR"
+				(at 26.67 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "L4931CDT33TR"
+				(at 26.67 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/L4931CDT33-TR.pdf"
+				(at 26.67 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Very low drop voltage regulators with inhibit"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "2.63"
+				(at 26.67 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "511-L4931CDT33-TR"
+				(at 26.67 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=511-L4931CDT33-TR"
+				(at 26.67 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "STMicroelectronics"
+				(at 26.67 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "L4931CDT33-TR"
+				(at 26.67 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "L4931CDT33-TR_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 25.4 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "INPUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "OUTPUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 0 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
-		(start 110.49 118.5672)
-		(end 24.13 174.4472)
+		(start 24.13 118.5672)
+		(end 110.49 174.4472)
 		(stroke
 			(width 0.0254)
 			(type solid)
@@ -1959,7 +1767,7 @@
 		)
 		(uuid f7b7cf10-365a-49fb-ac3d-0c4513ea5800)
 	)
-	(text "12V PROTECTION"
+	(text "5V_to_3v3\n"
 		(exclude_from_sim no)
 		(at 67.31 120.65 0)
 		(effects
@@ -1971,7 +1779,7 @@
 	)
 	(text "TERMISTOR CONNETION"
 		(exclude_from_sim no)
-		(at 52.07 85.09 0)
+		(at 67.564 85.852 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2044,28 +1852,46 @@
 		(uuid "fb3aec45-41e3-4765-ad30-b306a9f9baa1")
 	)
 	(junction
-		(at 67.31 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ce24a74-1285-4f74-8be3-d94a32293ad2")
-	)
-	(junction
 		(at 143.51 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a1ca11a-f9b8-4cff-b38e-a7145a8b2a35")
 	)
 	(junction
-		(at 67.31 143.51)
+		(at 87.63 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "78191ec3-749d-445a-a223-284d1a9b6915")
+		(uuid "3e4ba2b1-961b-4b83-902d-bd52f9f252bd")
 	)
 	(junction
 		(at 143.51 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8071c71-cc76-45d9-8bea-4c9499ff04d0")
+	)
+	(junction
+		(at 41.91 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad3386ba-201b-4f14-997b-b641be30d083")
+	)
+	(junction
+		(at 52.07 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae5c42d4-f3c4-4fe9-8d1e-f6012c866633")
+	)
+	(junction
+		(at 87.63 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb506ac8-513c-45fe-ba62-2257b1d0b21b")
+	)
+	(junction
+		(at 93.98 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be7c724c-962c-4b4b-972a-724a3613428f")
 	)
 	(junction
 		(at 88.9 49.53)
@@ -2088,16 +1914,6 @@
 			(type default)
 		)
 		(uuid "07996d20-bfd1-46f8-a092-a3d87be87161")
-	)
-	(wire
-		(pts
-			(xy 67.31 158.75) (xy 67.31 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e731c13-3b81-405b-b71c-123629975e63")
 	)
 	(wire
 		(pts
@@ -2141,13 +1957,13 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 143.51) (xy 31.75 143.51)
+			(xy 93.98 49.53) (xy 97.79 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "27dce90a-956f-4cdc-b0f7-7137cbdf81fe")
+		(uuid "2e60d49f-18d1-4b96-92a9-ba5891b9c3a8")
 	)
 	(wire
 		(pts
@@ -2161,6 +1977,26 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 142.24) (xy 41.91 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36de14e4-c89c-4c83-a639-482875e22299")
+	)
+	(wire
+		(pts
+			(xy 55.88 152.4) (xy 52.07 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c5baccd-ebd2-4a52-9e7d-4282ba150e54")
+	)
+	(wire
+		(pts
 			(xy 143.51 41.91) (xy 151.13 41.91)
 		)
 		(stroke
@@ -2171,23 +2007,33 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 143.51) (xy 67.31 146.05)
+			(xy 87.63 142.24) (xy 87.63 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3edff977-1410-4683-b89a-8bc35e6a75f8")
+		(uuid "40ba9cb5-37a9-42eb-a85b-da23af538f87")
 	)
 	(wire
 		(pts
-			(xy 67.31 143.51) (xy 67.31 138.43)
+			(xy 52.07 140.97) (xy 52.07 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "44a0c856-3898-43a5-89c1-5ccf567515f0")
+		(uuid "440a08c6-8442-4699-99d6-4df69d0c5ea8")
+	)
+	(wire
+		(pts
+			(xy 41.91 151.13) (xy 41.91 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b256a3e-8c4b-4b6c-84c1-28d047f3a2a1")
 	)
 	(wire
 		(pts
@@ -2218,6 +2064,16 @@
 			(type default)
 		)
 		(uuid "5343a57d-faa9-484e-b0fc-2b7d81ef3cef")
+	)
+	(wire
+		(pts
+			(xy 87.63 152.4) (xy 87.63 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "574bfca4-51d8-427b-89cc-2210c01a4a81")
 	)
 	(wire
 		(pts
@@ -2271,6 +2127,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 152.4) (xy 52.07 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7358ed12-4b5e-4dd7-bfe9-d05e88d7534a")
+	)
+	(wire
+		(pts
 			(xy 143.51 113.03) (xy 151.13 113.03)
 		)
 		(stroke
@@ -2278,16 +2144,6 @@
 			(type default)
 		)
 		(uuid "76f9b7e5-533c-40ef-8e89-7fdc74586e01")
-	)
-	(wire
-		(pts
-			(xy 80.01 138.43) (xy 92.71 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7741bb19-0505-45f2-9c3d-d356eecc198f")
 	)
 	(wire
 		(pts
@@ -2301,6 +2157,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 133.35) (xy 41.91 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8adadbb5-cb10-4233-a6c0-a81f74ea20a3")
+	)
+	(wire
+		(pts
 			(xy 80.01 46.99) (xy 88.9 46.99)
 		)
 		(stroke
@@ -2311,23 +2177,33 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 39.37) (xy 97.79 39.37)
+			(xy 80.01 39.37) (xy 93.98 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8ff1966c-c9e7-4d60-9039-af621566bdc5")
+		(uuid "8d8dd6aa-90b4-4fb8-a771-1f7e74d6316f")
 	)
 	(wire
 		(pts
-			(xy 67.31 146.05) (xy 67.31 148.59)
+			(xy 41.91 160.02) (xy 87.63 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "968929bd-3eb1-445e-b580-5ad07c8552dd")
+		(uuid "93d7cbf1-9fb1-402f-ab1c-19cb890cd6dc")
+	)
+	(wire
+		(pts
+			(xy 93.98 39.37) (xy 93.98 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a840cc6-c7d4-40b2-9466-6fc82c86fc22")
 	)
 	(wire
 		(pts
@@ -2351,7 +2227,17 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 49.53) (xy 97.79 49.53)
+			(xy 52.07 144.78) (xy 57.15 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3c7afdd-6fc2-4e65-93d0-01f73e72e303")
+	)
+	(wire
+		(pts
+			(xy 88.9 49.53) (xy 93.98 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2371,13 +2257,13 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 39.37) (xy 97.79 36.83)
+			(xy 63.5 152.4) (xy 87.63 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c18a380d-3750-4f18-848f-9773df6fc70a")
+		(uuid "bccef1fa-94cb-4e1e-a7f3-5ccb33154ee6")
 	)
 	(wire
 		(pts
@@ -2461,6 +2347,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 142.24) (xy 57.15 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9c2b228-4bca-4465-830b-05f469fe589a")
+	)
+	(wire
+		(pts
 			(xy 59.69 41.91) (xy 46.99 41.91)
 		)
 		(stroke
@@ -2468,16 +2364,6 @@
 			(type default)
 		)
 		(uuid "ec5b1466-125d-44cc-a309-00848543badd")
-	)
-	(wire
-		(pts
-			(xy 62.23 143.51) (xy 67.31 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef3bb9e0-a83c-4585-8d4f-9d80b6bf7ae1")
 	)
 	(wire
 		(pts
@@ -2491,13 +2377,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 138.43) (xy 92.71 133.35)
+			(xy 87.63 160.02) (xy 87.63 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb99c8c3-e6a8-49b1-9669-1e1aca031bdc")
+		(uuid "f5f98822-5aff-48e5-ae7b-b19802a93fe2")
 	)
 	(label "STGAP_ENR"
 		(at 46.99 46.99 0)
@@ -2538,26 +2424,6 @@
 			(justify left bottom)
 		)
 		(uuid "37fe6f1d-55c4-4bdf-9b86-4473e7cf9d7a")
-	)
-	(label "5V_RAW"
-		(at 31.75 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3c0a8ffa-5715-4a5d-abad-97a288b1b9c9")
-	)
-	(label "5V_RAW"
-		(at 46.99 39.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3e4046bf-beca-4c9e-8f90-e6b7f613d8f4")
 	)
 	(label "PWM_LR"
 		(at 46.99 44.45 0)
@@ -3024,286 +2890,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Conector_Entrada_1_WE-TVSP_Unidirectional_Altium Content Vault")
-		(at 67.31 158.75 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1a1423be-0440-4c05-8d87-391a7974393a")
-		(property "Reference" "D1"
-			(at 69.85 151.13 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "824500261"
-			(at 71.12 152.4 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 67.31 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "WE-TVSP Power TVS Diode"
-			(at 67.31 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGING" "Cut Tape"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REVERSE STANDOFF VOLTAGE" "26V"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PEAK PULSE CURRENT" "9.5A"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "POLARITY" "Unidirectional"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LEAKAGE CURRENT" "1µA"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "POWER LINE PROTECTION" "No"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-65°C"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "NUMBER OF PINS" "2"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX BREAKDOWN VOLTAGE" "30.4V"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "2.67mm"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PEAK PULSE POWER" "400W"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "150°C"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CLAMPING VOLTAGE" "42.1V"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPOSITION" "Zener"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "BREAKDOWN VOLTAGE" "30.4V"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "2.25mm"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "NUMBER OF UNIDIRECTIONAL CHANNELS" "1"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "4.24mm"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN BREAKDOWN VOLTAGE" "30.4V"
-			(at 64.516 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "2b72fb60-7d5b-4849-a93a-7419592baf59")
-		)
-		(pin "1"
-			(uuid "44b0a80b-6af9-4c85-a099-1b468c46d7a1")
-		)
-		(instances
-			(project "Inv_Pot"
-				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Altium Content Vault:U_Conector_Entrada_1_Capacitor_Non-Polarized_Altium Content Vault")
 		(at 143.51 92.71 0)
 		(unit 1)
@@ -3753,6 +3339,253 @@
 		)
 	)
 	(symbol
+		(lib_id "L4931CDT33-TR:L4931CDT33-TR")
+		(at 57.15 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "651dfd1c-b057-45e3-9f44-b40ca4aec455")
+		(property "Reference" "IC2"
+			(at 72.39 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L4931CDT33-TR"
+			(at 72.39 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inverter_Footprints:L4931CDT33TR"
+			(at 83.82 237.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/L4931CDT33-TR.pdf"
+			(at 83.82 337.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Very low drop voltage regulators with inhibit"
+			(at 57.15 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "2.63"
+			(at 83.82 537.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "511-L4931CDT33-TR"
+			(at 83.82 637.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=511-L4931CDT33-TR"
+			(at 83.82 737.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "STMicroelectronics"
+			(at 83.82 837.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "L4931CDT33-TR"
+			(at 83.82 937.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "19096910-8814-4828-b022-0bad5976bd63")
+		)
+		(pin "2"
+			(uuid "f130b002-4ddc-48c8-800b-8d1355aec866")
+		)
+		(pin "1"
+			(uuid "c9807b77-1d5c-4cfc-8bbb-55460e46b494")
+		)
+		(instances
+			(project ""
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
+					(reference "IC2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Inv_Pot-altium-import:+3.3V_BAR")
+		(at 52.07 133.35 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6538b2b4-0005-4182-bd5f-f297c90f35af")
+		(property "Reference" "#PWR064"
+			(at 52.07 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 50.546 129.286 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "2192afa5-4a1d-4b27-82aa-06b914e366c6")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Inv_Pot-altium-import:GND_GLV_POWER_GROUND")
+		(at 87.63 161.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6d5a6938-836d-4128-a84c-952a8159a8d4")
+		(property "Reference" "#PWR013"
+			(at 87.63 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND_GLV"
+			(at 87.63 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "118f4fea-3e51-428f-af7f-bed6c3f7c0d0")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Altium Content Vault:U_Conector_Entrada_0_Header_Male_1R_02P_Altium Content Vault")
 		(at 62.23 100.33 0)
 		(unit 1)
@@ -4092,6 +3925,68 @@
 		)
 	)
 	(symbol
+		(lib_id "Inv_Pot-altium-import:+3.3V_BAR")
+		(at 41.91 133.35 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "773e2133-8cf8-46f6-aefc-900f461cf4fd")
+		(property "Reference" "#PWR012"
+			(at 41.91 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "5V_GLV"
+			(at 40.386 129.286 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 41.91 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "5a54f80e-a7e7-4220-91f2-15d486dbc418")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Inv_Pot-altium-import:GND_REF_SIGNAL_GROUND")
 		(at 143.51 130.81 0)
 		(unit 1)
@@ -4148,490 +4043,6 @@
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Altium Content Vault:U_Conector_Entrada_0_5bcf9b9f640e542cf0359d10258e979_Altium Content Vault")
-		(at 44.45 143.51 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "92e108ce-e877-4e8e-9a86-275873881705")
-		(property "Reference" "F1"
-			(at 48.514 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "0451002.MRL"
-			(at 48.514 150.114 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 44.45 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 44.45 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Fuse_"
-			(at 44.45 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MAX FUSE DC VOLTAGE" "125V"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "0,75A"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DEVICE CLASS L2" "Fuses"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TEMPERATURE RANGE HIGH" "+125°C"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CATEGORY" "Fuse"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "Littelfuse"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2URL" "https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_451_453_datasheet.pdf.pdf"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "AUTOMOTIVE" "No"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TEMPERATURE RANGE LOW" "-55°C"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "VOLTAGE RATING" "125V"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TEMPERATURE" "-55°C to +125°C"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DEVICE CLASS L3" "unset"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "2.94mm"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LEAD FREE" "Yes"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "RESISTANCE" "0.0367Ω"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "FUSE INTERRUPT AC CURRENT" "0,75A"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX FUSE AC VOLTAGE" "125V"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "FUSE INTERRUPT DC CURRENT" "0,75A"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "TRUE"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "FUSE CURRENT" "2A"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIGIKEY DESCRIPTION" "FUSE BOARD MNT 2A 125VAC/VDC SMD"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DEVICE CLASS L1" "Circuit Protection"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OCTOPART" "https://octopart.com/0451002.mrl-littelfuse-566376"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUSER DESCRIPTION" "Surface Mount Fuses 125V 2A"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGE" "0451"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "FUSE I2T" "0.53A2Sec"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "0451002.MRL"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "FUSE BLOW SPEED" "Fast"
-			(at 43.942 139.446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a7e07170-0427-49ae-ab52-dd5b856bcfd0")
-		)
-		(pin "2"
-			(uuid "b9b98cfd-b59c-45ab-9e80-cde2fb432f2c")
-		)
-		(instances
-			(project "Inv_Pot"
-				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
-					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Inv_Pot-altium-import:5V_GLV_BAR")
-		(at 92.71 133.35 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "96e31222-e705-4ae3-8ce3-6e055483191b")
-		(property "Reference" "#PWR012"
-			(at 92.71 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "5V_GLV"
-			(at 92.71 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 92.71 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "fa887fba-273f-44f3-b3aa-161460c91dda")
-		)
-		(instances
-			(project "Inv_Pot"
-				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Inv_Pot-altium-import:+3.3V_BAR")
-		(at 97.79 36.83 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a00698e0-c1ba-44e6-8344-954a5c4b09ff")
-		(property "Reference" "#PWR013"
-			(at 97.79 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 97.79 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 97.79 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "cdf8c00f-1460-4ef8-ac8c-effc31938dc8")
-		)
-		(instances
-			(project "Inv_Pot"
-				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -4707,16 +4118,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Inv_Pot-altium-import:GND_GLV_POWER_GROUND")
-		(at 67.31 161.29 0)
+		(lib_id "Inv_Pot-altium-import:+3.3V_BAR")
+		(at 46.99 39.37 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b7746226-c814-4a67-afd7-b6210b398c67")
+		(uuid "b730ce0b-51c6-4954-81e9-a001304c13d2")
 		(property "Reference" "#PWR010"
-			(at 67.31 161.29 0)
+			(at 46.99 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4724,8 +4135,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND_GLV"
-			(at 67.31 167.64 0)
+		(property "Value" "5V_GLV"
+			(at 46.228 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4733,7 +4144,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 161.29 0)
+			(at 46.99 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4741,7 +4152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 161.29 0)
+			(at 46.99 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4749,7 +4160,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 67.31 161.29 0)
+			(at 46.99 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4757,7 +4168,7 @@
 			)
 		)
 		(pin ""
-			(uuid "e9cffa48-3df8-4961-9c5f-f05df41eba2f")
+			(uuid "383e1f98-5eda-4651-9147-c32041fa0e56")
 		)
 		(instances
 			(project "Inv_Pot"
@@ -4825,296 +4236,6 @@
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Altium Content Vault:U_Conector_Entrada_0_DIOD-D-A1K2-2_Altium Content Vault")
-		(at 72.39 135.89 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c51443e3-7e45-423e-9891-5f11c6196c07")
-		(property "Reference" "D2"
-			(at 72.136 135.636 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "S1M-13-F"
-			(at 72.136 143.764 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 72.39 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Surface Mount Glass Passivated Rectifier, 1000V, 1 A, -65 to 125 degC, 2-Pin SMA Package, RoHS, Tape and Reel"
-			(at 72.39 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MAXIMUM REVERSE CURRENT IR (UA)" "5"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAXIMUM PEAK FORWARD SURGE CURRENT IFSM (A)" "30"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAXIMUM AVERAGE RECTIFIED CURRENT IO (A)" "1"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1URL" "http://www.diodes.com/"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OPERATING TEMPERATURE RANGE" "-65 to 150 degC"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK3URL" "http://diodes.com/datasheets/ds16003.pdf"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK3DESCRIPTION" "Package Specification"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGEDESCRIPTION" "2-Pin SMD, Body 4.3 x 2.605 mm, Height 2.3 mm"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNTING TECHNOLOGY" "Surface Mount"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1DESCRIPTION" "Manufacturer URL"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PEAK REPETITIVE REVERSE VOLTAGE VRRM (V)" "1000"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOTAL CAPACITANCE CT (PF)" "10"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGEREFERENCE" "S1M-13-F-SMA-2"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2URL" "http://diodes.com/datasheets/ds16003.pdf"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "FORWARD VOLTAGE DROP VF (V)" "1.1"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "TRUE"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DATASHEETVERSION" "Rev. 22 - 2"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKING" "Tape and Reel"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "Diodes Inc"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGEVERSION" "Rev. 22 - 2"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" "S1M-13-F"
-			(at 66.802 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "013df7e9-7432-4b2c-9fe8-4f38fd056982")
-		)
-		(pin "2"
-			(uuid "914fe9a1-b698-4f73-ab08-29b835759393")
-		)
-		(instances
-			(project "Inv_Pot"
-				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5370,6 +4491,255 @@
 		)
 	)
 	(symbol
+		(lib_id "Altium Content Vault:U_Conector_Entrada_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(at 41.91 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4003537-34cf-4910-915d-c56e895abf9f")
+		(property "Reference" "C33"
+			(at 39.37 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "885012207080"
+			(at 44.45 147.32 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 41.91 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Cap Ceramic 100pF 50V X7R 10% Pad SMD 0805 125C T/R"
+			(at 41.91 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "VOLTAGE RATING (DC)" "50V"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CASE/PACKAGE" "0805"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "THICKNESS" "889µm"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ROHS" "Compliant"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "HEIGHT" "800µm"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MAX OPERATING TEMPERATURE" "125°C"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "TOLERANCE" "10%"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "WIDTH" "1.25mm"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MOUNT" "Surface Mount"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "LENGTH" "2mm"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "PACKAGING" "Cut Tape"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CASE CODE (IMPERIAL)" "0805"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CAPACITANCE" "100nF"
+			(at 45.974 150.876 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "DIELECTRIC" "X7R"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "INSULATION RESISTANCE" "10GΩ"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "VOLTAGE RATING" "50V"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MIN OPERATING TEMPERATURE" "-55°C"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CASE CODE (METRIC)" "2012"
+			(at 39.624 143.002 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "61747315-d073-4413-916e-a58623132335")
+		)
+		(pin "1"
+			(uuid "e4095c9c-607b-412e-8fc8-0c976e56df8c")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Inv_Pot-altium-import:GND_GLV_POWER_GROUND")
 		(at 85.09 57.15 0)
 		(unit 1)
@@ -5432,6 +4802,255 @@
 		)
 	)
 	(symbol
+		(lib_id "Altium Content Vault:U_Conector_Entrada_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(at 63.5 152.4 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e6ad49bd-bfcb-43d0-b79c-34a870660433")
+		(property "Reference" "C34"
+			(at 61.468 148.844 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "885012207080"
+			(at 59.69 149.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify top)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 63.5 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Cap Ceramic 100pF 50V X7R 10% Pad SMD 0805 125C T/R"
+			(at 63.5 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "VOLTAGE RATING (DC)" "50V"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CASE/PACKAGE" "0805"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "THICKNESS" "889µm"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "ROHS" "Compliant"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "HEIGHT" "800µm"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MAX OPERATING TEMPERATURE" "125°C"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "TOLERANCE" "10%"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "WIDTH" "1.25mm"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MOUNT" "Surface Mount"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "LENGTH" "2mm"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "PACKAGING" "Cut Tape"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CASE CODE (IMPERIAL)" "0805"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CAPACITANCE" "2.2µf"
+			(at 62.992 154.686 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "DIELECTRIC" "X7R"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "INSULATION RESISTANCE" "10GΩ"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "VOLTAGE RATING" "50V"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "MIN OPERATING TEMPERATURE" "-55°C"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CASE CODE (METRIC)" "2012"
+			(at 55.372 154.686 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3b2d7aaa-cd0d-4a28-8b5e-a9fe5f6d131d")
+		)
+		(pin "1"
+			(uuid "9f08d886-f4d4-4560-a591-298adbf02c72")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Inv_Pot-altium-import:GND_REF_SIGNAL_GROUND")
 		(at 143.51 95.25 0)
 		(unit 1)
@@ -5488,6 +5107,76 @@
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:FerriteBead")
+		(at 52.07 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eef8bf08-a1e6-4798-83fe-31fe5ccd2338")
+		(property "Reference" "FB1"
+			(at 55.88 135.8391 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0,2A"
+			(at 55.88 138.3791 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_1206_3216Metric"
+			(at 50.292 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 52.07 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ferrite bead"
+			(at 52.07 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3429e0f8-7f13-4b6a-8caa-f36a8513ecc6")
+		)
+		(pin "2"
+			(uuid "e7325ac6-f553-45ef-8231-1b13a5bfb337")
+		)
+		(instances
+			(project ""
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/49de9e82-04a2-47d5-bae3-61380df21f6c"
+					(reference "FB1")
 					(unit 1)
 				)
 			)

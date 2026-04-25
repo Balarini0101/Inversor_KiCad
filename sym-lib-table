@@ -1,5 +1,6 @@
 (sym_lib_table
   (version 7)
-  (lib (name "Inverter_Symbols")(type "Altium")(uri "C:/Users/ADM/Documents/Altium/Inv_Pot/Inverter_Symbols.SchLib")(options "")(descr ""))
+  (lib (name "Inverter_Symbols")(type "KiCad")(uri "C:/Users/ADM/Documents/Altium/Inv_Pot/Inverter_Symbols.SchLib")(options "")(descr ""))
   (lib (name "Inv_Pot-altium-import")(type "KiCad")(uri "${KIPRJMOD}/Inv_Pot-altium-import.kicad_sym")(options "")(descr ""))
+  (lib (name "L4931CDT33-TR")(type "KiCad")(uri "${KIPRJMOD}/Simbolos/L4931CDT33-TR.kicad_sym")(options "")(descr ""))
 )
