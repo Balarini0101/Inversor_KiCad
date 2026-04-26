@@ -1712,9 +1712,9 @@
 	(footprint "Inverter_Footprints:STGAP2SICDTR"
 		(layer "F.Cu")
 		(uuid "0bbcb4cd-5e0a-4fe2-baab-29fb1b795f2d")
-		(at 114.7025 62.225)
+		(at 102.3 54.7 -90)
 		(property "Reference" "U3"
-			(at 0 -6.25 0)
+			(at 0 -6.25 90)
 			(layer "F.SilkS")
 			(uuid "1a7b414b-39ea-4070-9ca2-90aa8d2906d2")
 			(effects
@@ -1725,7 +1725,7 @@
 			)
 		)
 		(property "Value" "STGAP2SICDTR"
-			(at 0 6.85 0)
+			(at 0 6.85 90)
 			(layer "F.Fab")
 			(uuid "2741ea29-b714-4f05-82df-f109b3c90c7f")
 			(effects
@@ -1736,7 +1736,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "951d07d2-87b0-41c2-9565-06aec5088eae")
@@ -1748,7 +1748,7 @@
 			)
 		)
 		(property "Description" "GALVANICALLY ISOLATED 4 A DUAL G"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "583f6485-413c-4388-9fae-0bb6bb414586")
@@ -1764,14 +1764,14 @@
 		(sheetname "/U_Chaveamento/")
 		(sheetfile "Chaveamento.kicad_sch")
 		(fp_line
-			(start -7.7 -3.75)
-			(end 7.7 -3.75)
+			(start -7.7 3.75)
+			(end 7.7 3.75)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "e13e3898-f447-4d5a-b9ce-cc127264aafc")
+			(uuid "1ca17f80-5ff5-4728-b26d-277cdee5bc42")
 		)
 		(fp_line
 			(start -7.7 3.75)
@@ -1784,16 +1784,6 @@
 			(uuid "46d835f1-8d17-4a1d-b6a7-5517681aca35")
 		)
 		(fp_line
-			(start -7.7 3.75)
-			(end 7.7 3.75)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1ca17f80-5ff5-4728-b26d-277cdee5bc42")
-		)
-		(fp_line
 			(start 7.7 3.75)
 			(end 7.7 -3.75)
 			(stroke
@@ -1803,16 +1793,15 @@
 			(layer "F.SilkS")
 			(uuid "92738372-1db8-49cb-b7cc-76017684da1a")
 		)
-		(fp_arc
-			(start -6.8 6)
-			(mid -6.75 6.05)
-			(end -6.8 6.1)
+		(fp_line
+			(start -7.7 -3.75)
+			(end 7.7 -3.75)
 			(stroke
-				(width 0.1)
+				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "e40dcbbc-80aa-42b1-9756-56cac62ab7c7")
+			(uuid "e13e3898-f447-4d5a-b9ce-cc127264aafc")
 		)
 		(fp_arc
 			(start -6.8 6.1)
@@ -1825,25 +1814,16 @@
 			(layer "F.SilkS")
 			(uuid "cac80212-ca15-4a62-b37e-1f597a6178ff")
 		)
-		(fp_line
-			(start -8.7 -6.55)
-			(end 8.7 -6.55)
+		(fp_arc
+			(start -6.8 6)
+			(mid -6.75 6.05)
+			(end -6.8 6.1)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "Eco2.User")
-			(uuid "206b6dd7-fee9-4c72-9048-a3bb63dd629f")
-		)
-		(fp_line
-			(start -8.7 6.55)
-			(end -8.7 -6.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "Eco2.User")
-			(uuid "ffd75b6f-cbf2-4d07-a745-a4ddd80ae1c0")
+			(layer "F.SilkS")
+			(uuid "e40dcbbc-80aa-42b1-9756-56cac62ab7c7")
 		)
 		(fp_line
 			(start -8.7 6.55)
@@ -1856,6 +1836,16 @@
 			(uuid "beaaf299-89a0-4ae2-b3b6-aeae072257ab")
 		)
 		(fp_line
+			(start -8.7 6.55)
+			(end -8.7 -6.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco2.User")
+			(uuid "ffd75b6f-cbf2-4d07-a745-a4ddd80ae1c0")
+		)
+		(fp_line
 			(start 8.7 6.55)
 			(end 8.7 -6.55)
 			(stroke
@@ -1866,24 +1856,14 @@
 			(uuid "681f8d53-0404-453d-b5ab-84d70226c291")
 		)
 		(fp_line
-			(start -7.7 -3.75)
-			(end 7.7 -3.75)
+			(start -8.7 -6.55)
+			(end 8.7 -6.55)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "e16832a5-559d-4366-afd8-7621d0f8a06b")
-		)
-		(fp_line
-			(start -7.7 3.75)
-			(end -7.7 -3.75)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "1dfc67ca-ef22-482c-a143-3223c15fa3c4")
+			(layer "Eco2.User")
+			(uuid "206b6dd7-fee9-4c72-9048-a3bb63dd629f")
 		)
 		(fp_line
 			(start -7.7 3.75)
@@ -1896,6 +1876,16 @@
 			(uuid "3f99eb45-bd83-46a5-bb70-95461c70e42b")
 		)
 		(fp_line
+			(start -7.7 3.75)
+			(end -7.7 -3.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "1dfc67ca-ef22-482c-a143-3223c15fa3c4")
+		)
+		(fp_line
 			(start 7.7 3.75)
 			(end 7.7 -3.75)
 			(stroke
@@ -1905,8 +1895,18 @@
 			(layer "B.Fab")
 			(uuid "7fa72874-2024-4458-b74b-cfc70fbecb1a")
 		)
+		(fp_line
+			(start -7.7 -3.75)
+			(end 7.7 -3.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "e16832a5-559d-4366-afd8-7621d0f8a06b")
+		)
 		(pad "1" smd rect
-			(at -6.8 4.8 90)
+			(at -6.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 68 "unconnected-(U3-NC-Pad1)")
@@ -1915,7 +1915,7 @@
 			(uuid "0308ffb4-727c-4d09-9202-115ac77e092f")
 		)
 		(pad "2" smd rect
-			(at -6 4.8 90)
+			(at -6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 72 "unconnected-(U3-NC-Pad2)")
@@ -1924,7 +1924,7 @@
 			(uuid "3c4d052a-b1f4-4021-9785-1bad5103f7b4")
 		)
 		(pad "3" smd rect
-			(at -5.2 4.8 90)
+			(at -5.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 79 "unconnected-(U3-NC-Pad3)")
@@ -1933,7 +1933,7 @@
 			(uuid "c8d3ee65-c4c7-4af6-b248-c5980b1efe04")
 		)
 		(pad "4" smd rect
-			(at -4.4 4.8 90)
+			(at -4.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 77 "unconnected-(U3-NC-Pad4)")
@@ -1942,7 +1942,7 @@
 			(uuid "8e2948a1-c249-402e-83ec-6e0c4029aaa8")
 		)
 		(pad "5" smd rect
-			(at -3.6 4.8 90)
+			(at -3.6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 74 "unconnected-(U3-NC-Pad5)")
@@ -1951,7 +1951,7 @@
 			(uuid "55f31aae-9b1f-41fb-a44c-880033a106e9")
 		)
 		(pad "6" smd rect
-			(at -2.8 4.8 90)
+			(at -2.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 17 "+3.3V")
@@ -1960,7 +1960,7 @@
 			(uuid "28ea01f5-bb09-4895-9466-45835d32590d")
 		)
 		(pad "7" smd rect
-			(at -2 4.8 90)
+			(at -2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 7 "/PWM_H")
@@ -1969,7 +1969,7 @@
 			(uuid "c25fd9fc-1a17-465a-b119-7268f1db1d13")
 		)
 		(pad "8" smd rect
-			(at -1.2 4.8 90)
+			(at -1.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 8 "/PWM_L")
@@ -1978,7 +1978,7 @@
 			(uuid "bea8dbaa-80a2-46e9-b3a0-228935e3b345")
 		)
 		(pad "9" smd rect
-			(at -0.4 4.8 90)
+			(at -0.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 9 "/STGAP_EN")
@@ -1987,7 +1987,7 @@
 			(uuid "79ca7292-caa6-4a23-a764-4290cea15780")
 		)
 		(pad "10" smd rect
-			(at 0.4 4.8 90)
+			(at 0.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 5 "GND_REF")
@@ -1996,7 +1996,7 @@
 			(uuid "bb7a43da-5276-419f-a326-389ae8517ecc")
 		)
 		(pad "11" smd rect
-			(at 1.2 4.8 90)
+			(at 1.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 73 "unconnected-(U3-iLOCK-Pad11)")
@@ -2005,7 +2005,7 @@
 			(uuid "51110bf4-e857-4418-bd96-abbb21042a87")
 		)
 		(pad "12" smd rect
-			(at 2 4.8 90)
+			(at 2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 83 "unconnected-(U3-NC-Pad12)")
@@ -2014,7 +2014,7 @@
 			(uuid "f341157a-647f-4fd7-b6e1-e59f8f76b8ab")
 		)
 		(pad "13" smd rect
-			(at 2.8 4.8 90)
+			(at 2.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 5 "GND_REF")
@@ -2023,7 +2023,7 @@
 			(uuid "e86250b7-9606-4ce0-8a8c-e54c77b97d5a")
 		)
 		(pad "14" smd rect
-			(at 3.6 4.8 90)
+			(at 3.6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 75 "unconnected-(U3-NC-Pad14)")
@@ -2032,7 +2032,7 @@
 			(uuid "6c5909f4-be79-437f-99cf-bba7de6b9764")
 		)
 		(pad "15" smd rect
-			(at 4.4 4.8 90)
+			(at 4.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 78 "unconnected-(U3-NC-Pad15)")
@@ -2041,7 +2041,7 @@
 			(uuid "9c45ba76-8d2c-4e67-a0ba-d9dccbfe618c")
 		)
 		(pad "16" smd rect
-			(at 5.2 4.8 90)
+			(at 5.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 80 "unconnected-(U3-NC-Pad16)")
@@ -2050,7 +2050,7 @@
 			(uuid "e01ac246-c8ca-4ce5-b821-a683171952a9")
 		)
 		(pad "17" smd rect
-			(at 6 4.8 90)
+			(at 6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 76 "unconnected-(U3-NC-Pad17)")
@@ -2059,7 +2059,7 @@
 			(uuid "7c9749f0-257a-49d5-abae-0c1f055ad07b")
 		)
 		(pad "18" smd rect
-			(at 6.8 4.8 90)
+			(at 6.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 81 "unconnected-(U3-NC-Pad18)")
@@ -2068,7 +2068,7 @@
 			(uuid "e3dbab61-f4b3-4a79-ae6b-def4ea57bedd")
 		)
 		(pad "19" smd rect
-			(at 6.8 -4.8 90)
+			(at 6.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 70 "unconnected-(U3-NC-Pad19)")
@@ -2077,7 +2077,7 @@
 			(uuid "328bb4af-d092-4b77-a8ed-ab34adfa8947")
 		)
 		(pad "20" smd rect
-			(at 6 -4.8 90)
+			(at 6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 11 "+18V_LS")
@@ -2086,7 +2086,7 @@
 			(uuid "302065a3-a911-4992-ae7a-77d37900feea")
 		)
 		(pad "21" smd rect
-			(at 5.2 -4.8 90)
+			(at 5.2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 69 "unconnected-(U3-NC-Pad21)")
@@ -2095,7 +2095,7 @@
 			(uuid "138674c3-9ab6-4ec3-a0e2-7c15370244c0")
 		)
 		(pad "22" smd rect
-			(at 4.4 -4.8 90)
+			(at 4.4 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 46 "/U_Chaveamento/GON_L2")
@@ -2104,7 +2104,7 @@
 			(uuid "752af7b4-122b-4072-b68f-1a1696c05236")
 		)
 		(pad "23" smd rect
-			(at 3.6 -4.8 90)
+			(at 3.6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 47 "/U_Chaveamento/GOFF_L2")
@@ -2113,7 +2113,7 @@
 			(uuid "8b23b4e2-4cc4-4523-a7c0-64202636aea0")
 		)
 		(pad "24" smd rect
-			(at 2.8 -4.8 90)
+			(at 2.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 13 "-5V_LS")
@@ -2122,7 +2122,7 @@
 			(uuid "daf22588-35eb-4122-bdbc-9d73074b3531")
 		)
 		(pad "25" smd rect
-			(at 2 -4.8 90)
+			(at 2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 34 "/U_Chaveamento/CLAMP_L2")
@@ -2131,7 +2131,7 @@
 			(uuid "3fc5cd24-6af3-43cb-b578-ca7801dda839")
 		)
 		(pad "30" smd rect
-			(at -2 -4.8 90)
+			(at -2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 15 "+18V_HS")
@@ -2140,7 +2140,7 @@
 			(uuid "93e906dc-cb2b-4673-bd55-b1b3e159845a")
 		)
 		(pad "31" smd rect
-			(at -2.8 -4.8 90)
+			(at -2.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 44 "/U_Chaveamento/GON_H2")
@@ -2149,7 +2149,7 @@
 			(uuid "68f0399e-0cd2-499e-8888-e16eebf58eb3")
 		)
 		(pad "32" smd rect
-			(at -3.6 -4.8 90)
+			(at -3.6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 45 "/U_Chaveamento/GOFF_H2")
@@ -2158,7 +2158,7 @@
 			(uuid "5724e7da-08a9-4b49-ba65-013d465f5741")
 		)
 		(pad "33" smd rect
-			(at -4.4 -4.8 90)
+			(at -4.4 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 33 "/U_Chaveamento/CLAMP_H2")
@@ -2167,7 +2167,7 @@
 			(uuid "72b5c77d-8574-457b-9458-225a4d8dcb96")
 		)
 		(pad "34" smd rect
-			(at -5.2 -4.8 90)
+			(at -5.2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 16 "-5V_HS")
@@ -2176,7 +2176,7 @@
 			(uuid "64f42a5c-c1e6-4c0b-9ce3-0ba16b398637")
 		)
 		(pad "35" smd rect
-			(at -6 -4.8 90)
+			(at -6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 71 "unconnected-(U3-GNDISO_A-Pad35)")
@@ -2185,7 +2185,7 @@
 			(uuid "373e0e91-6259-4f1c-a4cc-b8c4c4cdf8fd")
 		)
 		(pad "36" smd rect
-			(at -6.8 -4.8 90)
+			(at -6.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 82 "unconnected-(U3-NC-Pad36)")
@@ -4170,7 +4170,7 @@
 	(footprint "Inverter_Footprints:SCT015W120G34AG"
 		(layer "F.Cu")
 		(uuid "229b9ed4-b90f-424f-9340-2306b7da444d")
-		(at 126.9525 52.998)
+		(at 133.92 40)
 		(property "Reference" "Q2"
 			(at 4.815 -3.523 0)
 			(layer "F.SilkS")
@@ -5114,7 +5114,7 @@
 	(footprint "REDCUBE_THT_Wurth:MP_Wurth_WP-PFICFA_786201136"
 		(layer "F.Cu")
 		(uuid "31edf5a9-b9c6-4c94-a93c-15f207cf6d09")
-		(at 95.3775 74.55)
+		(at 36.5 72.5)
 		(descr "REDCUBE PRESS-FIT Internal Thread Circumference, body 13x13x8mm, https://www.we-online.com/en/components/products/datasheet/786201136?ki")
 		(tags "THT")
 		(property "Reference" "MP2"
@@ -6237,7 +6237,7 @@
 	(footprint "REDCUBE_THT_Wurth:MP_Wurth_WP-PFICFA_786201136"
 		(layer "F.Cu")
 		(uuid "3d9784d8-6a05-44b9-b1ee-77e7d11cf56c")
-		(at 95.3775 53.5)
+		(at 192.96 51.58)
 		(descr "REDCUBE PRESS-FIT Internal Thread Circumference, body 13x13x8mm, https://www.we-online.com/en/components/products/datasheet/786201136?ki")
 		(tags "THT")
 		(property "Reference" "MP1"
@@ -9949,7 +9949,7 @@
 	(footprint "REDCUBE_THT_Wurth:MP_Wurth_WP-PFICFA_786201136"
 		(layer "F.Cu")
 		(uuid "61296e03-6203-405a-bb32-97103a8c8db7")
-		(at 119.4275 118.86)
+		(at 35 108.92)
 		(descr "REDCUBE PRESS-FIT Internal Thread Circumference, body 13x13x8mm, https://www.we-online.com/en/components/products/datasheet/786201136?ki")
 		(tags "THT")
 		(property "Reference" "MP3"
@@ -12785,7 +12785,7 @@
 	(footprint "Inverter_Footprints:SCT015W120G34AG"
 		(layer "F.Cu")
 		(uuid "6a789c2c-152d-415d-8549-ffa5095e3fe3")
-		(at 126.9525 59.198)
+		(at 134.34 53)
 		(property "Reference" "Q3"
 			(at 4.815 -3.523 0)
 			(layer "F.SilkS")
@@ -20961,7 +20961,7 @@
 	(footprint "Inverter_Footprints:SCT015W120G34AG"
 		(layer "F.Cu")
 		(uuid "c87123c0-5773-4428-a01d-e0b6ea06397c")
-		(at 126.9525 65.398)
+		(at 134.185 61.723)
 		(property "Reference" "Q4"
 			(at 4.815 -3.523 0)
 			(layer "F.SilkS")
@@ -22944,9 +22944,9 @@
 	(footprint "Inverter_Footprints:STGAP2SICDTR"
 		(layer "F.Cu")
 		(uuid "dbba73e4-e829-43c2-80a8-a9776fe3aa30")
-		(at 114.7025 74.925)
+		(at 102.3 74.2 -90)
 		(property "Reference" "U4"
-			(at 0 -6.25 0)
+			(at 0 -6.25 90)
 			(layer "F.SilkS")
 			(uuid "8dabbb4c-cab0-41d5-b9a0-7cdf1feb4261")
 			(effects
@@ -22957,7 +22957,7 @@
 			)
 		)
 		(property "Value" "STGAP2SICDTR"
-			(at 0 6.85 0)
+			(at 0 6.85 90)
 			(layer "F.Fab")
 			(uuid "48f8f8fb-2bed-45e7-9b43-50644ee0a35c")
 			(effects
@@ -22968,7 +22968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2c8a8dd-32ad-43a2-ae51-b024bbf71c5c")
@@ -22980,7 +22980,7 @@
 			)
 		)
 		(property "Description" "GALVANICALLY ISOLATED 4 A DUAL G"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb2ead15-f4d0-4203-99dd-08d26b2b8849")
@@ -22996,14 +22996,14 @@
 		(sheetname "/U_Chaveamento/")
 		(sheetfile "Chaveamento.kicad_sch")
 		(fp_line
-			(start -7.7 -3.75)
-			(end 7.7 -3.75)
+			(start -7.7 3.75)
+			(end 7.7 3.75)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "3285a7d1-d25b-4e2e-aa82-a729003881c8")
+			(uuid "afe9cbd4-0d0e-4d59-a321-83ae399f3901")
 		)
 		(fp_line
 			(start -7.7 3.75)
@@ -23016,16 +23016,6 @@
 			(uuid "d97c4244-aabc-4b97-bb44-87f223986dc1")
 		)
 		(fp_line
-			(start -7.7 3.75)
-			(end 7.7 3.75)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "afe9cbd4-0d0e-4d59-a321-83ae399f3901")
-		)
-		(fp_line
 			(start 7.7 3.75)
 			(end 7.7 -3.75)
 			(stroke
@@ -23035,16 +23025,15 @@
 			(layer "F.SilkS")
 			(uuid "f43ded8d-1415-4d7d-aeef-e20af6088ba9")
 		)
-		(fp_arc
-			(start -6.8 6)
-			(mid -6.75 6.05)
-			(end -6.8 6.1)
+		(fp_line
+			(start -7.7 -3.75)
+			(end 7.7 -3.75)
 			(stroke
-				(width 0.1)
+				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f1006eb4-e71d-438c-b855-210567a7817b")
+			(uuid "3285a7d1-d25b-4e2e-aa82-a729003881c8")
 		)
 		(fp_arc
 			(start -6.8 6.1)
@@ -23057,25 +23046,16 @@
 			(layer "F.SilkS")
 			(uuid "2f48ded4-fe22-4550-ad9d-47b7d6265dcf")
 		)
-		(fp_line
-			(start -8.7 -6.55)
-			(end 8.7 -6.55)
+		(fp_arc
+			(start -6.8 6)
+			(mid -6.75 6.05)
+			(end -6.8 6.1)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "Eco2.User")
-			(uuid "8aa6fcc9-cc4b-497b-8307-c6833a26b19a")
-		)
-		(fp_line
-			(start -8.7 6.55)
-			(end -8.7 -6.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "Eco2.User")
-			(uuid "eed807ac-c35b-443f-bd39-fc018c125119")
+			(layer "F.SilkS")
+			(uuid "f1006eb4-e71d-438c-b855-210567a7817b")
 		)
 		(fp_line
 			(start -8.7 6.55)
@@ -23088,6 +23068,16 @@
 			(uuid "47b27fa7-94c9-4547-9afa-0b069773a49c")
 		)
 		(fp_line
+			(start -8.7 6.55)
+			(end -8.7 -6.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco2.User")
+			(uuid "eed807ac-c35b-443f-bd39-fc018c125119")
+		)
+		(fp_line
 			(start 8.7 6.55)
 			(end 8.7 -6.55)
 			(stroke
@@ -23098,24 +23088,14 @@
 			(uuid "1c63e4e1-f0ef-431e-aeff-3049a1e50231")
 		)
 		(fp_line
-			(start -7.7 -3.75)
-			(end 7.7 -3.75)
+			(start -8.7 -6.55)
+			(end 8.7 -6.55)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "1bebdca2-e86f-47c0-a2ec-211da6414bef")
-		)
-		(fp_line
-			(start -7.7 3.75)
-			(end -7.7 -3.75)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "525d45cf-ccf7-45ee-9b83-a6dd50e435c3")
+			(layer "Eco2.User")
+			(uuid "8aa6fcc9-cc4b-497b-8307-c6833a26b19a")
 		)
 		(fp_line
 			(start -7.7 3.75)
@@ -23128,6 +23108,16 @@
 			(uuid "7093822e-363b-428b-9f34-029fc8799afd")
 		)
 		(fp_line
+			(start -7.7 3.75)
+			(end -7.7 -3.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "525d45cf-ccf7-45ee-9b83-a6dd50e435c3")
+		)
+		(fp_line
 			(start 7.7 3.75)
 			(end 7.7 -3.75)
 			(stroke
@@ -23137,8 +23127,18 @@
 			(layer "B.Fab")
 			(uuid "b21eacb0-76a6-457e-83e5-55dbb91f2f5e")
 		)
+		(fp_line
+			(start -7.7 -3.75)
+			(end 7.7 -3.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "1bebdca2-e86f-47c0-a2ec-211da6414bef")
+		)
 		(pad "1" smd rect
-			(at -6.8 4.8 90)
+			(at -6.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 93 "unconnected-(U4-NC-Pad1)")
@@ -23147,7 +23147,7 @@
 			(uuid "a2094031-6624-4b19-a292-7a2f3dba90fe")
 		)
 		(pad "2" smd rect
-			(at -6 4.8 90)
+			(at -6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 86 "unconnected-(U4-NC-Pad2)")
@@ -23156,7 +23156,7 @@
 			(uuid "2eddabf9-a875-4603-9c60-9a5ae71fd6a3")
 		)
 		(pad "3" smd rect
-			(at -5.2 4.8 90)
+			(at -5.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 96 "unconnected-(U4-NC-Pad3)")
@@ -23165,7 +23165,7 @@
 			(uuid "bd94cf10-f44e-4537-a639-3d776db4b5db")
 		)
 		(pad "4" smd rect
-			(at -4.4 4.8 90)
+			(at -4.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 99 "unconnected-(U4-NC-Pad4)")
@@ -23174,7 +23174,7 @@
 			(uuid "f9740697-8168-4fa8-acce-73434d9dc026")
 		)
 		(pad "5" smd rect
-			(at -3.6 4.8 90)
+			(at -3.6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 95 "unconnected-(U4-NC-Pad5)")
@@ -23183,7 +23183,7 @@
 			(uuid "b068a4ee-b9fe-4552-9c9d-dd58bb3dc034")
 		)
 		(pad "6" smd rect
-			(at -2.8 4.8 90)
+			(at -2.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 17 "+3.3V")
@@ -23192,7 +23192,7 @@
 			(uuid "a4b34fba-f571-4822-a189-e270120111b6")
 		)
 		(pad "7" smd rect
-			(at -2 4.8 90)
+			(at -2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 7 "/PWM_H")
@@ -23201,7 +23201,7 @@
 			(uuid "82d393b4-79fc-4456-8bdd-b10d59d02cb1")
 		)
 		(pad "8" smd rect
-			(at -1.2 4.8 90)
+			(at -1.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 8 "/PWM_L")
@@ -23210,7 +23210,7 @@
 			(uuid "5a07294f-0849-495c-b578-c84bba01870a")
 		)
 		(pad "9" smd rect
-			(at -0.4 4.8 90)
+			(at -0.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 9 "/STGAP_EN")
@@ -23219,7 +23219,7 @@
 			(uuid "6e556c82-acd6-4a06-bea5-ba3b2de6ca64")
 		)
 		(pad "10" smd rect
-			(at 0.4 4.8 90)
+			(at 0.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 5 "GND_REF")
@@ -23228,7 +23228,7 @@
 			(uuid "64efffdd-6ae1-4ec1-9bf4-f323e091293c")
 		)
 		(pad "11" smd rect
-			(at 1.2 4.8 90)
+			(at 1.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 89 "unconnected-(U4-iLOCK-Pad11)")
@@ -23237,7 +23237,7 @@
 			(uuid "60e943db-8d4d-468f-ad82-21b0667996e5")
 		)
 		(pad "12" smd rect
-			(at 2 4.8 90)
+			(at 2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 87 "unconnected-(U4-NC-Pad12)")
@@ -23246,7 +23246,7 @@
 			(uuid "37694156-d93e-46a0-b561-b862da453c19")
 		)
 		(pad "13" smd rect
-			(at 2.8 4.8 90)
+			(at 2.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 5 "GND_REF")
@@ -23255,7 +23255,7 @@
 			(uuid "09291091-a249-486c-ad07-749f458fccfa")
 		)
 		(pad "14" smd rect
-			(at 3.6 4.8 90)
+			(at 3.6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 92 "unconnected-(U4-NC-Pad14)")
@@ -23264,7 +23264,7 @@
 			(uuid "9f7cb601-fa57-4b46-8ab9-8bb3d34653e3")
 		)
 		(pad "15" smd rect
-			(at 4.4 4.8 90)
+			(at 4.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 91 "unconnected-(U4-NC-Pad15)")
@@ -23273,7 +23273,7 @@
 			(uuid "997b0bcd-1cc3-4899-a095-e5d8659896b9")
 		)
 		(pad "16" smd rect
-			(at 5.2 4.8 90)
+			(at 5.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 84 "unconnected-(U4-NC-Pad16)")
@@ -23282,7 +23282,7 @@
 			(uuid "1544723f-8f0e-4b5d-a98d-f8c960a86d58")
 		)
 		(pad "17" smd rect
-			(at 6 4.8 90)
+			(at 6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 94 "unconnected-(U4-NC-Pad17)")
@@ -23291,7 +23291,7 @@
 			(uuid "a59c9a98-540e-4c8b-916d-2f7f1df736b3")
 		)
 		(pad "18" smd rect
-			(at 6.8 4.8 90)
+			(at 6.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 90 "unconnected-(U4-NC-Pad18)")
@@ -23300,7 +23300,7 @@
 			(uuid "6ea4ab8f-df5f-4a66-bd57-451891e6da6d")
 		)
 		(pad "19" smd rect
-			(at 6.8 -4.8 90)
+			(at 6.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 88 "unconnected-(U4-NC-Pad19)")
@@ -23309,7 +23309,7 @@
 			(uuid "5a9acbb9-8d28-4baa-aa6f-54ae565d7b85")
 		)
 		(pad "20" smd rect
-			(at 6 -4.8 90)
+			(at 6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 11 "+18V_LS")
@@ -23318,7 +23318,7 @@
 			(uuid "2971fcb5-e6ae-40b3-bdba-78349cbe5c69")
 		)
 		(pad "21" smd rect
-			(at 5.2 -4.8 90)
+			(at 5.2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 97 "unconnected-(U4-NC-Pad21)")
@@ -23327,7 +23327,7 @@
 			(uuid "d4ec2e65-d693-4694-bbf7-b549f9d9ed7f")
 		)
 		(pad "22" smd rect
-			(at 4.4 -4.8 90)
+			(at 4.4 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 50 "/U_Chaveamento/GON_L3")
@@ -23336,7 +23336,7 @@
 			(uuid "60c80f13-fd47-45cc-9872-80f5c2ee5afc")
 		)
 		(pad "23" smd rect
-			(at 3.6 -4.8 90)
+			(at 3.6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 51 "/U_Chaveamento/GOFF_L3")
@@ -23345,7 +23345,7 @@
 			(uuid "824df95e-7434-4718-9c3f-f7ddff5c4377")
 		)
 		(pad "24" smd rect
-			(at 2.8 -4.8 90)
+			(at 2.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 13 "-5V_LS")
@@ -23354,7 +23354,7 @@
 			(uuid "f091a817-6c16-4284-ba02-f12948ee9ee0")
 		)
 		(pad "25" smd rect
-			(at 2 -4.8 90)
+			(at 2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 36 "/U_Chaveamento/CLAMP_L3")
@@ -23363,7 +23363,7 @@
 			(uuid "624b143a-a983-4f25-b43b-e3bab276bd8a")
 		)
 		(pad "30" smd rect
-			(at -2 -4.8 90)
+			(at -2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 15 "+18V_HS")
@@ -23372,7 +23372,7 @@
 			(uuid "0c328a8a-1512-455a-af14-a8b2d52af86e")
 		)
 		(pad "31" smd rect
-			(at -2.8 -4.8 90)
+			(at -2.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 48 "/U_Chaveamento/GON_H3")
@@ -23381,7 +23381,7 @@
 			(uuid "f2cf7c31-27ba-4a45-87c2-7ec45f5af86a")
 		)
 		(pad "32" smd rect
-			(at -3.6 -4.8 90)
+			(at -3.6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 49 "/U_Chaveamento/GOFF_H3")
@@ -23390,7 +23390,7 @@
 			(uuid "b00fd76f-c993-46e9-9d86-4d4c44f0c38e")
 		)
 		(pad "33" smd rect
-			(at -4.4 -4.8 90)
+			(at -4.4 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 35 "/U_Chaveamento/CLAMP_H3")
@@ -23399,7 +23399,7 @@
 			(uuid "2e760df6-0e3c-4ac7-8297-9e99cfc19338")
 		)
 		(pad "34" smd rect
-			(at -5.2 -4.8 90)
+			(at -5.2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 16 "-5V_HS")
@@ -23408,7 +23408,7 @@
 			(uuid "fea1a6cd-8a58-4f1b-b25a-fc38c377241f")
 		)
 		(pad "35" smd rect
-			(at -6 -4.8 90)
+			(at -6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 85 "unconnected-(U4-GNDISO_A-Pad35)")
@@ -23417,7 +23417,7 @@
 			(uuid "21f86ec2-04fa-4965-8471-ad583d14a6b1")
 		)
 		(pad "36" smd rect
-			(at -6.8 -4.8 90)
+			(at -6.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 98 "unconnected-(U4-NC-Pad36)")
@@ -23896,7 +23896,7 @@
 	(footprint "Inverter_Footprints:SOIC127P1150X331-8N"
 		(layer "F.Cu")
 		(uuid "e1aa2484-10c1-43c2-b8b7-4c0427d70397")
-		(at 160.2925 47)
+		(at 173 86)
 		(property "Reference" "IC1"
 			(at -0.05 -3.725 0)
 			(layer "F.SilkS")
@@ -25709,9 +25709,9 @@
 	(footprint "Inverter_Footprints:STGAP2SICDTR"
 		(layer "F.Cu")
 		(uuid "ed35470f-9e26-457c-964f-adcea13a42e3")
-		(at 114.7025 49.525)
+		(at 102.7 34.6 -90)
 		(property "Reference" "U2"
-			(at 0 -6.25 0)
+			(at 0 -6.25 90)
 			(layer "F.SilkS")
 			(uuid "598d8223-aae0-4fae-af1d-339c05159d2b")
 			(effects
@@ -25722,7 +25722,7 @@
 			)
 		)
 		(property "Value" "STGAP2SICDTR"
-			(at 0 6.85 0)
+			(at 0 6.85 90)
 			(layer "F.Fab")
 			(uuid "9bf3d6bd-d342-4b40-85b2-17791ee77b57")
 			(effects
@@ -25733,7 +25733,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51fb79ff-029b-4af6-a4ad-32598dd22b97")
@@ -25745,7 +25745,7 @@
 			)
 		)
 		(property "Description" "GALVANICALLY ISOLATED 4 A DUAL G"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "da05575c-c42b-4c2c-bac7-41858bd8004b")
@@ -25761,14 +25761,14 @@
 		(sheetname "/U_Chaveamento/")
 		(sheetfile "Chaveamento.kicad_sch")
 		(fp_line
-			(start -7.7 -3.75)
-			(end 7.7 -3.75)
+			(start -7.7 3.75)
+			(end 7.7 3.75)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f8023163-b00c-4af5-b30b-6263de96608c")
+			(uuid "225572b9-050d-4403-b363-e8fec15a62d7")
 		)
 		(fp_line
 			(start -7.7 3.75)
@@ -25781,16 +25781,6 @@
 			(uuid "3f3befe6-8068-44b5-b4e2-df1da99649bf")
 		)
 		(fp_line
-			(start -7.7 3.75)
-			(end 7.7 3.75)
-			(stroke
-				(width 0.2)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "225572b9-050d-4403-b363-e8fec15a62d7")
-		)
-		(fp_line
 			(start 7.7 3.75)
 			(end 7.7 -3.75)
 			(stroke
@@ -25800,16 +25790,15 @@
 			(layer "F.SilkS")
 			(uuid "64870893-17f9-4b78-8f3f-d6a97b9995ab")
 		)
-		(fp_arc
-			(start -6.8 6)
-			(mid -6.75 6.05)
-			(end -6.8 6.1)
+		(fp_line
+			(start -7.7 -3.75)
+			(end 7.7 -3.75)
 			(stroke
-				(width 0.1)
+				(width 0.2)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "504d0249-4c6a-4054-b133-ccfc18fb3ae6")
+			(uuid "f8023163-b00c-4af5-b30b-6263de96608c")
 		)
 		(fp_arc
 			(start -6.8 6.1)
@@ -25822,25 +25811,16 @@
 			(layer "F.SilkS")
 			(uuid "4d36aada-2b0f-4d19-b0e8-362fd14bb5ab")
 		)
-		(fp_line
-			(start -8.7 -6.55)
-			(end 8.7 -6.55)
+		(fp_arc
+			(start -6.8 6)
+			(mid -6.75 6.05)
+			(end -6.8 6.1)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "Eco2.User")
-			(uuid "3db3d03a-5d47-4b7c-bc0c-f348271c54b9")
-		)
-		(fp_line
-			(start -8.7 6.55)
-			(end -8.7 -6.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "Eco2.User")
-			(uuid "95dd5301-20f0-491f-b725-e533bb2373e8")
+			(layer "F.SilkS")
+			(uuid "504d0249-4c6a-4054-b133-ccfc18fb3ae6")
 		)
 		(fp_line
 			(start -8.7 6.55)
@@ -25853,6 +25833,16 @@
 			(uuid "2f1de077-99ed-4d19-8bd4-b1ec0e264f39")
 		)
 		(fp_line
+			(start -8.7 6.55)
+			(end -8.7 -6.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco2.User")
+			(uuid "95dd5301-20f0-491f-b725-e533bb2373e8")
+		)
+		(fp_line
 			(start 8.7 6.55)
 			(end 8.7 -6.55)
 			(stroke
@@ -25863,24 +25853,14 @@
 			(uuid "14b4bdf2-5329-4e70-be5f-bbcd554f6ca3")
 		)
 		(fp_line
-			(start -7.7 -3.75)
-			(end 7.7 -3.75)
+			(start -8.7 -6.55)
+			(end 8.7 -6.55)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "1bc55b95-f66b-4a42-8c32-a2e52ca7ba3e")
-		)
-		(fp_line
-			(start -7.7 3.75)
-			(end -7.7 -3.75)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9e385161-e574-4759-8ba6-7188852327f2")
+			(layer "Eco2.User")
+			(uuid "3db3d03a-5d47-4b7c-bc0c-f348271c54b9")
 		)
 		(fp_line
 			(start -7.7 3.75)
@@ -25893,6 +25873,16 @@
 			(uuid "8a7c337d-9392-4b97-90b6-dccb4820975c")
 		)
 		(fp_line
+			(start -7.7 3.75)
+			(end -7.7 -3.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "9e385161-e574-4759-8ba6-7188852327f2")
+		)
+		(fp_line
 			(start 7.7 3.75)
 			(end 7.7 -3.75)
 			(stroke
@@ -25902,8 +25892,18 @@
 			(layer "B.Fab")
 			(uuid "1fa484e7-99b1-44ff-b888-c68c4feb1fd4")
 		)
+		(fp_line
+			(start -7.7 -3.75)
+			(end 7.7 -3.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "1bc55b95-f66b-4a42-8c32-a2e52ca7ba3e")
+		)
 		(pad "1" smd rect
-			(at -6.8 4.8 90)
+			(at -6.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 63 "unconnected-(U2-NC-Pad1)")
@@ -25912,7 +25912,7 @@
 			(uuid "b3a3baaf-ccdc-47f2-9821-0c1e5734dad1")
 		)
 		(pad "2" smd rect
-			(at -6 4.8 90)
+			(at -6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 60 "unconnected-(U2-NC-Pad2)")
@@ -25921,7 +25921,7 @@
 			(uuid "942ad3e7-2265-46c8-b43e-7284b3f63a59")
 		)
 		(pad "3" smd rect
-			(at -5.2 4.8 90)
+			(at -5.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 61 "unconnected-(U2-NC-Pad3)")
@@ -25930,7 +25930,7 @@
 			(uuid "952b55a6-0da6-482b-95df-2c2a243ce986")
 		)
 		(pad "4" smd rect
-			(at -4.4 4.8 90)
+			(at -4.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 65 "unconnected-(U2-NC-Pad4)")
@@ -25939,7 +25939,7 @@
 			(uuid "e3aa9ca1-d95c-420c-8b9b-d7be704de1df")
 		)
 		(pad "5" smd rect
-			(at -3.6 4.8 90)
+			(at -3.6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 66 "unconnected-(U2-NC-Pad5)")
@@ -25948,7 +25948,7 @@
 			(uuid "f260bc1e-6279-4af9-83f1-325d49b8b326")
 		)
 		(pad "6" smd rect
-			(at -2.8 4.8 90)
+			(at -2.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 17 "+3.3V")
@@ -25957,7 +25957,7 @@
 			(uuid "86c857d0-8764-4d98-a914-85eee8b69f6b")
 		)
 		(pad "7" smd rect
-			(at -2 4.8 90)
+			(at -2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 7 "/PWM_H")
@@ -25966,7 +25966,7 @@
 			(uuid "82503473-f625-4c65-a0d4-f4a14caa5b7f")
 		)
 		(pad "8" smd rect
-			(at -1.2 4.8 90)
+			(at -1.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 8 "/PWM_L")
@@ -25975,7 +25975,7 @@
 			(uuid "b79afd9d-8630-447e-bfe8-581eea5e82a4")
 		)
 		(pad "9" smd rect
-			(at -0.4 4.8 90)
+			(at -0.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 9 "/STGAP_EN")
@@ -25984,7 +25984,7 @@
 			(uuid "2426134c-5276-447d-9833-04c2b2e7fa2d")
 		)
 		(pad "10" smd rect
-			(at 0.4 4.8 90)
+			(at 0.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 5 "GND_REF")
@@ -25993,7 +25993,7 @@
 			(uuid "fc813151-153e-42ae-b456-afb109c540fe")
 		)
 		(pad "11" smd rect
-			(at 1.2 4.8 90)
+			(at 1.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 62 "unconnected-(U2-iLOCK-Pad11)")
@@ -26002,7 +26002,7 @@
 			(uuid "a4b08257-2fe4-477f-8782-032d2b984f30")
 		)
 		(pad "12" smd rect
-			(at 2 4.8 90)
+			(at 2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 59 "unconnected-(U2-NC-Pad12)")
@@ -26011,7 +26011,7 @@
 			(uuid "8af50fe7-c68d-4dbb-9b2d-613ee5e36bf1")
 		)
 		(pad "13" smd rect
-			(at 2.8 4.8 90)
+			(at 2.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 5 "GND_REF")
@@ -26020,7 +26020,7 @@
 			(uuid "76edface-bf7b-4609-a2d0-8eae38a59e6e")
 		)
 		(pad "14" smd rect
-			(at 3.6 4.8 90)
+			(at 3.6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 53 "unconnected-(U2-NC-Pad14)")
@@ -26029,7 +26029,7 @@
 			(uuid "2ffed17a-a202-44d0-a300-3c645bf4730b")
 		)
 		(pad "15" smd rect
-			(at 4.4 4.8 90)
+			(at 4.4 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 56 "unconnected-(U2-NC-Pad15)")
@@ -26038,7 +26038,7 @@
 			(uuid "4d8be2bf-1f1d-4e18-bdcb-3e7870d800dd")
 		)
 		(pad "16" smd rect
-			(at 5.2 4.8 90)
+			(at 5.2 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 67 "unconnected-(U2-NC-Pad16)")
@@ -26047,7 +26047,7 @@
 			(uuid "f6580977-93d5-4b21-815b-853871af7b30")
 		)
 		(pad "17" smd rect
-			(at 6 4.8 90)
+			(at 6 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 55 "unconnected-(U2-NC-Pad17)")
@@ -26056,7 +26056,7 @@
 			(uuid "3ce93708-de79-4236-8874-24d7ea5e4e63")
 		)
 		(pad "18" smd rect
-			(at 6.8 4.8 90)
+			(at 6.8 4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 64 "unconnected-(U2-NC-Pad18)")
@@ -26065,7 +26065,7 @@
 			(uuid "bfb92446-cf25-4517-a445-7c0ac9bb7e44")
 		)
 		(pad "19" smd rect
-			(at 6.8 -4.8 90)
+			(at 6.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 57 "unconnected-(U2-NC-Pad19)")
@@ -26074,7 +26074,7 @@
 			(uuid "624e8865-b153-4cbe-b4a9-be314256c803")
 		)
 		(pad "20" smd rect
-			(at 6 -4.8 90)
+			(at 6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 11 "+18V_LS")
@@ -26083,7 +26083,7 @@
 			(uuid "57dd232e-a5ff-45b7-9d9d-421074dc7eee")
 		)
 		(pad "21" smd rect
-			(at 5.2 -4.8 90)
+			(at 5.2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 54 "unconnected-(U2-NC-Pad21)")
@@ -26092,7 +26092,7 @@
 			(uuid "30116ea5-d828-4a1b-918a-24b740c8d505")
 		)
 		(pad "22" smd rect
-			(at 4.4 -4.8 90)
+			(at 4.4 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 42 "/U_Chaveamento/GON_L")
@@ -26101,7 +26101,7 @@
 			(uuid "a73c35ad-b0d1-4bea-9a6d-2a22187a5f22")
 		)
 		(pad "23" smd rect
-			(at 3.6 -4.8 90)
+			(at 3.6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 43 "/U_Chaveamento/GOFF_L")
@@ -26110,7 +26110,7 @@
 			(uuid "eea5499c-e3af-497d-9453-efbbc2fdc6cc")
 		)
 		(pad "24" smd rect
-			(at 2.8 -4.8 90)
+			(at 2.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 13 "-5V_LS")
@@ -26119,7 +26119,7 @@
 			(uuid "058e6548-8558-4e0f-8eff-1b63a46b2307")
 		)
 		(pad "25" smd rect
-			(at 2 -4.8 90)
+			(at 2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 32 "/U_Chaveamento/CLAMP_L")
@@ -26128,7 +26128,7 @@
 			(uuid "e7cb2208-f316-455a-a6e2-5ea59d778c84")
 		)
 		(pad "30" smd rect
-			(at -2 -4.8 90)
+			(at -2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 15 "+18V_HS")
@@ -26137,7 +26137,7 @@
 			(uuid "e571dfde-fe2f-4827-b4ae-98c7296a5b74")
 		)
 		(pad "31" smd rect
-			(at -2.8 -4.8 90)
+			(at -2.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 40 "/U_Chaveamento/GON_H")
@@ -26146,7 +26146,7 @@
 			(uuid "aa137a1e-7447-496b-836a-1ffca65936bc")
 		)
 		(pad "32" smd rect
-			(at -3.6 -4.8 90)
+			(at -3.6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 41 "/U_Chaveamento/GOFF_H")
@@ -26155,7 +26155,7 @@
 			(uuid "b8d757d8-6117-4378-9125-224cc3eea586")
 		)
 		(pad "33" smd rect
-			(at -4.4 -4.8 90)
+			(at -4.4 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 31 "/U_Chaveamento/CLAMP_H")
@@ -26164,7 +26164,7 @@
 			(uuid "c09d684a-4e84-477d-98ce-0933268c1bf8")
 		)
 		(pad "34" smd rect
-			(at -5.2 -4.8 90)
+			(at -5.2 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 16 "-5V_HS")
@@ -26173,7 +26173,7 @@
 			(uuid "db08aad8-4239-454d-b311-fcc488fbdab1")
 		)
 		(pad "35" smd rect
-			(at -6 -4.8 90)
+			(at -6 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 58 "unconnected-(U2-GNDISO_A-Pad35)")
@@ -26182,7 +26182,7 @@
 			(uuid "75920d58-7fdf-40f7-9d07-92126d382928")
 		)
 		(pad "36" smd rect
-			(at -6.8 -4.8 90)
+			(at -6.8 -4.8)
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 52 "unconnected-(U2-NC-Pad36)")
@@ -28820,7 +28820,7 @@
 	(footprint "Inverter_Footprints:SCT015W120G34AG"
 		(layer "F.Cu")
 		(uuid "fba55397-bfa7-4a51-91a3-3f48dfc7f001")
-		(at 126.9525 46.798)
+		(at 134.42 30.5)
 		(property "Reference" "Q1"
 			(at 4.815 -3.523 0)
 			(layer "F.SilkS")

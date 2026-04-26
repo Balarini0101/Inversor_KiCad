@@ -2395,7 +2395,7 @@
 		)
 		(uuid "084d536d-f608-4e88-9b3f-aa392d835bbb")
 	)
-	(label "NTC_2"
+	(label "NTC_B"
 		(at 54.61 102.87 0)
 		(effects
 			(font
@@ -2435,7 +2435,7 @@
 		)
 		(uuid "7e1d3b7a-e307-42d5-9680-386eb81a194d")
 	)
-	(label "NTC_2"
+	(label "NTC_B"
 		(at 85.09 44.45 0)
 		(effects
 			(font
@@ -2445,7 +2445,7 @@
 		)
 		(uuid "87f97647-399b-4e61-8e5b-8127119ef76a")
 	)
-	(label "NTC_1"
+	(label "NTC_A"
 		(at 54.61 100.33 0)
 		(effects
 			(font
@@ -2465,7 +2465,7 @@
 		)
 		(uuid "9d9a7e24-6c62-4b2b-82bc-3c8dd06c0472")
 	)
-	(label "NTC_1"
+	(label "NTC_A"
 		(at 85.09 41.91 0)
 		(effects
 			(font
