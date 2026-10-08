@@ -5,3 +5,5 @@
 _autosave-*
 *.tmp
 fp-info-cache
+# Large vendor archives
+Inverter_Footprints.pretty/*.zip

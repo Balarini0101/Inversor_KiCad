@@ -391,7 +391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b3344b1-e62a-459d-98ae-f1dbec39a7d9")
-		(property "Reference" "MP3"
+		(property "Reference" "PHASE1"
 			(at 276.606 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -414,7 +414,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-PFICFA_786201136"
+		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-BUTR_7460307"
 			(at 276.86 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -741,7 +741,7 @@
 		(instances
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c"
-					(reference "MP3")
+					(reference "PHASE1")
 					(unit 1)
 				)
 			)
