@@ -147,11 +147,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "020fd11d-956d-42ca-a0c1-7e8438408a68")
-		(at 262.35 57.975 90)
+		(at 243.5 47.55 90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
-			(at -3.375 0 90)
+			(at 2.95 0 180)
 			(layer "F.SilkS")
 			(uuid "702fd7af-4063-4d65-ae60-af1c2076d4ba")
 			(effects
@@ -348,13 +348,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "04590306-4bb7-4900-a04a-cab79ea3289b")
-		(at 246.145 86.3)
+		(at 240.82 86.925)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C17"
 			(at -0.02 -0.625 0)
 			(layer "F.SilkS")
-			(uuid "75c0a5f0-d36d-4a71-984f-a985337c1d2a")
+			(uuid "481978c2-7ee7-4205-b9a0-a57adf162a32")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -365,7 +365,7 @@
 		(property "Value" "885012207080"
 			(at 0 1.05 0)
 			(layer "F.Fab")
-			(uuid "0c6599f7-ce06-4569-97e4-0f5055e1b46f")
+			(uuid "574d5fc2-921f-42ab-bb9d-bcfce85872f9")
 			(effects
 				(font
 					(size 1 1)
@@ -377,7 +377,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a8a917d7-e672-4b74-a2af-3175a0e866c6")
+			(uuid "7e209af3-7e20-4718-8eb8-465741ab52e9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -389,7 +389,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2b767fed-946b-4200-8adf-49e8e7985e9e")
+			(uuid "64d5e469-ea2a-4a00-acdf-78824053f361")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -777,13 +777,13 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0730f136-1f8e-4682-8d15-7c0c4ee8a8b7")
-		(at 236.15 87.375)
+		(at 221.5 92)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C13"
 			(at 0.14 1.8285 0)
 			(layer "F.SilkS")
-			(uuid "b1876df5-89d5-4572-95bf-753082456a1e")
+			(uuid "03f1bc56-f611-45cb-96b9-c5175f969af3")
 			(effects
 				(font
 					(size 1 1)
@@ -794,7 +794,7 @@
 		(property "Value" "885012207080"
 			(at 0.3625 -4.6 0)
 			(layer "F.Fab")
-			(uuid "38c97cf3-ada2-4fbb-97ec-c02f6081667c")
+			(uuid "cc12591c-10ca-4cab-a003-acd7541c86c2")
 			(effects
 				(font
 					(size 1 1)
@@ -806,7 +806,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "896d8083-8865-4c77-bbf5-a958a8be38dc")
+			(uuid "db8af5ea-b527-4852-ba61-d466cea02641")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -818,7 +818,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "476febe7-7df1-4554-b26b-02a77494b452")
+			(uuid "4ba56812-2c52-4b51-81e9-97dfa3794f8f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1212,7 +1212,7 @@
 	(footprint "REDCUBE_THT_Wurth:MP_Wurth_WP-BUTR_7460307"
 		(layer "F.Cu")
 		(uuid "07f45dcc-c4d2-493d-8923-6d2bb75a93e2")
-		(at 255.85 47.975)
+		(at 266.5 48)
 		(descr "REDCUBE PRESS-FIT with internal thread, two-rows, body 9x9x7mm, https://www.we-online.com/en/components/products/datasheet/7460307?ki")
 		(tags "THT")
 		(property "Reference" "PHASE1"
@@ -1810,11 +1810,11 @@
 	(footprint "Capacitor_THT_Wurth:C_Wurth_WCAP-FTBP-P15L18W8H14"
 		(layer "F.Cu")
 		(uuid "0ca6eb81-469f-4fec-bb85-6595710f023d")
-		(at 246.225 44.825 -90)
+		(at 246.5 59)
 		(descr "Film Capacitors Boxed Type Metallized Polypropylene, body 18x8x14mm, https://www.we-online.com/en/components/products/WCAP-FTBP#/articles/WCAP-FTBP-15")
 		(tags "THT")
 		(property "Reference" "C25"
-			(at 17.425 -0.125 0)
+			(at 8 5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "79ab5cd5-376f-4551-abb1-c50b923a79b0")
@@ -1826,7 +1826,7 @@
 			)
 		)
 		(property "Value" "220 nF"
-			(at 7.5 5.25 270)
+			(at 7.5 5.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1839,7 +1839,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/890303325010CS.pdf?ki"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b6a0ef42-bac9-4852-95f5-971049ba1d67")
@@ -1851,7 +1851,7 @@
 			)
 		)
 		(property "Description" "Film Capacitors Boxed Type Metallized Polypropylene"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "799052b4-9092-4288-a80e-59a10566f65d")
@@ -1863,7 +1863,7 @@
 			)
 		)
 		(property "Manufacturer" "Wurth Elektronik"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1876,7 +1876,7 @@
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1889,7 +1889,7 @@
 			)
 		)
 		(property "Created Date" "20250416"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1902,7 +1902,7 @@
 			)
 		)
 		(property "Series" "WCAP-FTBP"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1915,7 +1915,7 @@
 			)
 		)
 		(property "Size" "P15L18W8H14"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1928,7 +1928,7 @@
 			)
 		)
 		(property "Mounting Technology" "THT"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1941,7 +1941,7 @@
 			)
 		)
 		(property "Part Number" "890303325010CS"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1954,7 +1954,7 @@
 			)
 		)
 		(property "Capacitance" "220 nF"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1967,7 +1967,7 @@
 			)
 		)
 		(property "Voltage" "630"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1980,7 +1980,7 @@
 			)
 		)
 		(property "C" "220 nF"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1993,7 +1993,7 @@
 			)
 		)
 		(property "VR (V (DC))" "630"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2006,7 +2006,7 @@
 			)
 		)
 		(property "dV/dt (V/us)" "220"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2019,7 +2019,7 @@
 			)
 		)
 		(property "DF @ 1 kHz (%)" "0.1"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2032,7 +2032,7 @@
 			)
 		)
 		(property "RISO" "30 Gohm"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2045,7 +2045,7 @@
 			)
 		)
 		(property "Operating Temperature" "-40 °C up to +105 °C"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2058,7 +2058,7 @@
 			)
 		)
 		(property "Pitch (mm)" "15.0"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2071,7 +2071,7 @@
 			)
 		)
 		(property "L (mm)" "18.0"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2084,7 +2084,7 @@
 			)
 		)
 		(property "W (mm)" "8.0"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2097,7 +2097,7 @@
 			)
 		)
 		(property "H (mm)" "14.0"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2110,7 +2110,7 @@
 			)
 		)
 		(property "Critical Parameter" ""
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2161,7 +2161,7 @@
 			(uuid "8903b016-23cb-44b2-9c9b-adb57df15c88")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 7.5 0 270)
+			(at 7.5 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "b2bf652a-21ba-4ea3-a10b-fea5f803417b")
@@ -2173,7 +2173,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0 270)
+			(at 0 0)
 			(size 1.65 1.65)
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
@@ -2184,7 +2184,7 @@
 			(uuid "1c8bbcd1-18d9-466c-962a-142aef9faf84")
 		)
 		(pad "2" thru_hole circle
-			(at 15 0 270)
+			(at 15 0)
 			(size 1.65 1.65)
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
@@ -2221,7 +2221,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "0dedefe2-0a57-4c5f-a360-a8e16e4ae19d")
-		(at 233.075 44.95 -90)
+		(at 239 58.45 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C20"
@@ -2271,7 +2271,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "10V"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2284,7 +2284,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "0805"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2297,7 +2297,7 @@
 			)
 		)
 		(property "LENGTH" "2mm"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2310,7 +2310,7 @@
 			)
 		)
 		(property "DIELECTRIC" "X7R"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2323,7 +2323,7 @@
 			)
 		)
 		(property "TOLERANCE" "10%"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2336,7 +2336,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "2012"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2349,7 +2349,7 @@
 			)
 		)
 		(property "CAPACITANCE" "220nF"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2362,7 +2362,7 @@
 			)
 		)
 		(property "WIDTH" "1.25mm"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2375,7 +2375,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2388,7 +2388,7 @@
 			)
 		)
 		(property "VOLTAGE RATING (DC)" "10V"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2401,7 +2401,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "0805"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2414,7 +2414,7 @@
 			)
 		)
 		(property "HEIGHT" "1.25mm"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2427,7 +2427,7 @@
 			)
 		)
 		(property "ROHS" "Compliant"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2440,7 +2440,7 @@
 			)
 		)
 		(property "INSULATION RESISTANCE" "2.3GΩ"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2453,7 +2453,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2466,7 +2466,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2479,7 +2479,7 @@
 			)
 		)
 		(property "THICKNESS" "1.3462mm"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2497,16 +2497,6 @@
 		(sheetfile "Leitor_De_Tensão.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.261252 0.735)
-			(end 0.261252 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b3ea6aa0-09af-4138-ad03-c7e318d2e7f9")
-		)
-		(fp_line
 			(start -0.261252 -0.735)
 			(end 0.261252 -0.735)
 			(stroke
@@ -2517,34 +2507,14 @@
 			(uuid "0c76f2fa-db3f-422d-9150-6582d85e6cd3")
 		)
 		(fp_line
-			(start -1.7 0.98)
-			(end -1.7 -0.98)
+			(start -0.261252 0.735)
+			(end 0.261252 0.735)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "5c1cc0d9-0ac4-48e4-a2eb-480fd37c027b")
-		)
-		(fp_line
-			(start 1.7 0.98)
-			(end -1.7 0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "d0d5d031-98b6-4102-b1ed-47ea81d7da03")
-		)
-		(fp_line
-			(start -1.7 -0.98)
-			(end 1.7 -0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "bb194e3b-59d5-481a-852b-e77c69c8fa3e")
+			(layer "F.SilkS")
+			(uuid "b3ea6aa0-09af-4138-ad03-c7e318d2e7f9")
 		)
 		(fp_line
 			(start 1.7 -0.98)
@@ -2557,24 +2527,44 @@
 			(uuid "20b58a59-0dfd-4db1-b8e5-301f7addecca")
 		)
 		(fp_line
-			(start -1 0.625)
-			(end -1 -0.625)
+			(start -1.7 -0.98)
+			(end 1.7 -0.98)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "8868058e-a736-4b77-a2e4-2382060587c7")
+			(layer "F.CrtYd")
+			(uuid "bb194e3b-59d5-481a-852b-e77c69c8fa3e")
 		)
 		(fp_line
-			(start 1 0.625)
-			(end -1 0.625)
+			(start 1.7 0.98)
+			(end -1.7 0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d0d5d031-98b6-4102-b1ed-47ea81d7da03")
+		)
+		(fp_line
+			(start -1.7 0.98)
+			(end -1.7 -0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5c1cc0d9-0ac4-48e4-a2eb-480fd37c027b")
+		)
+		(fp_line
+			(start 1 -0.625)
+			(end 1 0.625)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "c06bfc52-9a95-40a2-a905-ec51ad656b0e")
+			(uuid "23e2e885-1bc3-46f1-862e-782c0e57500d")
 		)
 		(fp_line
 			(start -1 -0.625)
@@ -2587,14 +2577,24 @@
 			(uuid "005dc340-39c2-48d0-aba0-f8c6a24b238b")
 		)
 		(fp_line
-			(start 1 -0.625)
-			(end 1 0.625)
+			(start 1 0.625)
+			(end -1 0.625)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "23e2e885-1bc3-46f1-862e-782c0e57500d")
+			(uuid "c06bfc52-9a95-40a2-a905-ec51ad656b0e")
+		)
+		(fp_line
+			(start -1 0.625)
+			(end -1 -0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8868058e-a736-4b77-a2e4-2382060587c7")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -2608,7 +2608,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 270)
+			(at -0.95 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -2618,7 +2618,7 @@
 			(uuid "7eec8b9f-fabe-4e0b-8636-59d5150a29b7")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 270)
+			(at 0.95 0 90)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -2643,13 +2643,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "11784779-0a90-478a-bba5-b7cd90df5c5e")
-		(at 233.625 54.895 90)
+		(at 225 44.5 180)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C19"
-			(at 1.505 0 90)
+			(at 0 1 0)
 			(layer "F.SilkS")
-			(uuid "a4f17a6f-7684-4ebc-b9e9-46784afa82b9")
+			(uuid "50cd7801-04ec-4584-b223-6035806aa27c")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -2658,9 +2658,9 @@
 			)
 		)
 		(property "Value" "885012208094"
-			(at 0 1.05 90)
+			(at -1.05 -0.5 0)
 			(layer "F.Fab")
-			(uuid "35a5d867-70f7-4637-8a24-02133022abdd")
+			(uuid "8d390d9b-1896-4a6a-b82b-d50142449d00")
 			(effects
 				(font
 					(size 1 1)
@@ -2669,10 +2669,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9de35a1a-b6aa-4b41-9496-15567ee370df")
+			(uuid "63ec7a6b-d012-4f18-a9ab-09fb5f9852e2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2681,10 +2681,10 @@
 			)
 		)
 		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6f62352d-af75-413c-8221-7fb7316d044c")
+			(uuid "9b448fde-49db-4a73-9cf1-fe3649efc56d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2693,7 +2693,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2706,7 +2706,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "50V"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2719,7 +2719,7 @@
 			)
 		)
 		(property "REACH SVHC" "Unknown"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2732,7 +2732,7 @@
 			)
 		)
 		(property "MATERIAL" "Ceramic"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2745,7 +2745,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2758,7 +2758,7 @@
 			)
 		)
 		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2771,7 +2771,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2784,7 +2784,7 @@
 			)
 		)
 		(property "THICKNESS" "1.905mm"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2797,7 +2797,7 @@
 			)
 		)
 		(property "CAPACITANCE" "100pF"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2810,7 +2810,7 @@
 			)
 		)
 		(property "VOLTAGE RATING (DC)" "50V"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2823,7 +2823,7 @@
 			)
 		)
 		(property "DIELECTRIC" "X7R"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2836,7 +2836,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2849,7 +2849,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2862,7 +2862,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2875,7 +2875,7 @@
 			)
 		)
 		(property "TOLERANCE" "10%"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2888,7 +2888,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2901,7 +2901,7 @@
 			)
 		)
 		(property "HEIGHT" "1.6mm"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2914,7 +2914,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2927,7 +2927,7 @@
 			)
 		)
 		(property "ROHS" "Compliant"
-			(at 0 0 90)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -2945,26 +2945,6 @@
 		(sheetfile "Leitor_De_Tensão.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start 0.7 -0.35)
-			(end 0.7 0.35)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "8ede3896-63d7-4e76-8a24-839cd546b9f7")
-		)
-		(fp_line
-			(start -0.7 -0.35)
-			(end 0.7 -0.35)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "1b75b990-bf0f-46f5-b96d-7f7c0aa8a735")
-		)
-		(fp_line
 			(start 0.7 0.35)
 			(end -0.7 0.35)
 			(stroke
@@ -2973,6 +2953,16 @@
 			)
 			(layer "F.CrtYd")
 			(uuid "70c55e71-5080-4d30-ac9c-b15f360e4fc8")
+		)
+		(fp_line
+			(start 0.7 -0.35)
+			(end 0.7 0.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8ede3896-63d7-4e76-8a24-839cd546b9f7")
 		)
 		(fp_line
 			(start -0.7 0.35)
@@ -2985,24 +2975,14 @@
 			(uuid "7d266602-3b90-4440-8949-008f8291075e")
 		)
 		(fp_line
-			(start 0.3 -0.15)
-			(end 0.3 0.15)
+			(start -0.7 -0.35)
+			(end 0.7 -0.35)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "3bf3e999-e215-4579-bcc6-0c239a66435d")
-		)
-		(fp_line
-			(start -0.3 -0.15)
-			(end 0.3 -0.15)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "e57e2c79-1fb7-41e1-8f8e-0c127887106e")
+			(layer "F.CrtYd")
+			(uuid "1b75b990-bf0f-46f5-b96d-7f7c0aa8a735")
 		)
 		(fp_line
 			(start 0.3 0.15)
@@ -3015,6 +2995,16 @@
 			(uuid "d9fa8c07-c653-4409-bcf2-30ba4f7af947")
 		)
 		(fp_line
+			(start 0.3 -0.15)
+			(end 0.3 0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3bf3e999-e215-4579-bcc6-0c239a66435d")
+		)
+		(fp_line
 			(start -0.3 0.15)
 			(end -0.3 -0.15)
 			(stroke
@@ -3024,8 +3014,18 @@
 			(layer "F.Fab")
 			(uuid "ccaf0bc6-f8c6-428c-b572-17c33cbabe54")
 		)
+		(fp_line
+			(start -0.3 -0.15)
+			(end 0.3 -0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e57e2c79-1fb7-41e1-8f8e-0c127887106e")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "f34cd8f9-fc4c-49c0-8132-6298156ecd34")
 			(effects
@@ -3036,21 +3036,21 @@
 			)
 		)
 		(pad "" smd roundrect
-			(at -0.345 0 90)
+			(at -0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "71528602-d188-4122-ba01-896e5be7d208")
 		)
 		(pad "" smd roundrect
-			(at 0.345 0 90)
+			(at 0.345 0 180)
 			(size 0.318 0.36)
 			(layers "F.Paste")
 			(roundrect_rratio 0.25)
 			(uuid "9c0b661f-7646-4b50-9591-74062698dc08")
 		)
 		(pad "1" smd roundrect
-			(at -0.32 0 90)
+			(at -0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -3060,7 +3060,7 @@
 			(uuid "67ca9549-f17d-4338-a7e6-65f3ed1a87ec")
 		)
 		(pad "2" smd roundrect
-			(at 0.32 0 90)
+			(at 0.32 0 180)
 			(size 0.46 0.4)
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.25)
@@ -3085,13 +3085,13 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1691b0a4-6bed-4973-aec4-08a47899700b")
-		(at 235.35 54 -90)
+		(at 225 47.5)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R12"
-			(at 0 -1.65 90)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
-			(uuid "44852053-40ee-454b-9ebf-fd59975441b6")
+			(uuid "69462574-a2d9-4606-b444-4336a4ae0270")
 			(effects
 				(font
 					(size 1 1)
@@ -3100,9 +3100,9 @@
 			)
 		)
 		(property "Value" "20K"
-			(at 0 1.65 90)
+			(at 0 1.65 0)
 			(layer "F.Fab")
-			(uuid "4f3f3cd7-476a-4548-a3fb-b8bc588697f0")
+			(uuid "ae213bc6-900e-407c-9a59-7a8a60fbc8b7")
 			(effects
 				(font
 					(size 1 1)
@@ -3111,10 +3111,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "02f86cec-7938-431c-9e30-b5f754189b81")
+			(uuid "97371cbe-b6e9-4627-b8e3-263dbf17877f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3123,10 +3123,10 @@
 			)
 		)
 		(property "Description" "Resistor, 20K, 0.25W, Thick Film, 1206 Rohs Compliant: Yes"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e7993df5-fcd6-4c5f-8a26-33678c800b2d")
+			(uuid "c24a7177-9320-4fc5-8b18-915f9c156789")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3140,16 +3140,6 @@
 		(sheetfile "Leitor_De_Tensão.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.227064 0.735)
-			(end 0.227064 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3c96a395-a1e9-49ab-9bc3-7bd0e5a2b067")
-		)
-		(fp_line
 			(start -0.227064 -0.735)
 			(end 0.227064 -0.735)
 			(stroke
@@ -3160,24 +3150,14 @@
 			(uuid "403fe9d6-a662-4e95-b6f1-68c89877e17b")
 		)
 		(fp_line
-			(start -1.85 0.95)
-			(end -1.85 -0.95)
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "d9496ce0-933f-4bc2-84bd-62e4cab2a6e7")
-		)
-		(fp_line
-			(start 1.85 0.95)
-			(end -1.85 0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "fc71a34a-a1d1-4cba-8888-6cbbe9728ebb")
+			(layer "F.SilkS")
+			(uuid "3c96a395-a1e9-49ab-9bc3-7bd0e5a2b067")
 		)
 		(fp_line
 			(start -1.85 -0.95)
@@ -3190,6 +3170,16 @@
 			(uuid "492dbd8b-81fd-4b85-9aeb-b496aed5cc08")
 		)
 		(fp_line
+			(start -1.85 0.95)
+			(end -1.85 -0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d9496ce0-933f-4bc2-84bd-62e4cab2a6e7")
+		)
+		(fp_line
 			(start 1.85 -0.95)
 			(end 1.85 0.95)
 			(stroke
@@ -3200,24 +3190,14 @@
 			(uuid "bc303023-1ce5-4316-b362-48a316ee1fcf")
 		)
 		(fp_line
-			(start -1 0.625)
-			(end -1 -0.625)
+			(start 1.85 0.95)
+			(end -1.85 0.95)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "03cce56c-3bd6-4b29-917e-5d8a04228a64")
-		)
-		(fp_line
-			(start 1 0.625)
-			(end -1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "0c9a895f-267f-423b-b266-5f8c41279ed8")
+			(layer "F.CrtYd")
+			(uuid "fc71a34a-a1d1-4cba-8888-6cbbe9728ebb")
 		)
 		(fp_line
 			(start -1 -0.625)
@@ -3230,6 +3210,16 @@
 			(uuid "a24b138b-0a24-494f-ae05-ca0afcfe2085")
 		)
 		(fp_line
+			(start -1 0.625)
+			(end -1 -0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "03cce56c-3bd6-4b29-917e-5d8a04228a64")
+		)
+		(fp_line
 			(start 1 -0.625)
 			(end 1 0.625)
 			(stroke
@@ -3239,8 +3229,18 @@
 			(layer "F.Fab")
 			(uuid "1f897e41-059a-4073-997c-3642f3c23218")
 		)
+		(fp_line
+			(start 1 0.625)
+			(end -1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0c9a895f-267f-423b-b266-5f8c41279ed8")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "66221040-17fd-46d4-a783-1f375be1a0b3")
 			(effects
@@ -3251,7 +3251,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1 0 270)
+			(at -1 0)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -3261,7 +3261,7 @@
 			(uuid "624400f0-12ea-4fd0-bd5a-a6ac1f5c0727")
 		)
 		(pad "2" smd roundrect
-			(at 1 0 270)
+			(at 1 0)
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
@@ -3286,11 +3286,11 @@
 	(footprint "Capacitor_THT_Wurth:C_Wurth_WCAP-FTBP-P15L18W8H14"
 		(layer "F.Cu")
 		(uuid "183fd1ae-990d-458d-bf36-a0f2345f5acd")
-		(at 281.675 58.375 180)
+		(at 266 59)
 		(descr "Film Capacitors Boxed Type Metallized Polypropylene, body 18x8x14mm, https://www.we-online.com/en/components/products/WCAP-FTBP#/articles/WCAP-FTBP-15")
 		(tags "THT")
 		(property "Reference" "C26"
-			(at 7.5 -5.25 0)
+			(at 7.5 5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "20e45a20-f858-4fc6-a002-11a6036c60d9")
@@ -3302,7 +3302,7 @@
 			)
 		)
 		(property "Value" "220 nF"
-			(at 7.5 5.25 180)
+			(at 7.5 5.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3339,7 +3339,7 @@
 			)
 		)
 		(property "Manufacturer" "Wurth Elektronik"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3352,7 +3352,7 @@
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3365,7 +3365,7 @@
 			)
 		)
 		(property "Created Date" "20250416"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3378,7 +3378,7 @@
 			)
 		)
 		(property "Series" "WCAP-FTBP"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3391,7 +3391,7 @@
 			)
 		)
 		(property "Size" "P15L18W8H14"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3404,7 +3404,7 @@
 			)
 		)
 		(property "Mounting Technology" "THT"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3417,7 +3417,7 @@
 			)
 		)
 		(property "Part Number" "890303325010CS"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3430,7 +3430,7 @@
 			)
 		)
 		(property "Capacitance" "220 nF"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3443,7 +3443,7 @@
 			)
 		)
 		(property "Voltage" "630"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3456,7 +3456,7 @@
 			)
 		)
 		(property "C" "220 nF"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3469,7 +3469,7 @@
 			)
 		)
 		(property "VR (V (DC))" "630"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3482,7 +3482,7 @@
 			)
 		)
 		(property "dV/dt (V/us)" "220"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3495,7 +3495,7 @@
 			)
 		)
 		(property "DF @ 1 kHz (%)" "0.1"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3508,7 +3508,7 @@
 			)
 		)
 		(property "RISO" "30 Gohm"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3521,7 +3521,7 @@
 			)
 		)
 		(property "Operating Temperature" "-40 °C up to +105 °C"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3534,7 +3534,7 @@
 			)
 		)
 		(property "Pitch (mm)" "15.0"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3547,7 +3547,7 @@
 			)
 		)
 		(property "L (mm)" "18.0"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3560,7 +3560,7 @@
 			)
 		)
 		(property "W (mm)" "8.0"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3573,7 +3573,7 @@
 			)
 		)
 		(property "H (mm)" "14.0"
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3586,7 +3586,7 @@
 			)
 		)
 		(property "Critical Parameter" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -3637,7 +3637,7 @@
 			(uuid "7cca9a50-029f-4bfc-936c-0b0bcae3cb76")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 7.5 0 180)
+			(at 7.5 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "2af2d086-b772-4a67-8639-c7bcab0310e9")
@@ -3649,7 +3649,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0 180)
+			(at 0 0)
 			(size 1.65 1.65)
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
@@ -3660,7 +3660,7 @@
 			(uuid "8f4fd410-1789-4e01-834e-07f4ac137ed9")
 		)
 		(pad "2" thru_hole circle
-			(at 15 0 180)
+			(at 15 0)
 			(size 1.65 1.65)
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
@@ -3697,13 +3697,13 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1b66e5eb-a041-4ff3-ba3f-468cfe14b75d")
-		(at 233.1275 75.9175)
+		(at 221.5125 78)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C14"
-			(at 0 -1.7175 0)
+			(at 4.0625 0.0825 0)
 			(layer "F.SilkS")
-			(uuid "2a293164-53da-4081-b35b-9e93ba957da4")
+			(uuid "059a48d6-a141-4a69-a715-8b759b2f7730")
 			(effects
 				(font
 					(size 1 1)
@@ -3714,7 +3714,7 @@
 		(property "Value" "885012207080"
 			(at 0 1.85 0)
 			(layer "F.Fab")
-			(uuid "59f5f2e5-0bb2-4a9e-8c2a-eae290064540")
+			(uuid "de6269da-37e3-4a43-9ffd-fc865617b18b")
 			(effects
 				(font
 					(size 1 1)
@@ -3726,7 +3726,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "96e1eb3a-d2a3-4ebf-b66f-07a7d463d3c5")
+			(uuid "ae07d604-6060-4fb2-a783-f1c3f6e1a69e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3738,7 +3738,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0760ce64-f548-49b0-974b-2102cb5db546")
+			(uuid "e1d913b4-80df-4a81-a3aa-121ce26ae4d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4488,11 +4488,11 @@
 	(footprint "Inverter_Footprints:MGJ2D_7-PIN-SIP"
 		(layer "F.Cu")
 		(uuid "33206431-ec4c-4a76-acd4-307087ab1b77")
-		(at 244.35 66.51)
+		(at 238.75 64.97)
 		(property "Reference" "Fonte Isolada2"
 			(at 9.75 4.3335 180)
 			(layer "F.SilkS")
-			(uuid "5f8a6d2d-af28-4a0e-852a-ec9c9bc36c49")
+			(uuid "1bcd8e80-f03f-47ef-9d23-cbc6b0575567")
 			(effects
 				(font
 					(size 1 1)
@@ -4503,7 +4503,7 @@
 		(property "Value" "MGJ2D121805SC"
 			(at 9.75 10.85 0)
 			(layer "F.Fab")
-			(uuid "5e05cfe2-8de6-4424-8bea-c7f670f5c99f")
+			(uuid "f0f91d63-5f3b-4fdf-8ec9-409bd45fe9fd")
 			(effects
 				(font
 					(size 1 1)
@@ -4515,7 +4515,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8b235015-9ef7-4587-aca0-c8bdb1f67841")
+			(uuid "b7b2edf8-334a-4f4e-8555-a17b4b1868ea")
 			(effects
 				(font
 					(size 1 1)
@@ -4527,7 +4527,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c07e0887-8a02-4e3e-80f0-731e6a643d2f")
+			(uuid "ea15b791-02e0-4fba-94f8-7d67912f8380")
 			(effects
 				(font
 					(size 1 1)
@@ -4804,7 +4804,7 @@
 	(footprint "Resistor_SMD:R_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "3e189ea7-f4de-4558-83b6-b68a1351719c")
-		(at 273.827 88.235)
+		(at 272.4625 87.5)
 		(descr "Resistor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R4"
@@ -5005,13 +5005,13 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "473969af-70c6-4f4f-825b-f0cd35c90acd")
-		(at 261.625 89.85 -90)
+		(at 261.025 89.225 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C12"
 			(at -0.225 -1.85 270)
 			(layer "F.SilkS")
-			(uuid "0eaae966-ccf0-4997-aed9-a79b94dfbc53")
+			(uuid "4a31403e-e783-4be1-a278-d9f736e12ecc")
 			(effects
 				(font
 					(size 1 1)
@@ -5022,7 +5022,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.85 270)
 			(layer "F.Fab")
-			(uuid "22f10405-268f-4d18-9eac-febdafbff81f")
+			(uuid "435c2b37-c052-4b46-bd47-c2797afc32d0")
 			(effects
 				(font
 					(size 1 1)
@@ -5034,7 +5034,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ca14b11-36b2-44e3-9175-6ed6db6179ca")
+			(uuid "b85ea6e8-966e-4605-85fa-698eafd1b8b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5046,7 +5046,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f1c69336-1622-4830-a800-b69a840961d9")
+			(uuid "09d188ca-b3af-461c-a8c0-df0d083e0fb6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5453,7 +5453,7 @@
 	(footprint "Resistor_SMD:R_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "48e0d185-9a4a-4b7f-ade8-81366f2d0f27")
-		(at 270.022 72.6475 90)
+		(at 268.5 72.6475 90)
 		(descr "Resistor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R2"
@@ -5654,13 +5654,13 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "4a3a9dad-66d4-44b9-b70b-326aa4484169")
-		(at 243.975 84.875)
+		(at 237.355 85.575)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R6"
 			(at -0.025 -0.625 180)
 			(layer "F.SilkS")
-			(uuid "d602eaef-6e77-459a-84fd-a0954c31b303")
+			(uuid "314fc101-6bd4-4466-810c-c2b723a190e5")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -5671,7 +5671,7 @@
 		(property "Value" "100R"
 			(at 0 1.05 0)
 			(layer "F.Fab")
-			(uuid "d5d7c427-d2b9-4275-9339-65a9d55e27e3")
+			(uuid "049aece7-9311-4a47-8e72-a4c24ccf33df")
 			(effects
 				(font
 					(size 1 1)
@@ -5683,7 +5683,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a47ec218-1a90-4319-8fd4-7cb4fbe10b38")
+			(uuid "4f6fc2d4-0a71-4bba-83f8-3d346f640546")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5695,7 +5695,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c86f3747-27f1-4549-89ee-4ec5e08edd52")
+			(uuid "eecf1108-bb6c-4a41-92c3-e263e0d717a3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5849,7 +5849,7 @@
 	(footprint "Mounting_Wuerth:Mounting_Wuerth_WA-SMSR-M3_H2.6mm_ReverseMount_9775026360"
 		(layer "F.Cu")
 		(uuid "4f43ae45-1b3c-4296-b7cf-3a7922f6fcd7")
-		(at 221.7 103.825)
+		(at 209.05 103.825)
 		(descr "Mounting Hardware, inside through hole M3, height 2.6, Wuerth electronics 9775026360 (https://www.we-online.com/components/products/datasheet/9775026360R.pdf), generated with kicad-footprint-generator")
 		(tags "Mounting M3 9775026360")
 		(property "Reference" "A2"
@@ -6561,13 +6561,13 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "53a58826-3c53-4790-aa42-80038b335c53")
-		(at 243.92 83.35 180)
+		(at 237.3 84.05 180)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R5"
 			(at -0.005 0.625 180)
 			(layer "F.SilkS")
-			(uuid "88e2a56a-37dd-42cd-9513-b37b3ee84941")
+			(uuid "18e63cec-67ff-490e-b747-b0d34a6cc3a3")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -6578,7 +6578,7 @@
 		(property "Value" "100R"
 			(at 0 1.05 180)
 			(layer "F.Fab")
-			(uuid "79968b7a-4324-48a1-9d01-839ce1a47898")
+			(uuid "abf762e5-f9ca-4bf8-8184-857783a49d35")
 			(effects
 				(font
 					(size 1 1)
@@ -6590,7 +6590,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6976c2c8-5866-46ff-a1d0-57f1e00150e6")
+			(uuid "3512406d-d620-4b63-8290-12d69900d34f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6602,7 +6602,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eadd6df4-cfe0-41ae-bb71-e5d282a597ba")
+			(uuid "5861ca9b-7b37-4de3-a0c1-bc001b66e805")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6756,13 +6756,13 @@
 	(footprint "Mounting_Wuerth:Mounting_Wuerth_WA-SMSR-M3_H2.6mm_ReverseMount_9775026360"
 		(layer "F.Cu")
 		(uuid "5c436211-5169-4e35-8329-5b4ef55da8c7")
-		(at 221.125 47)
+		(at 208.475 47)
 		(descr "Mounting Hardware, inside through hole M3, height 2.6, Wuerth electronics 9775026360 (https://www.we-online.com/components/products/datasheet/9775026360R.pdf), generated with kicad-footprint-generator")
 		(tags "Mounting M3 9775026360")
 		(property "Reference" "A1"
 			(at 0.075 4.7 0)
 			(layer "F.SilkS")
-			(uuid "7fb09e77-240b-46b5-8729-d1a26a14317c")
+			(uuid "6e2b5680-5415-44ef-9f5a-6247c59f0e0b")
 			(effects
 				(font
 					(size 1 1)
@@ -6773,7 +6773,7 @@
 		(property "Value" "9775031360R"
 			(at 0 4.65 0)
 			(layer "F.Fab")
-			(uuid "5d6d2e52-57ad-4c50-9d2c-f558001a9084")
+			(uuid "89bd06e9-d47b-4855-b9e7-bea37e7a3861")
 			(effects
 				(font
 					(size 1 1)
@@ -6785,7 +6785,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5f02c5d6-9f67-4398-84ab-ac92cf5f53ae")
+			(uuid "a2071dcb-1f63-4aac-b621-75ae88ceb55e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6797,7 +6797,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f825c2d4-e845-4600-a4e4-1ecfe5b01b72")
+			(uuid "e33adaf3-a9cc-4ad5-9a6d-d5cca81c94af")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7468,13 +7468,13 @@
 	(footprint "Inverter_Footprints:L4931CDT33TR"
 		(layer "F.Cu")
 		(uuid "5dbb4f7a-9eff-4f58-b4c5-994759eef8ca")
-		(at 234.85 81.9 90)
+		(at 221.5 85 90)
 		(descr "DPAK_12")
 		(tags "Integrated Circuit")
 		(property "Reference" "IC1"
 			(at 0 0 270)
 			(layer "F.SilkS")
-			(uuid "1a4b812b-5b27-4640-a616-5e82a8df41a9")
+			(uuid "bb922d35-1c7f-41f2-8f77-48a963db667c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7486,7 +7486,7 @@
 			(at 0 0.3 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "1d1377e4-7f39-4266-9568-5f2659db243a")
+			(uuid "25c060ab-43b8-484c-9320-8e929d348f19")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7498,7 +7498,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "13d358ae-2ed9-4b23-a265-9e64b4348ec4")
+			(uuid "0588ac22-9378-4280-8b44-f2584eea91e6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7510,7 +7510,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "29416aab-d71d-4203-832b-ea924bcf4ea4")
+			(uuid "d45cab02-82f6-4449-b481-626a63feb7b4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7782,13 +7782,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "61f4631f-9248-46c0-9b61-89d714b1e2a7")
-		(at 243.84 68.79 -90)
+		(at 238 67.68 -90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C2"
 			(at 0.055 0.63 270)
 			(layer "F.SilkS")
-			(uuid "20da5151-7037-4166-9f33-8cc7f511e9a3")
+			(uuid "91ef299a-ac35-480d-a6ce-46afce755f37")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -7799,7 +7799,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.05 270)
 			(layer "F.Fab")
-			(uuid "71c48ad0-16e6-4573-a713-898e28ea05a5")
+			(uuid "9a0427ba-129e-4e13-ae5c-ac57f7833319")
 			(effects
 				(font
 					(size 1 1)
@@ -7811,7 +7811,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7655a9fe-d469-4eb5-b656-67f399cc34a9")
+			(uuid "f8638dd1-3dc5-4c6f-a38f-b628ff13b761")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7823,7 +7823,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "584beb48-82d7-44a9-a879-b1eb45d6cbf2")
+			(uuid "1f55477c-eabc-44a0-adba-652829a60f42")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8224,13 +8224,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "62aa2b89-318b-482f-b60d-ae8a1bdc405b")
-		(at 264.505 68.85 -90)
+		(at 259.5 69 -90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C5"
 			(at -0.005 -0.75 270)
 			(layer "F.SilkS")
-			(uuid "60b80e8d-fe30-4dca-a083-0fd74e6b52f9")
+			(uuid "b9fd0974-a768-4648-9f0f-b9423344cd9c")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -8241,7 +8241,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.05 270)
 			(layer "F.Fab")
-			(uuid "497385f1-13f7-4e85-89ca-59348017c3b8")
+			(uuid "7a24c4d6-85bc-4fcc-90f5-305305cf3cea")
 			(effects
 				(font
 					(size 1 1)
@@ -8253,7 +8253,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "30c90e55-8242-4255-bb13-37fe591f9465")
+			(uuid "37620875-4e72-4669-b2ef-79cacf8afaab")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8265,7 +8265,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7bb3eab9-15c1-4227-8573-11caa40b3577")
+			(uuid "4b06ab90-e2a4-4ae9-8ade-95b5bbc146c6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8666,13 +8666,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "633a3b2c-0a0b-401b-81d3-36297ecf33c4")
-		(at 232.625 70.325 180)
+		(at 224.5 69.5 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C22"
-			(at 0 -1.68 180)
+			(at 0.075 -1.5 180)
 			(layer "F.SilkS")
-			(uuid "f71e9088-38f4-4e03-be91-549c126b81a4")
+			(uuid "ee17e299-37b8-47f8-9cc1-1e32ae8847c0")
 			(effects
 				(font
 					(size 1 1)
@@ -8683,7 +8683,7 @@
 		(property "Value" "885012108022"
 			(at 0 1.68 180)
 			(layer "F.Fab")
-			(uuid "4ebcdc9f-4eed-4d19-b397-cb2f10edb721")
+			(uuid "b8bcd1e2-c246-4f7f-aeb3-d0c4d9b9477e")
 			(effects
 				(font
 					(size 1 1)
@@ -8695,7 +8695,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2d68bf6-fc5f-4641-a2fb-e54ed7e3c062")
+			(uuid "0a60fbf4-9be0-4be1-a16e-6fe148e33410")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8707,7 +8707,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4a0641fe-a4db-43d7-b49e-5c34700efdc6")
+			(uuid "b43e052b-2a68-4803-b3fd-cc701fee3a4b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8984,11 +8984,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "69b2ebf7-ab75-4bb9-8c20-32b2181e3aef")
-		(at 260.025 57.975 -90)
+		(at 240 47.55 -90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R9"
-			(at 3.375 0 90)
+			(at -2.95 0 180)
 			(layer "F.SilkS")
 			(uuid "94c07877-178a-4b88-b56d-8aaade996d01")
 			(effects
@@ -9185,13 +9185,13 @@
 	(footprint "Capacitor_SMD:C_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "6bb4507e-3aa2-4673-8dcb-a8cd57b895a3")
-		(at 261.6 81.625 -90)
+		(at 261 81 -90)
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C10"
 			(at 0 -1.85 270)
 			(layer "F.SilkS")
-			(uuid "73b18407-4b65-4b73-91e5-acdfb7fe3efb")
+			(uuid "27be5c49-fdaf-4e44-a33d-8bcaeacc0da2")
 			(effects
 				(font
 					(size 1 1)
@@ -9202,7 +9202,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.85 270)
 			(layer "F.Fab")
-			(uuid "1479e11b-8be5-4645-a748-48bbfe79701e")
+			(uuid "f0ebb437-69f4-4993-838c-59c15205365e")
 			(effects
 				(font
 					(size 1 1)
@@ -9214,7 +9214,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "41f503a2-a397-41de-82bb-5891db136443")
+			(uuid "3d56c8da-ca91-4ab6-a650-128e9f643533")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9226,7 +9226,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "63afb227-6ab0-4463-95fa-3c4010f18843")
+			(uuid "3fd3f0cb-981c-4af2-89cb-c2677fa676f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9633,11 +9633,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7f82e27a-cff1-48e4-a4a5-000abcee3792")
-		(at 257.75 57.975 90)
+		(at 236 47.55 90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R10"
-			(at -3.85 0 90)
+			(at 2.95 0 180)
 			(layer "F.SilkS")
 			(uuid "58f0c3a1-b643-4c5c-8c38-793dcad8b689")
 			(effects
@@ -9834,13 +9834,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "86dc1328-286b-4071-b959-dfbf9bed9101")
-		(at 264.48 67.24 -90)
+		(at 259.5 66.82 -90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C6"
 			(at -0.025 -0.705 90)
 			(layer "F.SilkS")
-			(uuid "70b0daab-79d4-4b9b-96f6-d8599665588b")
+			(uuid "bf7bdae3-b75d-4c84-9600-cf0539024d5d")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -9851,7 +9851,7 @@
 		(property "Value" "885012108022"
 			(at 0 1.05 90)
 			(layer "F.Fab")
-			(uuid "198b58e1-d04c-4078-a7e8-ff08740a204a")
+			(uuid "7d56acc3-e856-448d-a3f8-d795f6e77420")
 			(effects
 				(font
 					(size 1 1)
@@ -9863,7 +9863,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e81fc154-0eda-4ea5-99da-65646ff556da")
+			(uuid "fa7b34e1-4ab7-4775-bfa2-5911f2be21a4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9875,7 +9875,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "db80a086-30a3-4a97-8cbc-5588720731ae")
+			(uuid "fc2e458a-9ea3-48cf-af29-4458b643b91d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10146,13 +10146,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "8fb32590-81e4-47ba-8773-74df80a5debc")
-		(at 247.075 79.275 90)
+		(at 240 79.82 90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C7"
 			(at 1.225 0.025 90)
 			(layer "F.SilkS")
-			(uuid "33f300d2-61aa-4b67-872c-42f047013adc")
+			(uuid "55bb0dae-ceab-44ab-8151-ba7d4f288796")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -10163,7 +10163,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.05 90)
 			(layer "F.Fab")
-			(uuid "1bb999c3-c045-4795-9238-7c71a9493928")
+			(uuid "ca0c9dbd-1084-4942-9c10-4988647dfa42")
 			(effects
 				(font
 					(size 1 1)
@@ -10175,7 +10175,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "907f2051-dcd2-4f37-899a-b70eda0894e8")
+			(uuid "ddcec16f-cf63-44fe-9e5f-1d57abbd1853")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10187,7 +10187,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "df91fd55-c938-4a60-a079-59cefa7a31c2")
+			(uuid "75e2c462-1270-4b36-a1c2-5d46150c5fa2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10528,7 +10528,7 @@
 			(uuid "61c6d1de-8daf-4f01-8dc7-9f49bc33185b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at -0.18 0 90)
 			(layer "F.Fab")
 			(uuid "bf12fb08-5906-41fc-8110-46b692356248")
 			(effects
@@ -10588,13 +10588,13 @@
 	(footprint "Inductor_SMD:L_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "8fcda7e6-039b-4ada-954e-b86d362a48bb")
-		(at 238.025 75.95 180)
+		(at 221.5 74.5 180)
 		(descr "Inductor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 80, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "inductor")
 		(property "Reference" "FB1"
-			(at -0.025 1.75 0)
+			(at -4.075 0 0)
 			(layer "F.SilkS")
-			(uuid "405b231e-a56c-4e2f-9d6e-8576f55de02f")
+			(uuid "19b272d7-5019-4d2e-a143-fcfe32fec4f6")
 			(effects
 				(font
 					(size 1 1)
@@ -10605,7 +10605,7 @@
 		(property "Value" "0,2A"
 			(at 0 1.9 0)
 			(layer "F.Fab")
-			(uuid "a678c45f-5db5-4eff-ab66-81f30a8d184b")
+			(uuid "074e1ab5-69a4-4d1e-b7f2-427c4f91cd5a")
 			(effects
 				(font
 					(size 1 1)
@@ -10617,7 +10617,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "697da329-0068-47e3-a440-cf484b1fe3b4")
+			(uuid "ed06823c-0544-4d47-9d69-b1043ee4c89a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10629,7 +10629,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d0d03367-11dc-47c3-9409-4226898ed8a7")
+			(uuid "6742791d-cb4b-4d0d-80c0-5ab110901c7e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10776,11 +10776,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "90d3c28a-a01d-4fcf-802f-f576b0be2435")
-		(at 255.425 57.975 -90)
+		(at 232 47.55 -90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R11"
-			(at 3.825 0.05 90)
+			(at -2.95 0 180)
 			(layer "F.SilkS")
 			(uuid "79662fc9-39df-44ca-8d86-27624d846083")
 			(effects
@@ -10977,7 +10977,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "a27a0d78-d86d-4917-9fcf-eb246a2b8f65")
-		(at 273.3 79.35)
+		(at 272.45 78.5)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C23"
@@ -11425,13 +11425,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "a2d58268-cae2-4086-b444-2bb18d01baaf")
-		(at 233.075 48.575 90)
+		(at 239 54.05 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C18"
 			(at 0 -1.68 90)
 			(layer "F.SilkS")
-			(uuid "c67fb87b-6033-48ea-ad83-6fbdb4389ed3")
+			(uuid "94b99e00-2a44-4466-8e9c-ef8c8a5db3af")
 			(effects
 				(font
 					(size 1 1)
@@ -11442,7 +11442,7 @@
 		(property "Value" "0.1µF"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "827bd856-1e2f-4395-b90a-749efe6efe22")
+			(uuid "0748d70a-ca8a-46c8-9e15-c32b4dc10cb5")
 			(effects
 				(font
 					(size 1 1)
@@ -11454,7 +11454,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e3a6514-7339-416d-8ab1-cb44691bae53")
+			(uuid "2804ff3c-a635-4e41-8c8c-340d13c08cd4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11466,7 +11466,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5ebd4d42-b8e0-48cc-9775-b96b7b9afab8")
+			(uuid "b26911a4-7cac-45b0-833a-86e57ce6fc89")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11475,7 +11475,7 @@
 			)
 		)
 		(property "WIDTH" "1.6mm"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11488,7 +11488,7 @@
 			)
 		)
 		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11501,7 +11501,7 @@
 			)
 		)
 		(property "CASE/PACKAGE" "1206"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11514,7 +11514,7 @@
 			)
 		)
 		(property "INSULATION RESISTANCE" "3.3GΩ"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11527,7 +11527,7 @@
 			)
 		)
 		(property "VOLTAGE RATING" "16V"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11540,7 +11540,7 @@
 			)
 		)
 		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11553,7 +11553,7 @@
 			)
 		)
 		(property "THICKNESS" "1.0414mm"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11566,7 +11566,7 @@
 			)
 		)
 		(property "CASE CODE (METRIC)" "3216"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11579,7 +11579,7 @@
 			)
 		)
 		(property "LENGTH" "3.2mm"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11592,7 +11592,7 @@
 			)
 		)
 		(property "ROHS" "Compliant"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11605,7 +11605,7 @@
 			)
 		)
 		(property "VOLTAGE RATING (DC)" "16V"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11618,7 +11618,7 @@
 			)
 		)
 		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11631,7 +11631,7 @@
 			)
 		)
 		(property "CAPACITANCE" "150nF"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11644,7 +11644,7 @@
 			)
 		)
 		(property "MOUNT" "Surface Mount"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11657,7 +11657,7 @@
 			)
 		)
 		(property "TOLERANCE" "10%"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11670,7 +11670,7 @@
 			)
 		)
 		(property "DIELECTRIC" "X7R"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11683,7 +11683,7 @@
 			)
 		)
 		(property "HEIGHT" "950µm"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -11701,16 +11701,6 @@
 		(sheetfile "Leitor_De_Tensão.kicad_sch")
 		(attr smd)
 		(fp_line
-			(start -0.261252 -0.735)
-			(end 0.261252 -0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "6bc5c276-3faf-48e5-b911-11666d3cd928")
-		)
-		(fp_line
 			(start -0.261252 0.735)
 			(end 0.261252 0.735)
 			(stroke
@@ -11721,34 +11711,14 @@
 			(uuid "a6323914-3118-4aa5-9862-be5b37dbcc6a")
 		)
 		(fp_line
-			(start 1.7 -0.98)
-			(end 1.7 0.98)
+			(start -0.261252 -0.735)
+			(end 0.261252 -0.735)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "56d418d4-55c8-4375-8d65-dbf7ef7c35ca")
-		)
-		(fp_line
-			(start -1.7 -0.98)
-			(end 1.7 -0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "c3fc6522-fc4e-4e4f-894d-67a9a955c7e9")
-		)
-		(fp_line
-			(start 1.7 0.98)
-			(end -1.7 0.98)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "72f0b365-973e-4005-b471-f695700edfb1")
+			(layer "F.SilkS")
+			(uuid "6bc5c276-3faf-48e5-b911-11666d3cd928")
 		)
 		(fp_line
 			(start -1.7 0.98)
@@ -11761,24 +11731,44 @@
 			(uuid "5bdcf5f6-0548-42b6-a74e-247fa5ceaf32")
 		)
 		(fp_line
-			(start 1 -0.625)
-			(end 1 0.625)
+			(start 1.7 0.98)
+			(end -1.7 0.98)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "54b485fb-57f7-45f1-a53e-280776dccd12")
+			(layer "F.CrtYd")
+			(uuid "72f0b365-973e-4005-b471-f695700edfb1")
 		)
 		(fp_line
-			(start -1 -0.625)
-			(end 1 -0.625)
+			(start -1.7 -0.98)
+			(end 1.7 -0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c3fc6522-fc4e-4e4f-894d-67a9a955c7e9")
+		)
+		(fp_line
+			(start 1.7 -0.98)
+			(end 1.7 0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "56d418d4-55c8-4375-8d65-dbf7ef7c35ca")
+		)
+		(fp_line
+			(start -1 0.625)
+			(end -1 -0.625)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "a08d650b-784a-453a-a8d7-29e08794a1f0")
+			(uuid "3903aba1-51f8-48a4-85f0-d17e9ac7a58c")
 		)
 		(fp_line
 			(start 1 0.625)
@@ -11791,14 +11781,24 @@
 			(uuid "c615541e-036e-4d48-8dd7-20ef82409701")
 		)
 		(fp_line
-			(start -1 0.625)
-			(end -1 -0.625)
+			(start -1 -0.625)
+			(end 1 -0.625)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "3903aba1-51f8-48a4-85f0-d17e9ac7a58c")
+			(uuid "a08d650b-784a-453a-a8d7-29e08794a1f0")
+		)
+		(fp_line
+			(start 1 -0.625)
+			(end 1 0.625)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "54b485fb-57f7-45f1-a53e-280776dccd12")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
@@ -11812,7 +11812,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.95 0 90)
+			(at -0.95 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11822,7 +11822,7 @@
 			(uuid "f0e1e556-9048-4992-b4bf-4d6b833ebc5d")
 		)
 		(pad "2" smd roundrect
-			(at 0.95 0 90)
+			(at 0.95 0 270)
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -11847,13 +11847,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "a73e0a4d-c5ea-4be3-b5bf-9df5d7633031")
-		(at 265.2 95.98 -90)
+		(at 259.5 97.655 -90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C4"
 			(at 0.02 -0.75 90)
 			(layer "F.SilkS")
-			(uuid "8b119790-cd53-4d90-876d-a66ea635d79b")
+			(uuid "c5a513e0-9ad9-4125-9b99-bd149641852a")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -11864,7 +11864,7 @@
 		(property "Value" "885012108022"
 			(at 0 1.05 90)
 			(layer "F.Fab")
-			(uuid "28b164a4-ca22-402b-ac3a-1d24a74e41e8")
+			(uuid "a194a0e5-0d0c-4a3d-94e7-95f93f67ba3d")
 			(effects
 				(font
 					(size 1 1)
@@ -11876,7 +11876,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8fb43dd9-58f0-4143-bc28-36dc7ad9c085")
+			(uuid "805512c4-cb05-4602-bcf4-1be72b9acfad")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11888,7 +11888,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf40c98c-f9a9-43f4-9c8e-309b336008ec")
+			(uuid "fdb131bc-aa6b-42e2-a656-b0f09cb3474d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12159,11 +12159,11 @@
 	(footprint "Inverter_Footprints:MGJ2D_7-PIN-SIP"
 		(layer "F.Cu")
 		(uuid "a9292a13-aef4-4794-8970-9bbe89637296")
-		(at 244.29 95.121137)
+		(at 238.73 96.1665)
 		(property "Reference" "Fonte Isolada1"
 			(at 9.55 6.2835 0)
 			(layer "F.SilkS")
-			(uuid "a3d1185b-e0f2-41fd-b3c4-490ca7807b94")
+			(uuid "34023cdf-cf61-4c26-a12a-595a815ad5c6")
 			(effects
 				(font
 					(size 1 1)
@@ -12174,7 +12174,7 @@
 		(property "Value" "MGJ2D121805SC"
 			(at 9.75 10.85 0)
 			(layer "F.Fab")
-			(uuid "944ad0a7-e02e-48a7-b394-003fac3c715b")
+			(uuid "fb653857-6b45-42a2-9280-c729b1a97d4f")
 			(effects
 				(font
 					(size 1 1)
@@ -12186,7 +12186,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8328cb3-c7b9-4369-8fd6-a79f18b0d9a6")
+			(uuid "4c4022a6-ef83-4c14-adfc-8ed556e09ddb")
 			(effects
 				(font
 					(size 1 1)
@@ -12198,7 +12198,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5bdab589-82d6-4d6f-9a7d-b279fa6816e5")
+			(uuid "131ce394-00cc-4ea1-80bc-2ddbcc4d7bf8")
 			(effects
 				(font
 					(size 1 1)
@@ -12475,13 +12475,13 @@
 	(footprint "Resistor_SMD:R_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "b26ff386-3e0e-4388-90db-651ed1d76e0a")
-		(at 243.94 86.3)
+		(at 237.32 87)
 		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R7"
 			(at 0.01 -0.625 0)
 			(layer "F.SilkS")
-			(uuid "cb559121-8b22-4a87-a19e-eccc310f6de5")
+			(uuid "cc3a2cb9-a0e9-4aa0-82ce-94904c0977f3")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -12492,7 +12492,7 @@
 		(property "Value" "100R"
 			(at 0 1.05 0)
 			(layer "F.Fab")
-			(uuid "9ac7e4ca-91a0-42ab-bff8-b83786551577")
+			(uuid "8f91349b-cf7e-43c4-8363-98efd344e61e")
 			(effects
 				(font
 					(size 1 1)
@@ -12504,7 +12504,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5643bf30-e864-42e1-8de6-ee3939e61520")
+			(uuid "e7c58c25-31b7-4dc4-83c5-83c6ebfac499")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12516,7 +12516,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1b81a47-e5f2-4216-b5e6-00affe67b3ba")
+			(uuid "7f336382-d927-478a-b46b-991dcfe477c2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12871,7 +12871,7 @@
 	(footprint "REDCUBE_THT_Wurth:MP_Wurth_WP-BUTR_7460307"
 		(layer "F.Cu")
 		(uuid "bfa3a078-6338-4006-82dc-e0c545ec90cc")
-		(at 266.975 48.05)
+		(at 254 48)
 		(descr "REDCUBE PRESS-FIT with internal thread, two-rows, body 9x9x7mm, https://www.we-online.com/en/components/products/datasheet/7460307?ki")
 		(tags "THT")
 		(property "Reference" "HV-1"
@@ -13469,13 +13469,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "c63d3924-e020-4940-a092-4314d0306b3f")
-		(at 246.075 83.375)
+		(at 240.75 84)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C15"
 			(at 0 -0.625 180)
 			(layer "F.SilkS")
-			(uuid "332222b6-7465-4a4e-97b2-afbce8b749ab")
+			(uuid "00785a38-a08b-4175-9c95-cd449c85f761")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -13486,7 +13486,7 @@
 		(property "Value" "885012207080"
 			(at 0 1.05 0)
 			(layer "F.Fab")
-			(uuid "16a623e5-c78c-4ce9-83da-0560f6921294")
+			(uuid "5390d793-394b-4dd5-acf6-c1affcfb0c27")
 			(effects
 				(font
 					(size 1 1)
@@ -13498,7 +13498,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ab2241c9-648e-48f0-8210-9644412d35ad")
+			(uuid "c046daea-7ad8-4b3b-b19d-987e392ec9c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13510,7 +13510,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "10f0d912-7dfa-4b17-a707-5f358e40ef7f")
+			(uuid "af1e83be-ba08-4853-81c7-6ce9c1aa0ac1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13898,13 +13898,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "c90ae6f8-48e8-424b-a72b-04ff5f3766e6")
-		(at 231.375 54.575 180)
+		(at 224.95 51 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C21"
-			(at 2.325 0.3 270)
+			(at 0.05 1.5 0)
 			(layer "F.SilkS")
-			(uuid "be1a79d8-a8e3-47ba-8a3e-993c133f4ba8")
+			(uuid "a5debf62-2994-4e25-95ef-e3495a3a43e3")
 			(effects
 				(font
 					(size 1 1)
@@ -13915,7 +13915,7 @@
 		(property "Value" "885012108022"
 			(at 0 1.68 180)
 			(layer "F.Fab")
-			(uuid "5fc970d6-ad8b-4fe4-b1aa-68b12f9d930e")
+			(uuid "eaea652f-dd02-4d51-962f-f6ef76ecf837")
 			(effects
 				(font
 					(size 1 1)
@@ -13927,7 +13927,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a5d68789-608f-4f5e-8eff-17cc64144f5b")
+			(uuid "9165f319-6e41-419b-b51d-8cff3859e524")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13939,7 +13939,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ddc3a74f-f593-42ef-990d-7280e84e4bb7")
+			(uuid "db125054-885d-477d-879b-a496dd02bc5f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14170,7 +14170,7 @@
 			(uuid "46e479f5-b6d5-460a-8d8e-4c4e7b997b53")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0.025 0 180)
 			(layer "F.Fab")
 			(uuid "5125ff53-1dfb-4d33-80a3-1416ac9dd331")
 			(effects
@@ -14216,7 +14216,7 @@
 	(footprint "Resistor_SMD:R_1210_3225Metric"
 		(layer "F.Cu")
 		(uuid "caed177b-9a77-4d90-b858-452271e4220b")
-		(at 273.802 91.46)
+		(at 272.4625 92)
 		(descr "Resistor SMD 1210 (3225 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R3"
@@ -15015,7 +15015,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "ce5a1588-b08d-4642-90b6-ef4d9122b67a")
-		(at 273.75 96.4 180)
+		(at 272.45 97.5 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C11"
@@ -15463,13 +15463,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "d20cabf4-eb70-4440-bb9e-ca6e0bf2d32c")
-		(at 243.75 96.355 -90)
+		(at 238 98.155 -90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0 0.65 90)
+			(at 0 1 90)
 			(layer "F.SilkS")
-			(uuid "b0de774c-db23-4b9a-bf23-407d939ca467")
+			(uuid "cbb93285-66ef-42fb-9af8-9c6ae5c6883f")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -15480,7 +15480,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.05 90)
 			(layer "F.Fab")
-			(uuid "9f7061e9-ac72-4e66-bf7f-e341cd03528a")
+			(uuid "0287b866-ac11-4816-b7a9-f94585ee2fe7")
 			(effects
 				(font
 					(size 1 1)
@@ -15492,7 +15492,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "adf3f11b-4c58-4883-8960-fd31f6619c91")
+			(uuid "874e9d57-de7b-439e-b777-e3fbef276c78")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15504,7 +15504,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "32b7daf1-530a-4ce4-95c5-d2c94ac74086")
+			(uuid "c9fc558f-45a9-411e-91bf-af5197422a81")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15905,7 +15905,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "df7f4fd2-8b0a-4233-8e25-773d852e5ecb")
-		(at 273.75 98.475)
+		(at 272.45 100.5)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C24"
@@ -16353,11 +16353,11 @@
 	(footprint "Inverter_Footprints:SOIC127P1150X331-8N"
 		(layer "F.Cu")
 		(uuid "e1aa2484-10c1-43c2-b8b7-4c0427d70397")
-		(at 232.55 62.5 -90)
+		(at 224.595 60.825 -90)
 		(property "Reference" "IC2"
 			(at -1.875 3.775 90)
 			(layer "F.SilkS")
-			(uuid "e18d0c0e-6bf8-43dd-8863-1d0aa011738b")
+			(uuid "7e58bc39-280c-4324-b641-d052f5b7ba5b")
 			(effects
 				(font
 					(size 1 1)
@@ -16368,7 +16368,7 @@
 		(property "Value" "ACPL-C87B-000E"
 			(at -0.05 3.725 90)
 			(layer "F.Fab")
-			(uuid "d1b45a6c-7755-48bb-a419-a99f73ae9f62")
+			(uuid "cca79eb1-ca65-4285-a742-93ef22ed7f6b")
 			(effects
 				(font
 					(size 1 1)
@@ -16380,7 +16380,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb0adee8-e0aa-4e67-ad8c-47b812df5384")
+			(uuid "b3c31b5f-a79b-4472-9505-2df2040d071c")
 			(effects
 				(font
 					(size 1 1)
@@ -16392,7 +16392,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "45540844-0418-44be-8753-cc14d16c953d")
+			(uuid "6338c26b-041a-40c8-a037-2cabc80293c2")
 			(effects
 				(font
 					(size 1 1)
@@ -16743,11 +16743,11 @@
 	(footprint "Inverter_Footprints:LDK320ADU30R"
 		(layer "F.Cu")
 		(uuid "e270ae58-1ffd-4ff4-a320-661c9526c3d1")
-		(at 237.05 46.95 -90)
+		(at 233.712 56 90)
 		(property "Reference" "U2"
 			(at 0 -4.187 90)
 			(layer "F.SilkS")
-			(uuid "b03fc9c3-9d6a-4608-a53b-4d6311ebe348")
+			(uuid "bef16e78-2418-446c-abb0-1a4b614efb77")
 			(effects
 				(font
 					(size 1 1)
@@ -16758,7 +16758,7 @@
 		(property "Value" "L78L05ABUTR"
 			(at 0 2.613 90)
 			(layer "F.Fab")
-			(uuid "48c90d22-16f8-48f9-aa40-36e7ca3f5b31")
+			(uuid "d40d37d2-10fd-48da-a339-14eae29dd643")
 			(effects
 				(font
 					(size 1 1)
@@ -16770,7 +16770,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fdc870f3-457b-4b5f-a890-768b16f2edc2")
+			(uuid "1702376d-9c1d-4ab5-82b4-1a7f97842dbc")
 			(effects
 				(font
 					(size 1 1)
@@ -16782,7 +16782,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "487dc874-d947-44f4-888d-f3e1701e1536")
+			(uuid "a91e43b6-ae27-4236-b154-1386f2044ced")
 			(effects
 				(font
 					(size 1 1)
@@ -16791,7 +16791,7 @@
 			)
 		)
 		(property "PACKAGEVERSION" "2011"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16804,7 +16804,7 @@
 			)
 		)
 		(property "DATASHEETVERSION" "1/02/2011"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16817,7 +16817,7 @@
 			)
 		)
 		(property "PACKAGEDESCRIPTION" "3-Pin SOT-89 Package 1.5 mm Pitch, 4.1 mm Lead Span"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16830,7 +16830,7 @@
 			)
 		)
 		(property "PACKAGEREFERENCE" "SOT-89"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16843,7 +16843,7 @@
 			)
 		)
 		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16856,7 +16856,7 @@
 			)
 		)
 		(property "COMPONENTLINK1URL" "http://www.st.com"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16869,7 +16869,7 @@
 			)
 		)
 		(property "COMPONENTLINK1DESCRIPTION" "Manufacturer URL"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16882,7 +16882,7 @@
 			)
 		)
 		(property "COMPONENTLINK2URL" "http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/DATASHEET/CD00000446.pdf"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -16899,44 +16899,14 @@
 		(sheetname "/U_Leitor_De_Tensão/")
 		(sheetfile "Leitor_De_Tensão.kicad_sch")
 		(fp_line
-			(start -2.25 1.223)
-			(end -2 1.223)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "94a1c1c0-2b4e-4ddb-b90e-b441d0405677")
-		)
-		(fp_line
-			(start -2.25 1.223)
-			(end -2.25 -1.223)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "6f938a4c-6261-470c-bdc2-daa56c28af09")
-		)
-		(fp_line
-			(start 2 1.223)
-			(end 2.25 1.223)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f1edd0bf-3fb8-44e1-9c87-7bb81087c61c")
-		)
-		(fp_line
-			(start 2.25 1.223)
+			(start 1.2 -1.223)
 			(end 2.25 -1.223)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "1a7af88d-7407-4fa6-ba37-6b6b47a44ac2")
+			(uuid "a1b44dc2-f0e7-4b6a-a503-4ab91bb85481")
 		)
 		(fp_line
 			(start -2.25 -1.223)
@@ -16949,44 +16919,44 @@
 			(uuid "4328dc15-91d9-4c20-8210-3590d77084c3")
 		)
 		(fp_line
-			(start 1.2 -1.223)
+			(start 2.25 1.223)
 			(end 2.25 -1.223)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a1b44dc2-f0e7-4b6a-a503-4ab91bb85481")
+			(uuid "1a7af88d-7407-4fa6-ba37-6b6b47a44ac2")
 		)
 		(fp_line
-			(start -3.25 2.913)
-			(end 3.25 2.913)
+			(start 2 1.223)
+			(end 2.25 1.223)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "Eco2.User")
-			(uuid "0acc5f8d-30d7-40d8-bb19-d645e51421dc")
+			(layer "F.SilkS")
+			(uuid "f1edd0bf-3fb8-44e1-9c87-7bb81087c61c")
 		)
 		(fp_line
-			(start -3.25 2.913)
-			(end -3.25 -3.438)
+			(start -2.25 1.223)
+			(end -2.25 -1.223)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "Eco2.User")
-			(uuid "f692e8b6-6f2f-412a-8067-daa0d25ebf1e")
+			(layer "F.SilkS")
+			(uuid "6f938a4c-6261-470c-bdc2-daa56c28af09")
 		)
 		(fp_line
-			(start 3.25 2.913)
-			(end 3.25 -3.438)
+			(start -2.25 1.223)
+			(end -2 1.223)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
-			(layer "Eco2.User")
-			(uuid "19b0b567-cdc9-4ce7-8a5f-7f74588f4dd9")
+			(layer "F.SilkS")
+			(uuid "94a1c1c0-2b4e-4ddb-b90e-b441d0405677")
 		)
 		(fp_line
 			(start -3.25 -3.438)
@@ -16999,24 +16969,44 @@
 			(uuid "dfec2bca-315b-4a0b-b6ed-fbd0072f9c9f")
 		)
 		(fp_line
-			(start -2.25 1.223)
-			(end 2.25 1.223)
+			(start 3.25 2.913)
+			(end 3.25 -3.438)
 			(stroke
-				(width 0.2)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "ce36dcbe-524f-4703-b88b-f25c6870bccf")
+			(layer "Eco2.User")
+			(uuid "19b0b567-cdc9-4ce7-8a5f-7f74588f4dd9")
 		)
 		(fp_line
-			(start -2.25 1.223)
-			(end -2.25 -1.223)
+			(start -3.25 2.913)
+			(end -3.25 -3.438)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco2.User")
+			(uuid "f692e8b6-6f2f-412a-8067-daa0d25ebf1e")
+		)
+		(fp_line
+			(start -3.25 2.913)
+			(end 3.25 2.913)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "Eco2.User")
+			(uuid "0acc5f8d-30d7-40d8-bb19-d645e51421dc")
+		)
+		(fp_line
+			(start -2.25 -1.223)
+			(end 2.25 -1.223)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "9d03bdcc-eb68-4c33-af06-9515387b13a6")
+			(uuid "ec161b38-706f-4e5a-809c-a67b554d6404")
 		)
 		(fp_line
 			(start 2.25 1.223)
@@ -17029,17 +17019,27 @@
 			(uuid "3c394391-a796-402a-a584-d800493c67b6")
 		)
 		(fp_line
-			(start -2.25 -1.223)
-			(end 2.25 -1.223)
+			(start -2.25 1.223)
+			(end -2.25 -1.223)
 			(stroke
 				(width 0.2)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "ec161b38-706f-4e5a-809c-a67b554d6404")
+			(uuid "9d03bdcc-eb68-4c33-af06-9515387b13a6")
+		)
+		(fp_line
+			(start -2.25 1.223)
+			(end 2.25 1.223)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ce36dcbe-524f-4703-b88b-f25c6870bccf")
 		)
 		(pad "1" smd rect
-			(at -1.5 1.213)
+			(at -1.5 1.213 180)
 			(size 1.4 0.57)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 4 "/U_Leitor_De_Tensão/+5V_MURATA")
@@ -17048,7 +17048,7 @@
 			(uuid "39badeba-6b24-4dc3-82e8-a28f41da2f77")
 		)
 		(pad "2" smd rect
-			(at 0 0.963)
+			(at 0 0.963 180)
 			(size 1.9 0.65)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 1 "HV-")
@@ -17057,7 +17057,7 @@
 			(uuid "88379250-422f-4baf-9cc7-d4242dfbc23b")
 		)
 		(pad "3" smd rect
-			(at 1.5 1.213)
+			(at 1.5 1.213 180)
 			(size 1.4 0.57)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 2 "+15V_LS")
@@ -17066,7 +17066,7 @@
 			(uuid "3c388205-b2ef-45a1-afcc-cdeaafeb1144")
 		)
 		(pad "4" smd rect
-			(at 0 -1.212)
+			(at 0 -1.212 180)
 			(size 2.45 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(uuid "8e4cf6a8-004e-4277-b45e-09c87d685cf6")
@@ -17094,7 +17094,7 @@
 	(footprint "Inverter_Footprints:66200211122"
 		(layer "F.Cu")
 		(uuid "e2e8808b-116a-40b4-a99c-b543a514b1ed")
-		(at 234.5 96.475)
+		(at 223 101.5)
 		(property "Reference" "P2"
 			(at -1.5 -4.525 0)
 			(layer "F.SilkS")
@@ -17731,13 +17731,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "e9fc8adf-090a-40a3-b03a-681545ad48ca")
-		(at 246.13 84.85)
+		(at 240.805 85.475)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C16"
 			(at -0.03 -0.625 0)
 			(layer "F.SilkS")
-			(uuid "e18ced19-a8b1-4b9f-9cbd-0f2c307c8553")
+			(uuid "5dccbb9b-4aff-4271-9b46-db43794f0ff8")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -17748,7 +17748,7 @@
 		(property "Value" "885012207080"
 			(at 0 1.05 0)
 			(layer "F.Fab")
-			(uuid "962ca68f-739e-4705-8584-2d61f0333e4c")
+			(uuid "9ef15f15-32fe-4195-a437-75df6f153be0")
 			(effects
 				(font
 					(size 1 1)
@@ -17760,7 +17760,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "99218546-df1f-4230-8e7e-7ce71d91004e")
+			(uuid "0c775a2b-348d-403c-96f8-2d04683861af")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17772,7 +17772,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7793a9a5-a523-474c-aa51-424ba1bbbaac")
+			(uuid "f24b7aa1-cfe0-43aa-8215-4db204c42d1d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18160,11 +18160,11 @@
 	(footprint "Inverter_Footprints:STGAP2SICDTR"
 		(layer "F.Cu")
 		(uuid "ed35470f-9e26-457c-964f-adcea13a42e3")
-		(at 254.04 85.4785 -90)
+		(at 249.3 84.8 -90)
 		(property "Reference" "U1"
 			(at 0 0 90)
 			(layer "F.SilkS")
-			(uuid "e3dbbc4e-a33a-4a45-8055-df89a9d91586")
+			(uuid "8581d3af-a1df-443e-bb71-15f8f2b21a73")
 			(effects
 				(font
 					(size 1 1)
@@ -18175,7 +18175,7 @@
 		(property "Value" "STGAP2SICDTR"
 			(at 0 6.85 90)
 			(layer "F.Fab")
-			(uuid "54bfaa9e-0e7d-4560-be16-d7d3017f528d")
+			(uuid "1b9330d6-5564-44e6-b25c-d08b90fee35a")
 			(effects
 				(font
 					(size 1 1)
@@ -18187,7 +18187,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "334e9b7b-77cb-4436-9189-43529f6e2537")
+			(uuid "a6374d6f-266a-4ae0-937f-56d1ba19d7b1")
 			(effects
 				(font
 					(size 1 1)
@@ -18199,7 +18199,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "95b9a78f-95af-497d-8f6b-b836de940554")
+			(uuid "c78a02d6-e975-4001-bca2-86e4a734fb2e")
 			(effects
 				(font
 					(size 1 1)
@@ -18664,13 +18664,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "f133a3df-71fa-4c2b-b99c-c83d71316ea2")
-		(at 245.575 79.075 90)
+		(at 237 79.7 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C8"
-			(at 0.125 -1.575 90)
+			(at 0.07 -1.755 90)
 			(layer "F.SilkS")
-			(uuid "992a68c2-abcf-4a99-9a2e-889d974e241a")
+			(uuid "fdb3ae99-e683-4bc9-907d-1dfa5561245f")
 			(effects
 				(font
 					(size 1 1)
@@ -18681,7 +18681,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.68 90)
 			(layer "F.Fab")
-			(uuid "52bf3beb-66f3-4563-b56d-88193a575c30")
+			(uuid "0cfe51a2-151c-4ead-acf8-ca6effb05d54")
 			(effects
 				(font
 					(size 1 1)
@@ -18693,7 +18693,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "38008f95-e5bb-4f3f-a42d-ac8a172e52af")
+			(uuid "36214317-ea62-4453-b174-867fe624c327")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18705,7 +18705,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dca7aed4-41dd-4c05-9364-ec1f2e6b511a")
+			(uuid "786607d2-acca-4ec3-87ab-31a8a7ad5dba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19066,7 +19066,7 @@
 			(uuid "cc496b95-24d6-448e-b51d-7f868ed981f6")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at -0.055 -0.18 0)
 			(layer "F.Fab")
 			(uuid "f8e53809-bc18-4191-a5b2-8820df484767")
 			(effects
@@ -19112,13 +19112,13 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "f52081a3-ba40-4011-b580-13be47ba871e")
-		(at 265.2 97.6 -90)
+		(at 259.5 99.68 -90)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C3"
 			(at 0.005 -0.7 90)
 			(layer "F.SilkS")
-			(uuid "fcf12aa4-7e4e-498a-9bdc-4bfec8b19805")
+			(uuid "8accbdef-a615-41d1-86ef-e3b5cddd0cf5")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -19129,7 +19129,7 @@
 		(property "Value" "885012208094"
 			(at 0 1.05 90)
 			(layer "F.Fab")
-			(uuid "627e800b-d216-4489-8093-ef3ca84628ec")
+			(uuid "fc0669d6-e801-4dd4-8de2-b6bad35fbb07")
 			(effects
 				(font
 					(size 1 1)
@@ -19141,7 +19141,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6d8a554c-63ff-4e02-9dcc-ae55af2ba7ef")
+			(uuid "3aececfd-39ef-4ab9-8996-1181fdad51cd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19153,7 +19153,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ad5cd844-a31e-48fc-982f-ad290d9e25e5")
+			(uuid "5a829f65-a55d-4e15-ac3f-49918e13296c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19554,7 +19554,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "fab72331-feee-465c-b968-181b08c8b544")
-		(at 273.3 81.425 180)
+		(at 272.45 81.425 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C9"
@@ -20369,7 +20369,7 @@
 	(footprint "Inverter_Footprints:HDRV12W64P254_2X6_1524X508X889P"
 		(layer "B.Cu")
 		(uuid "4e442c45-763a-4c69-a504-892882785922")
-		(at 222.1 70.905 -90)
+		(at 209.45 70.905 -90)
 		(property "Reference" "P1"
 			(at 5.075 0.225 90)
 			(layer "B.SilkS")
@@ -21081,17 +21081,6 @@
 		(layer "Edge.Cuts")
 		(uuid "23d585da-b1e6-4dc4-9c48-9c650e2186c0")
 	)
-	(gr_rect
-		(start 252.43 77.47)
-		(end 255.43 93.47)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "Edge.Cuts")
-		(uuid "2d5e1ea4-2faa-4f1f-ab9d-089ee04cbb06")
-	)
 	(gr_line
 		(start 217.83 108.0525)
 		(end 217.0275 108.0525)
@@ -21102,20 +21091,19 @@
 		(layer "Edge.Cuts")
 		(uuid "35f85a77-26cb-412f-a13e-a5f97c710fba")
 	)
-	(gr_rect
-		(start 252.38 66.16)
-		(end 255.38 76.66)
+	(gr_line
+		(start 283.979983 108.10472)
+		(end 203.98 108.0525)
 		(stroke
-			(width 0.05)
+			(width 0.2)
 			(type solid)
 		)
-		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "51f345e8-1562-4b9c-b603-1fa9dc79cd9e")
+		(uuid "3f741c0d-53c4-4dfb-8d25-31483d594a13")
 	)
 	(gr_line
-		(start 217.0275 104.10625)
-		(end 217.0275 108.0525)
+		(start 203.98 104.10625)
+		(end 203.98 108.0525)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -21174,6 +21162,16 @@
 		(uuid "9ea919a2-4362-4747-ba5c-47a8eafd6571")
 	)
 	(gr_line
+		(start 283.975 42.74)
+		(end 203.975 42.74)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a20e2da9-71e6-405a-b632-36070554877b")
+	)
+	(gr_line
 		(start 221.78 108.0525)
 		(end 280.475 108.0525)
 		(stroke
@@ -21194,28 +21192,28 @@
 		(uuid "b750e1fd-bfd7-49cc-90ff-99740b8663dc")
 	)
 	(gr_line
-		(start 217.0225 42.74)
-		(end 217.0275 104.10625)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "d1d49057-b69f-4f52-8994-069f4d75319d")
-	)
-	(gr_line
-		(start 239.6225 44.46875)
-		(end 239.6275 105.83125)
+		(start 203.975 42.74)
+		(end 203.98 104.10625)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
 		(layer "Edge.Cuts")
-		(uuid "e2c9cedf-7006-473e-abd7-57fbd828bada")
+		(uuid "d1d49057-b69f-4f52-8994-069f4d75319d")
 	)
 	(gr_line
-		(start 254.04 85.4785)
-		(end 254.04 99.454637)
+		(start 216 57)
+		(end 216 43)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "User.1")
+		(uuid "2aa7e74c-1f68-4f68-9d82-92276e3e3af5")
+	)
+	(gr_line
+		(start 249.5 86.523863)
+		(end 249.5 100.5)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -21224,8 +21222,8 @@
 		(uuid "495e3532-726c-40a1-83f0-e83b3467f27c")
 	)
 	(gr_line
-		(start 243.075 62.5)
-		(end 254.04 70.553459)
+		(start 238.5175 60.97327)
+		(end 249.4825 69.026729)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -21234,8 +21232,8 @@
 		(uuid "52bdcbbb-f4d5-4210-b3b9-5ae8c4d22b97")
 	)
 	(gr_line
-		(start 254.04 85.4785)
-		(end 254.04 70.553459)
+		(start 249.5 88.96252)
+		(end 249.4825 69.026729)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -21244,28 +21242,28 @@
 		(uuid "5ddea081-c82e-4064-b939-d64d7d515f88")
 	)
 	(gr_line
-		(start 241.525 62.5)
-		(end 243.075 62.5)
+		(start 220 61)
+		(end 216 57)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
 		(layer "User.1")
-		(uuid "ac6a8bb1-4e28-4845-9a79-731aefa5a7fa")
+		(uuid "77e44b8c-6de0-4f81-b9bd-86b076460954")
 	)
 	(gr_line
-		(start 232.55 62.5)
-		(end 241.525 62.5)
+		(start 223 61)
+		(end 220 61)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
 		(layer "User.1")
-		(uuid "cab8fe64-22cf-4dbf-aeae-d3eee26e87c4")
+		(uuid "f66259bc-d7a4-43d8-bc23-e6a6339a1ace")
 	)
 	(gr_line
-		(start 232.55 62.5)
-		(end 217.1 62.5)
+		(start 238.5175 60.97327)
+		(end 223.049977 60.97327)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -21274,8 +21272,8 @@
 		(uuid "fa035805-db17-40b8-95a2-237192ae65c3")
 	)
 	(gr_line
-		(start 254.04 99.454637)
-		(end 254.115 108.05)
+		(start 249.5 99.454637)
+		(end 249.5 108.05)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -21284,7 +21282,7 @@
 		(uuid "fa406f73-1ead-48b1-a08b-b11021cdc0a9")
 	)
 	(gr_text "INV. LEG\n"
-		(at 220.76 97.47 90)
+		(at 209 65.5 90)
 		(layer "User.1")
 		(uuid "1625c6e0-a1ea-45a0-b5fa-d6eb782fab49")
 		(effects
@@ -21297,7 +21295,7 @@
 		)
 	)
 	(gr_text "HV\n"
-		(at 219.09 60.4 0)
+		(at 263.5 107.5 0)
 		(layer "User.1")
 		(uuid "3241da00-6433-43f7-a84d-932e7b489e01")
 		(effects
@@ -21310,7 +21308,7 @@
 		)
 	)
 	(gr_text "GLV\n"
-		(at 229.61 105.58 0)
+		(at 230.5 107.5 0)
 		(layer "User.1")
 		(uuid "d7a77d73-3628-42a0-a4b4-76aeeb791dd8")
 		(effects
