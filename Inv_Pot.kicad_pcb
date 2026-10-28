@@ -10528,7 +10528,7 @@
 			(uuid "61c6d1de-8daf-4f01-8dc7-9f49bc33185b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "bf12fb08-5906-41fc-8110-46b692356248")
 			(effects
@@ -13838,7 +13838,7 @@
 			(uuid "8eed11a8-f03e-4cc6-85dc-73ec11ee8153")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -180)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "cac5d375-924c-4557-8f4c-2dcc3d4263f3")
 			(effects
@@ -17735,7 +17735,7 @@
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C16"
-			(at -0.03 -0.625 -0)
+			(at -0.03 -0.625 0)
 			(layer "F.SilkS")
 			(uuid "e18ced19-a8b1-4b9f-9cbd-0f2c307c8553")
 			(effects
@@ -19066,7 +19066,7 @@
 			(uuid "cc496b95-24d6-448e-b51d-7f868ed981f6")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "f8e53809-bc18-4191-a5b2-8820df484767")
 			(effects
@@ -21194,8 +21194,18 @@
 		(uuid "b750e1fd-bfd7-49cc-90ff-99740b8663dc")
 	)
 	(gr_line
-		(start 217.0225 42.74375)
+		(start 217.0225 42.74)
 		(end 217.0275 104.10625)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d1d49057-b69f-4f52-8994-069f4d75319d")
+	)
+	(gr_line
+		(start 239.6225 44.46875)
+		(end 239.6275 105.83125)
 		(stroke
 			(width 0.2)
 			(type solid)
@@ -21274,9 +21284,35 @@
 		(uuid "fa406f73-1ead-48b1-a08b-b11021cdc0a9")
 	)
 	(gr_text "INV. LEG\n"
-		(at 228.275 104.175 0)
+		(at 220.76 97.47 90)
 		(layer "User.1")
 		(uuid "1625c6e0-a1ea-45a0-b5fa-d6eb782fab49")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "HV\n"
+		(at 219.09 60.4 0)
+		(layer "User.1")
+		(uuid "3241da00-6433-43f7-a84d-932e7b489e01")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GLV\n"
+		(at 229.61 105.58 0)
+		(layer "User.1")
+		(uuid "d7a77d73-3628-42a0-a4b4-76aeeb791dd8")
 		(effects
 			(font
 				(size 1.5 1.5)
