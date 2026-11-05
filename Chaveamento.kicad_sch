@@ -13683,7 +13683,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_Wurth:C_Wurth_WCAP-FTBP-P15L18W8H14"
+		(property "Footprint" "DC-lk:C_Wurth_WCAP-FTBP-P15L18W8H14"
 			(at 132.08 162.56 0)
 			(effects
 				(font

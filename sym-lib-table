@@ -1,10 +1,10 @@
 (sym_lib_table
   (version 7)
-  (lib (name "Inverter_Symbols")(type "Altium")(uri "C:/Users/ADM/Documents/Altium/Inv_Pot/Inverter_Symbols.SchLib")(options "")(descr ""))
+  (lib (name "Inverter_Symbols")(type "KiCad")(uri "C:/Users/ADM/Documents/Altium/Inv_Pot/Inverter_Symbols.SchLib")(options " pwr_sym_only pwr_sym_only pwr_sym_only pwr_sym_only")(descr ""))
   (lib (name "Inv_Pot-altium-import")(type "KiCad")(uri "${KIPRJMOD}/Inv_Pot-altium-import.kicad_sym")(options "")(descr ""))
   (lib (name "L4931CDT33-TR")(type "KiCad")(uri "${KIPRJMOD}/Simbolos/L4931CDT33-TR.kicad_sym")(options "")(descr ""))
-  (lib (name "KiCad_WP-BUTR (rev26b)")(type "EasyEDA (JLCEDA) Pro")(uri "${KIPRJMOD}/Inverter_Footprints.pretty/KiCad_WP-BUTR (rev26b).zip")(options " pwr_sym_only pwr_sym_only")(descr ""))
+  (lib (name "KiCad_WP-BUTR (rev26b)")(type "KiCad")(uri "${KIPRJMOD}/Inverter_Footprints.pretty/KiCad_WP-BUTR(rev26b)")(options " pwr_sym_only pwr_sym_only pwr_sym_only pwr_sym_only pwr_sym_only pwr_sym_only")(descr ""))
   (lib (name "Assembly_Wurth_WA-SMSR")(type "KiCad")(uri "${REDCUBE}/Inverter_Footprints.pretty/KiCad_WA-SMSR (rev26b)/symbols/Assembly_Wurth_WA-SMSR.kicad_sym")(options "")(descr ""))
-  (lib (name "Connector_Wurth_WR-PHD")(type "KiCad")(uri "${REDCUBE}/Inverter_Footprints.pretty/KiCad_WR-PHD (rev26c)/symbols/Connector_Wurth_WR-PHD.kicad_sym")(options "")(descr ""))
+  (lib (name "Connector_Wurth_WR-PHD")(type "KiCad")(uri "${REDCUBE}/Inverter_Footprints.pretty/KiCad_WR-PHD (rev26c)/symbols/Connector_Wurth_WR-PHD.kicad_sym")(options " pwr_sym_only")(descr ""))
   (lib (name "Capacitor_Wurth_WCAP-FTBP")(type "KiCad")(uri "${REDCUBE}/Inverter_Footprints.pretty/KiCad_WCAP-FTBP (rev26b)/symbols/Capacitor_Wurth_WCAP-FTBP.kicad_sym")(options "")(descr ""))
 )
