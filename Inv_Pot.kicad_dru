@@ -1,1 +1,16 @@
 (version 1)
+
+# FSAE 2027 EV.7.5.7 - TS e GLV na mesma placa, 300-600 V DC, sem conformal coating
+(rule "TS-GLV clearance 3 mm (EV.7.5.7)"
+	(condition "A.hasNetclass('GLV') && (B.hasNetclass('TS_HVP') || B.hasNetclass('TS_HS') || B.hasNetclass('TS_LS') || B.hasNetclass('TS_DIV'))")
+	(constraint clearance (min 3.0mm)))
+
+(rule "TS-GLV creepage 20 mm (EV.7.5.7)"
+	(severity warning)
+	(condition "A.hasNetclass('GLV') && (B.hasNetclass('TS_HVP') || B.hasNetclass('TS_HS') || B.hasNetclass('TS_LS') || B.hasNetclass('TS_DIV'))")
+	(constraint creepage (min 20.0mm)))
+
+# Entre dominios do TS (ate 400 V entre si): IPC-2221B B2 (301-500 V) = 1,25 mm; usamos 2,5 mm
+(rule "TS dominios 2,5 mm"
+	(condition "(A.hasNetclass('TS_HVP') && (B.hasNetclass('TS_HS') || B.hasNetclass('TS_LS'))) || (A.hasNetclass('TS_HS') && B.hasNetclass('TS_LS'))")
+	(constraint clearance (min 2.5mm)))

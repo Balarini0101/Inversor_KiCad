@@ -1,7 +1,8 @@
 (fp_lib_table
   (version 7)
-  (lib (name "Inverter_Footprints")(type "KiCad")(uri "${KIPRJMOD}/Inverter_Footprints.pretty")(options "")(descr ""))
-  (lib (name "REDCUBE_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/Inverter_Footprints.pretty/footprints/REDCUBE_THT_Wurth.pretty")(options "")(descr ""))
-  (lib (name "Capacitor_THT_Wurth")(type "KiCad")(uri "${REDCUBE}/Inverter_Footprints.pretty/KiCad_WCAP-FTBP (rev26b)/footprints/Capacitor_THT_Wurth.pretty")(options "")(descr ""))
-  (lib (name "DC-lk")(type "KiCad")(uri "${KIPRJMOD}/Inverter_Footprints.pretty/KiCad_WCAP-FTBP (rev26b)/footprints/Capacitor_THT_Wurth.pretty")(options "")(descr ""))
+  (lib (name "Inverter_Footprints")(type "KiCad")(uri "${KIPRJMOD}/lib/footprints/Inverter_Footprints.pretty")(options "")(descr "Footprints proprios do projeto"))
+  (lib (name "REDCUBE_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/lib/footprints/REDCUBE_THT_Wurth.pretty")(options "")(descr "Wurth REDCUBE WP-BUTR / WP-PFICFA"))
+  (lib (name "Capacitor_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/lib/footprints/Capacitor_THT_Wurth.pretty")(options "")(descr "Wurth WCAP-FTBP"))
+  (lib (name "Connector_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/lib/footprints/Connector_THT_Wurth.pretty")(options "")(descr "Wurth WR-PHD"))
+  (lib (name "Capacitor_THT_TDK")(type "KiCad")(uri "${KIPRJMOD}/lib/footprints/Capacitor_THT_TDK.pretty")(options "")(descr "TDK X2 B32922C"))
 )

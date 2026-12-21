@@ -5,7 +5,7 @@
 	(uuid "ee9a39f4-71fa-4653-b631-5040056fd01c")
 	(paper "A4")
 	(lib_symbols
-		(symbol "2025:root_0_786201136_Tupã 2024/2025"
+		(symbol "Inversor_Importados:REDCUBE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -67,7 +67,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "root_0_786201136_Tupã 2024/2025_1_0"
+			(symbol "REDCUBE_1_0"
 				(polyline
 					(pts
 						(xy 0 0) (xy 0 -7.62) (xy 1.27 -7.62) (xy 1.27 0) (xy 0 0)
@@ -228,6 +228,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 114.3) (xy 149.86 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "052ace94-fd4d-406a-83ca-46dee60c4376")
+	)
+	(wire
+		(pts
 			(xy 238.76 44.45) (xy 256.54 44.45)
 		)
 		(stroke
@@ -235,6 +245,26 @@
 			(type default)
 		)
 		(uuid "19405c8e-4ea7-4b64-b25e-3ab26ad228d9")
+	)
+	(wire
+		(pts
+			(xy 142.24 104.14) (xy 149.86 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f427aa2-8c4f-4647-aa72-d98251b02494")
+	)
+	(wire
+		(pts
+			(xy 279.4 39.37) (xy 279.4 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "542db301-2995-4653-a61c-36b83ff6eef8")
 	)
 	(wire
 		(pts
@@ -248,6 +278,26 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 67.31) (xy 132.08 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64e9a477-3a47-4fe4-9eda-cab3a1c2e3bf")
+	)
+	(wire
+		(pts
+			(xy 124.46 72.39) (xy 132.08 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67e4fde5-cbc2-431d-ba2d-601d38aa3ba4")
+	)
+	(wire
+		(pts
 			(xy 124.46 46.99) (xy 149.86 46.99)
 		)
 		(stroke
@@ -255,6 +305,26 @@
 			(type default)
 		)
 		(uuid "85d211d3-2c62-4023-bc53-12a1e100a011")
+	)
+	(wire
+		(pts
+			(xy 259.08 41.91) (xy 264.16 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91950635-f299-4d33-bfa2-6784732dbb30")
+	)
+	(wire
+		(pts
+			(xy 124.46 62.23) (xy 132.08 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93dec612-6e23-4746-81c9-bf4f54a5e5b1")
 	)
 	(wire
 		(pts
@@ -278,6 +348,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 109.22) (xy 246.38 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7624c05-f38f-48c3-97d6-78312c29c112")
+	)
+	(wire
+		(pts
 			(xy 256.54 44.45) (xy 259.08 41.91)
 		)
 		(stroke
@@ -298,23 +378,13 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 41.91) (xy 276.86 41.91)
+			(xy 48.26 41.91) (xy 73.66 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7e13c89-d260-4cc8-90d7-1f26475a8bae")
-	)
-	(wire
-		(pts
-			(xy 276.86 41.91) (xy 279.4 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d32e49ba-9538-4a98-9385-75a3bb3657e3")
+		(uuid "c70f1a73-5c5d-464e-948d-8b356ccd1143")
 	)
 	(wire
 		(pts
@@ -328,13 +398,33 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 41.91) (xy 274.32 41.91)
+			(xy 142.24 109.22) (xy 149.86 109.22)
 		)
 		(stroke
-			(width 0.0508)
+			(width 0)
 			(type default)
 		)
-		(uuid "ef5e17b7-9fd2-404b-bcf9-324f54b7bcd1")
+		(uuid "f0715ad2-b017-40cd-b984-55150d94a2e8")
+	)
+	(wire
+		(pts
+			(xy 238.76 104.14) (xy 246.38 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f36cfaed-67cb-41e2-a886-2454166cbebf")
+	)
+	(label "PHASE_OUT"
+		(at 246.38 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b9c1e20-1824-4e90-a332-8949ff06eb0e")
 	)
 	(label "STGAP_EN"
 		(at 129.54 54.61 0)
@@ -356,6 +446,96 @@
 		)
 		(uuid "59f67d3d-7092-40a8-83d3-6901db4b2e75")
 	)
+	(label "I_PHASE"
+		(at 132.08 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "65c10f4d-d710-435c-80ae-0d5306d09b42")
+	)
+	(label "I_PHASE"
+		(at 142.24 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "831e0c58-1ec5-49b1-b387-b732be0a40a2")
+	)
+	(label "PHASE_OUT"
+		(at 279.4 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d5babb5-4e1a-45d2-9d04-ced3a162c43b")
+	)
+	(label "I_REF"
+		(at 142.24 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ef11bd6-3c4b-4e95-9d86-2e37d6d908d7")
+	)
+	(label "PHASE_SW"
+		(at 264.16 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa250653-45f6-4366-aea2-2de8162195e9")
+	)
+	(label "PHASE_SW"
+		(at 246.38 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2bb6264-2979-4547-a160-69af12db6d98")
+	)
+	(label "I_REF"
+		(at 132.08 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdb9a4d8-f39a-4b44-a6bc-bf2914d43ef3")
+	)
+	(label "OC_N"
+		(at 142.24 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3d1ada9-dc82-4c56-84dc-09ef0165ca24")
+	)
+	(label "OC_N"
+		(at 132.08 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d636c8dd-7943-4440-82e7-0aad8b9de7b7")
+	)
 	(label "PWM_H"
 		(at 129.54 39.37 0)
 		(effects
@@ -367,7 +547,7 @@
 		(uuid "e24473be-a44c-4379-8a8f-c17532f43a08")
 	)
 	(symbol
-		(lib_id "2025:root_0_786201136_Tupã 2024/2025")
+		(lib_id "Inversor_Importados:REDCUBE")
 		(at 276.86 29.21 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -384,7 +564,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "786201136"
+		(property "Value" "74622103"
 			(at 276.606 42.418 0)
 			(effects
 				(font
@@ -394,7 +574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-BUTR_7460307"
+		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-RAFE_74622103_HAL"
 			(at 276.86 29.21 0)
 			(effects
 				(font
@@ -403,7 +583,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74622103.pdf"
 			(at 276.86 29.21 0)
 			(effects
 				(font
@@ -412,7 +592,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "WP-PFICFA REDCUBE PRESS-FIT ASP Internal thread Circumference, 13 x 13mm, M6, 250A"
+		(property "Description" "REDCUBE PRESS-FIT WP-RAFE 90 graus, posicao de borda, M3, 130A, 7x7x14mm, 6 pinos"
 			(at 276.86 29.21 0)
 			(effects
 				(font
@@ -421,243 +601,21 @@
 				(hide yes)
 			)
 		)
-		(property "WIDTH" "13mm"
-			(at 276.606 28.956 0)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 276.86 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Wurth Elektronik"
-			(at 276.606 28.956 0)
+		(property "MPN" "74622103"
+			(at 276.86 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "SOURCE" "WP-PFICFA.SchLib"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1DESCRIPTION" "Website Link"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1URL" "https://www.we-online.com/redexpert/article/786201136?ad"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2DESCRIPTION" "Datasheet Link"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "RATED CURRENT" "250A"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CATEGORY" "REDCUBE PRESS-FIT"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGING" "Bulk"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "NUMBER OF PINS" "16"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OPERATING TEMPERATURE MAX" "150°C"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OPERATING TEMPERATURE MIN" "-55°C"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATCH CODE" "WP-PFICFA"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "786201136"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THREAD SIZE" "M6"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Press Fit"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THREAD LENGTH" "8mm"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENT TYPE" "Standard"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "13mm"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "AUTOMOTIVE" "Yes"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "11mm"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PIN COUNT" "1"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DESIGN ITEM ID" "786201136"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2URL" "https://www.we-online.com/redexpert/spec/786201136?ad"
-			(at 276.606 28.956 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -845,9 +803,142 @@
 				(justify right)
 			)
 		)
-		(pin "INV_VOLTAGE" input
+		(pin "INV_VOLTAGE_P" input
 			(at 73.66 39.37 180)
 			(uuid "bd9dff89-e531-4a5b-a061-2f432289b9af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INV_VOLTAGE_N" input
+			(at 73.66 41.91 180)
+			(uuid "b54c4e44-b9d4-47f1-9881-011ee082cf65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_PHASE" input
+			(at 124.46 62.23 0)
+			(uuid "313161a2-7da4-4f9a-ab3b-c9fac2c8e74f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_REF" input
+			(at 124.46 67.31 0)
+			(uuid "05106d99-a740-4971-875e-fa83d3e72cb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OC_N" input
+			(at 124.46 72.39 0)
+			(uuid "6c691eb9-28f1-469b-8c2f-dacfdbea1735")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149.86 101.6)
+		(size 88.9 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 128 255 128 1.0000)
+		)
+		(uuid "9a8bdef7-0e82-4ac1-be9f-f6ddc854231d")
+		(property "Sheetname" "U_Sensor_Corrente"
+			(at 149.86 100.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensor_Corrente.kicad_sch"
+			(at 149.86 127.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PHASE_SW" passive
+			(at 238.76 104.14 0)
+			(uuid "2b28442b-ab4d-4abf-87ec-5a5f505bbae6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_OUT" passive
+			(at 238.76 109.22 0)
+			(uuid "4e2e0b1a-c4f0-4d41-a0ef-ad1c28bc5b48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_PHASE" output
+			(at 149.86 104.14 180)
+			(uuid "58a1e3ce-bbda-42ed-925d-33e4edc530ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_REF" output
+			(at 149.86 109.22 180)
+			(uuid "04ee916a-7139-4b09-9d17-6007f99f4a49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OC_N" output
+			(at 149.86 114.3 180)
+			(uuid "3fd34442-a14c-4517-9bc6-31b1974c0136")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -858,7 +949,7 @@
 		(instances
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c"
-					(page "2")
+					(page "4")
 				)
 			)
 		)
@@ -900,9 +991,19 @@
 				(hide yes)
 			)
 		)
-		(pin "INV_VOLTAGE" output
+		(pin "INV_VOLTAGE_P" output
 			(at 48.26 39.37 0)
 			(uuid "f572e897-a2cd-4f21-b35d-da132665e580")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "INV_VOLTAGE_N" output
+			(at 48.26 41.91 0)
+			(uuid "1e755ec5-6a05-4a7f-acb9-cc16de15a9d9")
 			(effects
 				(font
 					(size 1.27 1.27)

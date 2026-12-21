@@ -5,7 +5,7 @@
 	(uuid "8fee6043-0142-4287-b280-79de11cde90b")
 	(paper "User" 594.004 419.989)
 	(lib_symbols
-		(symbol "2025:U_Chaveamento_0_786201136_Tupã 2024/2025"
+		(symbol "Inversor_Importados:REDCUBE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -67,7 +67,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_0_786201136_Tupã 2024/2025_1_0"
+			(symbol "REDCUBE_1_0"
 				(polyline
 					(pts
 						(xy 0 0) (xy 0 -7.62) (xy 1.27 -7.62) (xy 1.27 0) (xy 0 0)
@@ -209,7 +209,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Chaveamento_0_CMP-12148-000016-1_Altium Content Vault"
+		(symbol "Inversor_Importados:STGAP2SICD"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -265,7 +265,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_0_CMP-12148-000016-1_Altium Content Vault_1_0"
+			(symbol "STGAP2SICD_1_0"
 				(polyline
 					(pts
 						(xy 20.32 2.54) (xy 20.32 0)
@@ -1349,7 +1349,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Chaveamento_0_Capacitor_Non-Polarized_Altium Content Vault"
+		(symbol "Inversor_Importados:Capacitor"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1411,7 +1411,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_0_Capacitor_Non-Polarized_Altium Content Vault_1_0"
+			(symbol "Capacitor_1_0"
 				(polyline
 					(pts
 						(xy 2.54 0) (xy 3.302 0)
@@ -1499,7 +1499,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Chaveamento_0_WRIS-RSKS_Altium Content Vault"
+		(symbol "Inversor_Importados:Resistor"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1561,7 +1561,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_0_WRIS-RSKS_Altium Content Vault_1_0"
+			(symbol "Resistor_1_0"
 				(rectangle
 					(start 7.62 1.016)
 					(end 2.54 -1.016)
@@ -1612,7 +1612,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault"
+		(symbol "Inversor_Importados:Capacitor_2"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1674,7 +1674,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault_1_0"
+			(symbol "Capacitor_2_1_0"
 				(polyline
 					(pts
 						(xy -2.032 4.318) (xy 2.032 4.318)
@@ -1762,7 +1762,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Chaveamento_2_Capacitor_Non-Polarized_Altium Content Vault"
+		(symbol "Inversor_Importados:Capacitor_3"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1824,7 +1824,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_2_Capacitor_Non-Polarized_Altium Content Vault_1_0"
+			(symbol "Capacitor_3_1_0"
 				(polyline
 					(pts
 						(xy -5.08 0) (xy -4.318 0)
@@ -1912,7 +1912,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Chaveamento_3_Capacitor_Non-Polarized_Altium Content Vault"
+		(symbol "Inversor_Importados:Capacitor_4"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1974,7 +1974,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_3_Capacitor_Non-Polarized_Altium Content Vault_1_0"
+			(symbol "Capacitor_4_1_0"
 				(polyline
 					(pts
 						(xy 0 -2.54) (xy 0 -3.302)
@@ -2382,6 +2382,453 @@
 					(at 0 -3.81 90)
 					(length 2.794)
 					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3803,7 +4250,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Inverter_Symbols:U_Chaveamento_0_MGJ2D241505SC_Inverter_Symbols.SchLib"
+		(symbol "Inversor_Importados:MGJ2D051505SC"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3859,7 +4306,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_0_MGJ2D241505SC_Inverter_Symbols.SchLib_1_0"
+			(symbol "MGJ2D051505SC_1_0"
 				(rectangle
 					(start 20.32 2.54)
 					(end 5.08 -12.7)
@@ -3908,7 +4355,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 25.4 -5.08 180)
 					(length 5.08)
 					(name "+VOUT"
@@ -3926,7 +4373,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 25.4 -7.62 180)
 					(length 5.08)
 					(name "0V"
@@ -3944,7 +4391,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 25.4 -10.16 180)
 					(length 5.08)
 					(name "-VOUT"
@@ -3965,7 +4412,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Inverter_Symbols:U_Chaveamento_0_SCT015W120G3-4AG_Inverter_Symbols.SchLib"
+		(symbol "Inversor_Importados:SCT015W120G3-4AG"
 			(pin_names
 				(hide yes)
 			)
@@ -4024,7 +4471,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_0_SCT015W120G3-4AG_Inverter_Symbols.SchLib_1_0"
+			(symbol "SCT015W120G3-4AG_1_0"
 				(polyline
 					(pts
 						(xy 25.4 0) (xy 25.4 -12.7)
@@ -4282,7 +4729,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault_1"
+		(symbol "Inversor_Importados:Capacitor_5"
 			(pin_numbers
 				(hide yes)
 			)
@@ -4344,7 +4791,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault_1_1_0"
+			(symbol "Capacitor_5_1_0"
 				(polyline
 					(pts
 						(xy -2.032 4.318) (xy 2.032 4.318)
@@ -4432,26 +4879,29 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault_2"
+		(symbol "power:PWR_FLAG"
+			(power)
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" ""
-				(at 0 0 0)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(hide yes)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -4467,7 +4917,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "~"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4476,7 +4926,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Cap, 10Uf, 50V, Mlcc, 1206 Rohs Compliant: Yes"
+			(property "Description" "Special symbol for telling ERC where power comes from"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4485,7 +4935,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "*WCAP-CSGP_1206_L3.2W1.6H1.6*"
+			(property "ki_keywords" "flag power"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4494,77 +4944,11 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault_2_1_0"
-				(polyline
-					(pts
-						(xy -2.032 4.318) (xy 2.032 4.318)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 3.302) (xy 2.032 3.302)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.08) (xy 0 4.318)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 3.302)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
 					(at 0 0 90)
-					(length 2.54)
-					(name "1"
+					(length 0)
+					(name "~"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4577,6 +4961,20 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -4763,116 +5161,6 @@
 		)
 		(uuid "badc830a-12cb-4e3f-b512-51c721878a48")
 	)
-	(text_box "Possibilidade de ter que usar + muratas, visto que a referência GND deles teria de ser isolada no Drains source de cada um dos transistores? -> Problema."
-		(exclude_from_sim no)
-		(at 91.44 130.429 0)
-		(size -20.32 15.24)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left top)
-		)
-		(uuid "0683873c-05c7-4ca4-8741-2f3a6d3786de")
-	)
-	(text_box "C26 e C25: Capacitores \"DC-link\" locais."
-		(exclude_from_sim no)
-		(at 103.505 158.75 0)
-		(size 10.16 12.7)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left top)
-		)
-		(uuid "13bafe01-d41c-40cd-88be-32fb48c343fb")
-	)
-	(text_box "Capacitores de C39 a C41: desacoplamento, manter o mais próximo possível dos pinos do murata"
-		(exclude_from_sim no)
-		(at 132.08 122.809 0)
-		(size -10.16 12.7)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left top)
-		)
-		(uuid "332c0860-cdba-466e-8353-de3cd61ea0a6")
-	)
-	(text_box "Capacitores de C31 a C33: desacoplamento, manter o mais próximo possível dos pinos do murata"
-		(exclude_from_sim no)
-		(at 132.08 74.549 0)
-		(size -10.16 12.7)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left top)
-		)
-		(uuid "68af56b9-d3b1-4343-b78e-eab2dc8b2f52")
-	)
-	(text_box "Necessário usar pressfit, dimensionamento de 100A de corrente de fase."
-		(exclude_from_sim no)
-		(at 90.17 158.75 0)
-		(size 10.16 12.7)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left top)
-		)
-		(uuid "bfb45162-e34d-4ecf-b9ca-89c6eba865f1")
-	)
 	(junction
 		(at 172.72 120.65)
 		(diameter 0)
@@ -4898,10 +5186,22 @@
 		(uuid "0f3c9f16-441a-4c2a-9db8-8908bd729c76")
 	)
 	(junction
+		(at 292.1 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10cfb38f-b1d2-4e18-9a34-8457afb25b0f")
+	)
+	(junction
 		(at 309.88 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "168a0fcb-7929-4dd9-a872-1ca163129f14")
+	)
+	(junction
+		(at 180.34 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27b3405c-58b4-4fe7-9cbc-395588d6223a")
 	)
 	(junction
 		(at 210.82 93.98)
@@ -4914,6 +5214,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "32b02b4b-6524-4b91-bfe3-123dd2d7086d")
+	)
+	(junction
+		(at 398.78 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "37f4b9a7-b189-40dc-abce-395da696dcbb")
 	)
 	(junction
 		(at 129.54 191.77)
@@ -4932,6 +5238,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38b8432a-e3a9-40f5-a99a-57e889d8930a")
+	)
+	(junction
+		(at 180.34 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41891d0a-745a-4a83-a226-ff23005e97b7")
+	)
+	(junction
+		(at 121.92 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "58e2b5b5-721f-4b08-902e-44fa3b110b07")
 	)
 	(junction
 		(at 210.82 92.71)
@@ -4964,12 +5282,6 @@
 		(uuid "723e8f05-6402-4318-98da-7995b1d42409")
 	)
 	(junction
-		(at 132.08 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77ffb601-506c-4250-82e1-966f0a0a86c9")
-	)
-	(junction
 		(at 101.6 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4986,12 +5298,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93df6abc-ef3e-4cfc-98f2-6a273c8e6d2a")
-	)
-	(junction
-		(at 238.76 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c61e0ee-d1f3-4e3b-bbd2-781f65b1b8b9")
 	)
 	(junction
 		(at 172.72 74.93)
@@ -5054,10 +5360,34 @@
 		(uuid "be5d4054-c230-44ab-ad88-bd635b1ed647")
 	)
 	(junction
+		(at 121.92 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be9b8b5a-01a4-4142-a982-24b4cdbf63c5")
+	)
+	(junction
+		(at 180.34 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c183471e-952a-4297-b745-0f535580032e")
+	)
+	(junction
 		(at 172.72 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "db9f9318-b7b2-4ce9-a698-64759c15b248")
+	)
+	(junction
+		(at 180.34 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dfe7a8b2-cca7-4d87-9b33-d909c3bf28f4")
+	)
+	(junction
+		(at 391.16 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e07a7fc3-5875-49c6-af5d-63f3ddb61a75")
 	)
 	(junction
 		(at 210.82 106.68)
@@ -5126,6 +5456,10 @@
 		(uuid "9ca7310b-38c4-44e8-987f-8b52d774907d")
 	)
 	(no_connect
+		(at 238.76 107.95)
+		(uuid "9dbd24b1-5465-4e21-8d6c-3d228d90b825")
+	)
+	(no_connect
 		(at 238.76 120.65)
 		(uuid "9f4e069d-c187-4c41-84f4-4c458f44c6e1")
 	)
@@ -5152,16 +5486,6 @@
 	(no_connect
 		(at 238.76 110.49)
 		(uuid "f837727a-4177-4675-8348-73c574b8acdf")
-	)
-	(wire
-		(pts
-			(xy 238.76 69.85) (xy 241.3 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00b5a8f8-753e-4221-bc0f-c19038b18bb9")
 	)
 	(wire
 		(pts
@@ -5275,6 +5599,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 133.35) (xy 172.72 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ddcddb2-f809-4178-8e8b-cbf5ec3165ef")
+	)
+	(wire
+		(pts
 			(xy 342.9 105.41) (xy 353.06 105.41)
 		)
 		(stroke
@@ -5325,6 +5659,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 69.85) (xy 121.92 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1395068d-004c-400b-93cf-601839a21c6a")
+	)
+	(wire
+		(pts
 			(xy 96.52 85.09) (xy 114.3 85.09)
 		)
 		(stroke
@@ -5355,13 +5699,13 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 52.07) (xy 101.6 52.07)
+			(xy 185.42 87.63) (xy 180.34 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1dac196f-b922-4cee-85e8-faee0153f5db")
+		(uuid "1c2a14b0-5740-4de4-be5e-cb7bfc4ef98f")
 	)
 	(wire
 		(pts
@@ -5422,6 +5766,16 @@
 			(type default)
 		)
 		(uuid "21d44745-2490-4657-9a07-214bc6b9d056")
+	)
+	(wire
+		(pts
+			(xy 186.69 133.35) (xy 180.34 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "241ff943-3e6f-42c1-af10-2f9939ddd6e3")
 	)
 	(wire
 		(pts
@@ -5495,6 +5849,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 87.63) (xy 172.72 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "310adf27-2771-4e14-a1dc-1115c674a13f")
+	)
+	(wire
+		(pts
 			(xy 172.72 85.09) (xy 172.72 87.63)
 		)
 		(stroke
@@ -5512,6 +5876,16 @@
 			(type default)
 		)
 		(uuid "34a912f2-aea0-4244-8d59-08bea0ac85e2")
+	)
+	(wire
+		(pts
+			(xy 180.34 62.23) (xy 180.34 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "386e2f20-f0ea-4b2c-af84-82fa91648baa")
 	)
 	(wire
 		(pts
@@ -5535,13 +5909,13 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 133.35) (xy 172.72 133.35)
+			(xy 398.78 113.03) (xy 391.16 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43f1245c-74f9-4c20-b780-b410abdc78fb")
+		(uuid "45db17a6-d9a8-487e-949a-5c0a144b8748")
 	)
 	(wire
 		(pts
@@ -5552,6 +5926,16 @@
 			(type default)
 		)
 		(uuid "462fe1cf-e27e-47d4-b721-8ed85c2397e9")
+	)
+	(wire
+		(pts
+			(xy 433.07 133.35) (xy 391.16 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4978fdcb-7052-4737-a3db-385940a943bd")
 	)
 	(wire
 		(pts
@@ -5595,6 +5979,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 115.57) (xy 121.92 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ec2d1eb-310d-4677-b3ba-b27577ce6d38")
+	)
+	(wire
+		(pts
 			(xy 157.48 133.35) (xy 172.72 133.35)
 		)
 		(stroke
@@ -5602,6 +5996,36 @@
 			(type default)
 		)
 		(uuid "4ee8a15d-56b5-4b5d-90f9-759b9bf91740")
+	)
+	(wire
+		(pts
+			(xy 391.16 113.03) (xy 391.16 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fc92811-af03-4ec4-a787-ef9e9b0d6ff3")
+	)
+	(wire
+		(pts
+			(xy 172.72 107.95) (xy 180.34 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "504fb490-173c-41ed-a340-5262df4da1b6")
+	)
+	(wire
+		(pts
+			(xy 111.76 52.07) (xy 114.3 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "554a9b35-14f4-46dd-aee6-e894ede4bf9a")
 	)
 	(wire
 		(pts
@@ -5635,6 +6059,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 62.23) (xy 180.34 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c1002af-fa34-4761-8a7a-96084283a0ab")
+	)
+	(wire
+		(pts
 			(xy 127 186.69) (xy 127 191.77)
 		)
 		(stroke
@@ -5642,16 +6076,6 @@
 			(type default)
 		)
 		(uuid "5e9e3d97-dfbd-4905-b9ca-045e8f958750")
-	)
-	(wire
-		(pts
-			(xy 111.76 115.57) (xy 132.08 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6086fa23-2677-4c65-a279-f8a922a121ec")
 	)
 	(wire
 		(pts
@@ -5675,6 +6099,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 97.79) (xy 111.76 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66542bce-f0c0-4361-8a23-51b2bbaa7003")
+	)
+	(wire
+		(pts
 			(xy 172.72 64.77) (xy 172.72 62.23)
 		)
 		(stroke
@@ -5692,6 +6126,16 @@
 			(type default)
 		)
 		(uuid "6cdda2b2-dbd6-4025-bb29-3d67a7f86d17")
+	)
+	(wire
+		(pts
+			(xy 121.92 115.57) (xy 132.08 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d4ab78b-792f-4361-bf38-bbc58373023a")
 	)
 	(wire
 		(pts
@@ -5742,6 +6186,16 @@
 			(type default)
 		)
 		(uuid "73b221b3-3045-44af-b078-7909c7bfa3fe")
+	)
+	(wire
+		(pts
+			(xy 180.34 62.23) (xy 172.72 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7693e5f1-6a1c-4fac-8de0-e53e808792b6")
 	)
 	(wire
 		(pts
@@ -5845,6 +6299,26 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 133.35) (xy 383.54 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86258f3b-c277-41bd-8e0e-c8ee18c8b4ee")
+	)
+	(wire
+		(pts
+			(xy 180.34 72.39) (xy 180.34 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86bde221-0223-4d54-a47f-53800291b26a")
+	)
+	(wire
+		(pts
 			(xy 287.02 110.49) (xy 332.74 110.49)
 		)
 		(stroke
@@ -5852,6 +6326,16 @@
 			(type default)
 		)
 		(uuid "880ac6e7-740d-441f-8fd7-b2a4dbf02e2c")
+	)
+	(wire
+		(pts
+			(xy 180.34 107.95) (xy 180.34 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "886ec46c-a4ca-4e5e-ba67-d057c99b81b8")
 	)
 	(wire
 		(pts
@@ -5952,6 +6436,16 @@
 			(type default)
 		)
 		(uuid "953d7055-e588-4674-b5a2-fa435cef4aaf")
+	)
+	(wire
+		(pts
+			(xy 114.3 57.15) (xy 121.92 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "969f84b2-e347-4406-9f1f-ea8d6d59aa8b")
 	)
 	(wire
 		(pts
@@ -6095,16 +6589,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 107.95) (xy 185.42 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7e4c5a6-2203-4d4d-823b-c6ca024b3aa3")
-	)
-	(wire
-		(pts
 			(xy 353.06 107.95) (xy 355.6 107.95)
 		)
 		(stroke
@@ -6152,6 +6636,26 @@
 			(type default)
 		)
 		(uuid "aeab0406-80ca-47f7-b80e-346f1cff5af7")
+	)
+	(wire
+		(pts
+			(xy 101.6 52.07) (xy 104.14 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af3af0a1-f74e-4b6e-b604-1e5adf9a6258")
+	)
+	(wire
+		(pts
+			(xy 101.6 97.79) (xy 102.87 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17baf66-64eb-4b66-a8bd-946dc8c821e1")
 	)
 	(wire
 		(pts
@@ -6235,26 +6739,6 @@
 	)
 	(wire
 		(pts
-			(xy 433.07 133.35) (xy 383.54 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b96a5988-ce12-41e8-88e5-146d169d791f")
-	)
-	(wire
-		(pts
-			(xy 185.42 62.23) (xy 172.72 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba94e1e1-2532-4d3c-8226-3c00aed750c7")
-	)
-	(wire
-		(pts
 			(xy 127 173.99) (xy 129.54 173.99)
 		)
 		(stroke
@@ -6275,6 +6759,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 110.49) (xy 121.92 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb6c6e52-2ada-4cbc-ae94-fcd6a558a607")
+	)
+	(wire
+		(pts
 			(xy 157.48 62.23) (xy 157.48 72.39)
 		)
 		(stroke
@@ -6285,6 +6779,26 @@
 	)
 	(wire
 		(pts
+			(xy 292.1 125.73) (xy 287.02 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc1bd42d-9286-41e3-a9f3-5d12db343303")
+	)
+	(wire
+		(pts
+			(xy 180.34 118.11) (xy 180.34 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be1174ea-6e0b-497c-952f-72406a896006")
+	)
+	(wire
+		(pts
 			(xy 172.72 74.93) (xy 195.58 74.93)
 		)
 		(stroke
@@ -6292,26 +6806,6 @@
 			(type default)
 		)
 		(uuid "be3ea2b0-b14d-4a13-b10e-337fb47d7fe7")
-	)
-	(wire
-		(pts
-			(xy 101.6 97.79) (xy 111.76 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be6abf9a-a638-45bb-bfa7-038a0bfd142a")
-	)
-	(wire
-		(pts
-			(xy 132.08 69.85) (xy 114.3 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be94afea-a101-4d32-a0d9-746434dbe40a")
 	)
 	(wire
 		(pts
@@ -6332,16 +6826,6 @@
 			(type default)
 		)
 		(uuid "c204a0d7-0ed9-44cf-b393-ce69e7502ae7")
-	)
-	(wire
-		(pts
-			(xy 137.16 69.85) (xy 132.08 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c28c4441-6d5a-43be-aa4d-99deb2dd9ce9")
 	)
 	(wire
 		(pts
@@ -6425,6 +6909,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 69.85) (xy 114.3 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d46fc537-310a-4d08-a246-13bbe8bf84c0")
+	)
+	(wire
+		(pts
 			(xy 287.02 69.85) (xy 292.1 69.85)
 		)
 		(stroke
@@ -6432,16 +6926,6 @@
 			(type default)
 		)
 		(uuid "d4beba81-cd36-41b1-b8bc-0a2d95323761")
-	)
-	(wire
-		(pts
-			(xy 185.42 87.63) (xy 172.72 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7cd4394-47c6-4d2d-8e21-7b4778fec7c2")
 	)
 	(wire
 		(pts
@@ -6472,6 +6956,16 @@
 			(type default)
 		)
 		(uuid "ddf8b7ab-e0a9-4be5-96b7-a860b0d6bcfa")
+	)
+	(wire
+		(pts
+			(xy 180.34 107.95) (xy 185.42 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df0f96f7-41bd-4c1a-9e85-91a00a4bea05")
 	)
 	(wire
 		(pts
@@ -6605,6 +7099,16 @@
 	)
 	(wire
 		(pts
+			(xy 287.02 128.27) (xy 292.1 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea44d921-b018-4ba0-a261-f44b306b3546")
+	)
+	(wire
+		(pts
 			(xy 132.08 67.31) (xy 114.3 67.31)
 		)
 		(stroke
@@ -6612,6 +7116,36 @@
 			(type default)
 		)
 		(uuid "ecd9b371-dbb7-446d-8171-872902864c5b")
+	)
+	(wire
+		(pts
+			(xy 292.1 125.73) (xy 292.1 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ede7df2d-fdae-4659-9ec2-5a8111ad0321")
+	)
+	(wire
+		(pts
+			(xy 111.76 102.87) (xy 121.92 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee4963f7-d9e6-4e53-8706-e036495f81f8")
+	)
+	(wire
+		(pts
+			(xy 121.92 64.77) (xy 121.92 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0b38c91-3036-4e5d-bf93-16fd906ccc8d")
 	)
 	(wire
 		(pts
@@ -6665,7 +7199,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 125.73) (xy 287.02 125.73)
+			(xy 309.88 125.73) (xy 292.1 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6682,6 +7216,16 @@
 			(type default)
 		)
 		(uuid "f820f0a2-efae-4e4f-80fa-81d6c9fa6c58")
+	)
+	(wire
+		(pts
+			(xy 391.16 127) (xy 391.16 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fae02799-410f-40b8-bc57-5ad5e62667ff")
 	)
 	(wire
 		(pts
@@ -6722,16 +7266,6 @@
 			(justify left bottom)
 		)
 		(uuid "1c187dc7-87de-40a2-b384-25fb5d4d25a4")
-	)
-	(label ""
-		(at 172.72 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5021b0a5-cd23-4dbb-92be-339e65d9b62a")
 	)
 	(label "CLAMP_L"
 		(at 292.1 115.57 0)
@@ -6878,7 +7412,7 @@
 		(uuid "9af47060-9348-4ca8-857e-e9e2b5232517")
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor")
 		(at 314.96 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6895,7 +7429,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 318.77 63.5 0)
 			(effects
 				(font
@@ -6923,7 +7457,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X7R 0805"
 			(at 314.96 60.96 0)
 			(effects
 				(font
@@ -6932,192 +7466,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 314.452 58.674 0)
+		(property "Manufacturer" "Murata"
+			(at 318.77 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 314.452 58.674 0)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 318.77 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF"
-			(at 319.786 60.706 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 314.452 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -7137,7 +7500,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor")
 		(at 332.74 110.49 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7181,8 +7544,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, 200R, 0.25W, Thick Film, 0805 Rohs Compliant: Yes"
+		(property "Description" "Resistor 4.7Ω 1% 0.5W thick film 1210 - gate"
 			(at 332.74 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 342.9 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW12104R70FKEA"
+			(at 342.9 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7268,7 +7649,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor")
 		(at 332.74 74.93 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7312,8 +7693,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, 200R, 0.25W, Thick Film, 0805 Rohs Compliant: Yes"
+		(property "Description" "Resistor 4.7Ω 1% 0.5W thick film 1210 - gate"
 			(at 332.74 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 342.9 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW12104R70FKEA"
+			(at 342.9 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7337,7 +7736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_3_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_4")
 		(at 210.82 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7354,7 +7753,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "100nF 50V"
 			(at 208.28 99.06 90)
 			(effects
 				(font
@@ -7364,7 +7763,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 210.82 95.25 0)
 			(effects
 				(font
@@ -7382,7 +7781,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 100nF ±10% 50V X7R 0603"
 			(at 210.82 95.25 0)
 			(effects
 				(font
@@ -7391,192 +7790,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 208.534 94.742 0)
+		(property "Manufacturer" "Murata"
+			(at 208.28 99.06 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 208.534 94.742 0)
+		(property "MPN" "GRM188R71H104KA93D"
+			(at 208.28 99.06 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "100nF"
-			(at 213.106 102.616 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 208.534 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -7596,7 +7824,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_3_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_4")
 		(at 223.52 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7613,7 +7841,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 220.98 99.06 90)
 			(effects
 				(font
@@ -7641,7 +7869,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X7R 0805"
 			(at 223.52 95.25 0)
 			(effects
 				(font
@@ -7650,192 +7878,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 221.234 94.742 0)
+		(property "Manufacturer" "Murata"
+			(at 220.98 99.06 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 221.234 94.742 0)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 220.98 99.06 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF"
-			(at 225.806 102.616 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 221.234 94.742 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -7855,7 +7912,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor")
 		(at 314.96 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7872,7 +7929,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 318.77 102.87 0)
 			(effects
 				(font
@@ -7900,7 +7957,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X7R 0805"
 			(at 314.96 100.33 0)
 			(effects
 				(font
@@ -7909,192 +7966,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 314.452 98.044 0)
+		(property "Manufacturer" "Murata"
+			(at 318.77 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 314.452 98.044 0)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 318.77 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF"
-			(at 320.04 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 314.452 98.044 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -8108,6 +7994,93 @@
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 121.92 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "262debb6-4a02-460f-9aef-d03f8259a41e")
+		(property "Reference" "C31"
+			(at 125.095 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µF 35V"
+			(at 125.095 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.8"
+			(at 121.92 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Eletrolítico 10µF ±20% 35V 105°C ESR ~1.35Ω - filtro LC de entrada da fonte isolada"
+			(at 121.92 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 121.92 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "EEE-FK1V100UR"
+			(at 121.92 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6473c317-8ea0-42ef-8b7b-6c0134fda24d")
+		)
+		(pin "2"
+			(uuid "1ee59f69-783c-4415-9794-6e256a5a1a8c")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -8238,7 +8211,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_2")
 		(at 172.72 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8255,7 +8228,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 175.26 114.3 90)
 			(effects
 				(font
@@ -8265,7 +8238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 172.72 118.11 0)
 			(effects
 				(font
@@ -8283,7 +8256,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X7R 0805"
 			(at 172.72 118.11 0)
 			(effects
 				(font
@@ -8292,192 +8265,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 170.434 109.982 0)
+		(property "Manufacturer" "Murata"
+			(at 175.26 114.3 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 170.434 109.982 0)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 175.26 114.3 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF/50V"
-			(at 177.8 118.11 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 170.434 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -8745,7 +8547,7 @@
 		)
 	)
 	(symbol
-		(lib_id "2025:U_Chaveamento_0_786201136_Tupã 2024/2025")
+		(lib_id "Inversor_Importados:REDCUBE")
 		(at 142.24 181.61 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8762,7 +8564,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "786201136"
+		(property "Value" "74622103"
 			(at 141.986 194.818 0)
 			(effects
 				(font
@@ -8772,7 +8574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-BUTR_7460307"
+		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-RAFE_74622103_HAL"
 			(at 142.24 181.61 0)
 			(effects
 				(font
@@ -8781,7 +8583,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74622103.pdf"
 			(at 142.24 181.61 0)
 			(effects
 				(font
@@ -8790,7 +8592,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "WP-PFICFA REDCUBE PRESS-FIT ASP Internal thread Circumference, 13 x 13mm, M6, 250A"
+		(property "Description" "REDCUBE PRESS-FIT WP-RAFE 90 graus, posicao de borda, M3, 130A, 7x7x14mm, 6 pinos"
 			(at 142.24 181.61 0)
 			(effects
 				(font
@@ -8799,243 +8601,21 @@
 				(hide yes)
 			)
 		)
-		(property "WIDTH" "13mm"
-			(at 141.986 181.356 0)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 142.24 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Wurth Elektronik"
-			(at 141.986 181.356 0)
+		(property "MPN" "74622103"
+			(at 142.24 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "SOURCE" "WP-PFICFA.SchLib"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1DESCRIPTION" "Website Link"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1URL" "https://www.we-online.com/redexpert/article/786201136?ad"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2DESCRIPTION" "Datasheet Link"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "RATED CURRENT" "250A"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CATEGORY" "REDCUBE PRESS-FIT"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGING" "Bulk"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "NUMBER OF PINS" "16"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OPERATING TEMPERATURE MAX" "150°C"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OPERATING TEMPERATURE MIN" "-55°C"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATCH CODE" "WP-PFICFA"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "786201136"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THREAD SIZE" "M6"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Press Fit"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THREAD LENGTH" "8mm"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENT TYPE" "Standard"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "13mm"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "AUTOMOTIVE" "Yes"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "11mm"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PIN COUNT" "1"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DESIGN ITEM ID" "786201136"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2URL" "https://www.we-online.com/redexpert/spec/786201136?ad"
-			(at 141.986 181.356 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -9052,7 +8632,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_2")
 		(at 109.22 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9069,7 +8649,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 111.76 68.58 90)
 			(effects
 				(font
@@ -9079,7 +8659,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 109.22 72.39 0)
 			(effects
 				(font
@@ -9097,7 +8677,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X5R 0603"
 			(at 109.22 72.39 0)
 			(effects
 				(font
@@ -9106,192 +8686,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 106.934 64.262 0)
+		(property "Manufacturer" "Murata"
+			(at 111.76 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 106.934 64.262 0)
+		(property "MPN" "GRM188R61H105KAALD"
+			(at 111.76 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF/50V"
-			(at 114.3 72.39 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 106.934 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -9311,7 +8720,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor")
 		(at 332.74 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9355,8 +8764,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, 200R, 0.25W, Thick Film, 0805 Rohs Compliant: Yes"
+		(property "Description" "Resistor 4.7Ω 1% 0.5W thick film 1210 - gate"
 			(at 332.74 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 342.9 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW12104R70FKEA"
+			(at 342.9 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9566,7 +8993,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_2_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_3")
 		(at 322.58 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9583,7 +9010,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "100nF 50V"
 			(at 318.77 92.71 0)
 			(effects
 				(font
@@ -9611,7 +9038,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 100nF ±10% 50V X7R 1206"
 			(at 322.58 95.25 0)
 			(effects
 				(font
@@ -9620,192 +9047,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 314.452 92.964 0)
+		(property "Manufacturer" "Murata"
+			(at 318.77 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 314.452 92.964 0)
+		(property "MPN" "GRM31MR71H104KA01L"
+			(at 318.77 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "100nF"
-			(at 320.04 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 314.452 92.964 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -9887,7 +9143,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor")
 		(at 297.18 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9904,7 +9160,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 300.99 67.31 0)
 			(effects
 				(font
@@ -9932,7 +9188,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X7R 0805"
 			(at 297.18 64.77 0)
 			(effects
 				(font
@@ -9941,192 +9197,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 296.672 62.484 0)
+		(property "Manufacturer" "Murata"
+			(at 300.99 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 296.672 62.484 0)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 300.99 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF"
-			(at 302.26 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 296.672 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -10208,7 +9293,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Inverter_Symbols:U_Chaveamento_0_MGJ2D241505SC_Inverter_Symbols.SchLib")
+		(lib_id "Inversor_Importados:MGJ2D051505SC")
 		(at 132.08 113.03 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10225,7 +9310,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MGJ2D121805SC"
+		(property "Value" "MGJ2D051505SC"
 			(at 137.16 128.27 0)
 			(effects
 				(font
@@ -10252,7 +9337,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power Supply"
+		(property "Description" "Murata MGJ2 2W DC-DC isolado, entrada 5V, saida +15V/-5V"
 			(at 132.08 113.03 0)
 			(effects
 				(font
@@ -10281,7 +9366,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "MGJ2D241505SC"
+		(property "MANUFACTURER_PART_NUMBER" "MGJ2D051505SC"
 			(at 131.572 110.49 0)
 			(effects
 				(font
@@ -10291,7 +9376,7 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSER PART NUMBER" "580-MGJ2D241505SC"
+		(property "MOUSER PART NUMBER" "580-MGJ2D051505SC"
 			(at 131.572 110.49 0)
 			(effects
 				(font
@@ -10301,7 +9386,7 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/Murata-Power-Solutions/MGJ2D241505SC?qs=xLDY6iXSiQZSXeU7bFDLTA%3D%3D"
+		(property "MOUSER PRICE/STOCK" "https://www.mouser.com/c/?q=MGJ2D051505SC"
 			(at 131.572 110.49 0)
 			(effects
 				(font
@@ -10311,7 +9396,7 @@
 				(hide yes)
 			)
 		)
-		(property "ARROW PART NUMBER" "MGJ2D241505SC"
+		(property "ARROW PART NUMBER" "MGJ2D051505SC"
 			(at 131.572 110.49 0)
 			(effects
 				(font
@@ -10321,7 +9406,7 @@
 				(hide yes)
 			)
 		)
-		(property "ARROW PRICE/STOCK" "https://www.arrow.com/en/products/mgj2d241505sc/murata-power-solutions?utm_currency=USD&region=nac"
+		(property "ARROW PRICE/STOCK" "https://www.arrow.com/en/products/search?q=MGJ2D051505SC"
 			(at 131.572 110.49 0)
 			(effects
 				(font
@@ -10356,7 +9441,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_CMP-12148-000016-1_Altium Content Vault")
+		(lib_id "Inversor_Importados:STGAP2SICD")
 		(at 238.76 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10639,6 +9724,93 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 180.34 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74ac7bff-4f3c-4338-ba77-84a83deac64a")
+		(property "Reference" "R18"
+			(at 182.88 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3k"
+			(at 182.88 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 180.34 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor 3kΩ 1% 0.25W 1206 - carga mínima da fonte isolada (6.7mA)"
+			(at 180.34 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 180.34 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW12063K00FKEA"
+			(at 180.34 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d695af99-bf11-4ccf-b845-89320ddf57f4")
+		)
+		(pin "2"
+			(uuid "72ee1e36-4c5d-4088-b621-9489378ad786")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Inv_Pot-altium-import:GND_HS_POWER_GROUND")
 		(at 349.25 86.36 0)
 		(unit 1)
@@ -10718,7 +9890,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220 nF"
+		(property "Value" "330 nF"
 			(at 118.11 160.02 0)
 			(effects
 				(font
@@ -10728,7 +9900,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_THT_Wurth:C_Wurth_WCAP-FTBP-P15L18W8H14"
+		(property "Footprint" "Capacitor_THT_TDK:C_TDK_B32922C_P15L18W8H14"
 			(at 118.11 162.56 0)
 			(effects
 				(font
@@ -10738,7 +9910,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/890303325010CS.pdf?ki"
+		(property "Datasheet" ""
 			(at 118.11 165.1 0)
 			(effects
 				(font
@@ -10748,7 +9920,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Film Capacitors Boxed Type Metallized Polypropylene"
+		(property "Description" "Capacitor de filme MKP X2 330nF ±20% 305VAC / 630VDC (≤85°C) P15 - snubber local"
 			(at 113.03 182.88 0)
 			(effects
 				(font
@@ -10757,7 +9929,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "TDK"
 			(at 118.11 167.64 0)
 			(effects
 				(font
@@ -10767,7 +9939,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer URL" "https://www.we-online.com"
+		(property "Manufacturer URL" "https://www.tdk-electronics.tdk.com"
 			(at 118.11 170.18 0)
 			(effects
 				(font
@@ -10777,17 +9949,7 @@
 				(hide yes)
 			)
 		)
-		(property "Created Date" "20250416"
-			(at 118.11 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Series" "WCAP-FTBP"
+		(property "Series" "B32922C"
 			(at 118.11 175.26 0)
 			(effects
 				(font
@@ -10817,7 +9979,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "890303325010CS"
+		(property "Part Number" "B32922C3334M000"
 			(at 116.84 181.6099 0)
 			(effects
 				(font
@@ -10827,7 +9989,17 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "220 nF"
+		(property "MPN" "B32922C3334M000"
+			(at 116.84 181.6099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Capacitance" "330 nF"
 			(at 109.22 184.658 90)
 			(effects
 				(font
@@ -10846,7 +10018,7 @@
 				(hide yes)
 			)
 		)
-		(property "C" "220 nF"
+		(property "C" "330 nF"
 			(at 118.11 185.42 0)
 			(effects
 				(font
@@ -10866,7 +10038,7 @@
 				(hide yes)
 			)
 		)
-		(property "dV/dt (V/us)" "220"
+		(property "dV/dt (V/us)" "340"
 			(at 118.11 190.5 0)
 			(effects
 				(font
@@ -10876,27 +10048,7 @@
 				(hide yes)
 			)
 		)
-		(property "DF @ 1 kHz (%)" "0.1"
-			(at 118.11 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "RISO" "30 Gohm"
-			(at 118.11 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature" "-40 °C up to +105 °C"
+		(property "Operating Temperature" "-40 °C up to +110 °C"
 			(at 118.11 198.12 0)
 			(effects
 				(font
@@ -10970,7 +10122,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Inverter_Symbols:U_Chaveamento_0_SCT015W120G3-4AG_Inverter_Symbols.SchLib")
+		(lib_id "Inversor_Importados:SCT015W120G3-4AG")
 		(at 400.05 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11125,7 +10277,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_2_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_3")
 		(at 304.8 57.15 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11142,7 +10294,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "100nF 50V"
 			(at 300.99 54.61 0)
 			(effects
 				(font
@@ -11170,7 +10322,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 100nF ±10% 50V X7R 1206"
 			(at 304.8 57.15 0)
 			(effects
 				(font
@@ -11179,192 +10331,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 296.672 54.864 0)
+		(property "Manufacturer" "Murata"
+			(at 300.99 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 296.672 54.864 0)
+		(property "MPN" "GRM31MR71H104KA01L"
+			(at 300.99 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "100nF"
-			(at 302.26 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 296.672 54.864 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -11446,7 +10427,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Inverter_Symbols:U_Chaveamento_0_SCT015W120G3-4AG_Inverter_Symbols.SchLib")
+		(lib_id "Inversor_Importados:SCT015W120G3-4AG")
 		(at 400.05 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11601,7 +10582,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor")
 		(at 331.47 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11618,7 +10599,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 335.28 100.33 0)
 			(effects
 				(font
@@ -11646,7 +10627,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X7R 0805"
 			(at 331.47 97.79 0)
 			(effects
 				(font
@@ -11655,192 +10636,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 330.962 95.504 0)
+		(property "Manufacturer" "Murata"
+			(at 335.28 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 330.962 95.504 0)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 335.28 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF"
-			(at 336.296 97.536 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 330.962 95.504 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -11860,7 +10670,94 @@
 		)
 	)
 	(symbol
-		(lib_id "Inverter_Symbols:U_Chaveamento_0_MGJ2D241505SC_Inverter_Symbols.SchLib")
+		(lib_id "Device:R")
+		(at 391.16 123.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1be73c5-69d7-4a6d-aa6a-9430b246e1df")
+		(property "Reference" "R19"
+			(at 388.62 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 388.62 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 391.16 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor 1kΩ 1% 0.25W 1206 - amarra GND_LS ao HV- se o pino 3 do Q2 abrir"
+			(at 391.16 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 391.16 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW12061K00FKEA"
+			(at 391.16 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5a872c4c-a20c-4b04-8927-de12e8c1d48f")
+		)
+		(pin "2"
+			(uuid "70bb17e7-75a8-433e-98b0-245ab8ddc127")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Inversor_Importados:MGJ2D051505SC")
 		(at 132.08 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11877,7 +10774,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MGJ2D121805SC"
+		(property "Value" "MGJ2D051505SC"
 			(at 137.16 82.55 0)
 			(effects
 				(font
@@ -11904,7 +10801,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power Supply"
+		(property "Description" "Murata MGJ2 2W DC-DC isolado, entrada 5V, saida +15V/-5V"
 			(at 132.08 67.31 0)
 			(effects
 				(font
@@ -11933,7 +10830,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "MGJ2D241505SC"
+		(property "MANUFACTURER_PART_NUMBER" "MGJ2D051505SC"
 			(at 131.572 64.77 0)
 			(effects
 				(font
@@ -11943,7 +10840,7 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSER PART NUMBER" "580-MGJ2D241505SC"
+		(property "MOUSER PART NUMBER" "580-MGJ2D051505SC"
 			(at 131.572 64.77 0)
 			(effects
 				(font
@@ -11953,7 +10850,7 @@
 				(hide yes)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/Murata-Power-Solutions/MGJ2D241505SC?qs=xLDY6iXSiQZSXeU7bFDLTA%3D%3D"
+		(property "MOUSER PRICE/STOCK" "https://www.mouser.com/c/?q=MGJ2D051505SC"
 			(at 131.572 64.77 0)
 			(effects
 				(font
@@ -11963,7 +10860,7 @@
 				(hide yes)
 			)
 		)
-		(property "ARROW PART NUMBER" "MGJ2D241505SC"
+		(property "ARROW PART NUMBER" "MGJ2D051505SC"
 			(at 131.572 64.77 0)
 			(effects
 				(font
@@ -11973,7 +10870,7 @@
 				(hide yes)
 			)
 		)
-		(property "ARROW PRICE/STOCK" "https://www.arrow.com/en/products/mgj2d241505sc/murata-power-solutions?utm_currency=USD&region=nac"
+		(property "ARROW PRICE/STOCK" "https://www.arrow.com/en/products/search?q=MGJ2D051505SC"
 			(at 131.572 64.77 0)
 			(effects
 				(font
@@ -12070,7 +10967,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_2")
 		(at 106.68 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12087,7 +10984,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 109.22 114.3 90)
 			(effects
 				(font
@@ -12097,7 +10994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 106.68 118.11 0)
 			(effects
 				(font
@@ -12115,7 +11012,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X5R 0603"
 			(at 106.68 118.11 0)
 			(effects
 				(font
@@ -12124,192 +11021,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 104.394 109.982 0)
+		(property "Manufacturer" "Murata"
+			(at 109.22 114.3 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 104.394 109.982 0)
+		(property "MPN" "GRM188R61H105KAALD"
+			(at 109.22 114.3 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF/50V"
-			(at 111.76 118.11 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 104.394 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -12323,6 +11049,91 @@
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 106.68 97.79 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf7b5ae2-653a-4a1d-ab6e-d0d6e5b9772f")
+		(property "Reference" "L2"
+			(at 106.68 93.345 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10µH"
+			(at 106.68 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_Bourns-SRN4018"
+			(at 106.68 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SRN4018.pdf"
+			(at 106.68 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Indutor 10µH ±20% 1.3A semi-blindado - filtro LC de entrada da fonte isolada"
+			(at 106.68 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 106.68 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SRN4018-100M"
+			(at 106.68 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5ab2bb6d-5d4c-4c3d-a8bb-9001470112db")
+		)
+		(pin "2"
+			(uuid "8d3c3d49-f7fb-456d-9dd7-d33c4cfff7e9")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -12515,8 +11326,7 @@
 		)
 	)
 	(symbol
-		(lib_name "U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault_1")
-		(lib_id "Altium Content Vault:U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_5")
 		(at 172.72 85.09 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12533,7 +11343,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012108022"
+		(property "Value" "1µF 50V"
 			(at 175.26 81.28 90)
 			(effects
 				(font
@@ -12543,7 +11353,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 172.72 85.09 0)
 			(effects
 				(font
@@ -12561,7 +11371,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Cap, 10Uf, 50V, Mlcc, 1206 Rohs Compliant: Yes"
+		(property "Description" "MLCC 1µF ±10% 50V X5R 0603"
 			(at 172.72 85.09 0)
 			(effects
 				(font
@@ -12570,92 +11380,21 @@
 				(hide yes)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 170.434 76.962 0)
+		(property "Manufacturer" "Murata"
+			(at 175.26 81.28 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "LENGTH" "3.2mm"
-			(at 170.434 76.962 0)
+		(property "MPN" "GRM188R61H105KAALD"
+			(at 175.26 81.28 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 170.434 76.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 170.434 76.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "5MΩ"
-			(at 170.434 76.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 170.434 76.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 170.434 76.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF/50V"
-			(at 177.8 82.55 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "50V"
-			(at 170.434 76.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -12675,7 +11414,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_0_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor")
 		(at 332.74 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12719,8 +11458,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, 200R, 0.25W, Thick Film, 0805 Rohs Compliant: Yes"
+		(property "Description" "Resistor 4.7Ω 1% 0.5W thick film 1210 - gate"
 			(at 332.74 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 342.9 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW12104R70FKEA"
+			(at 342.9 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12806,7 +11563,7 @@
 		)
 	)
 	(symbol
-		(lib_id "2025:U_Chaveamento_0_786201136_Tupã 2024/2025")
+		(lib_id "Inversor_Importados:REDCUBE")
 		(at 142.24 163.83 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12823,7 +11580,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "786201136"
+		(property "Value" "74622103"
 			(at 141.986 177.038 0)
 			(effects
 				(font
@@ -12833,7 +11590,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-BUTR_7460307"
+		(property "Footprint" "REDCUBE_THT_Wurth:MP_Wurth_WP-RAFE_74622103_HAL"
 			(at 142.24 163.83 0)
 			(effects
 				(font
@@ -12842,7 +11599,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74622103.pdf"
 			(at 142.24 163.83 0)
 			(effects
 				(font
@@ -12851,7 +11608,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "WP-PFICFA REDCUBE PRESS-FIT ASP Internal thread Circumference, 13 x 13mm, M6, 250A"
+		(property "Description" "REDCUBE PRESS-FIT WP-RAFE 90 graus, posicao de borda, M3, 130A, 7x7x14mm, 6 pinos"
 			(at 142.24 163.83 0)
 			(effects
 				(font
@@ -12860,243 +11617,21 @@
 				(hide yes)
 			)
 		)
-		(property "WIDTH" "13mm"
-			(at 141.986 163.576 0)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 142.24 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" "Wurth Elektronik"
-			(at 141.986 163.576 0)
+		(property "MPN" "74622103"
+			(at 142.24 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "SOURCE" "WP-PFICFA.SchLib"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1DESCRIPTION" "Website Link"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK1URL" "https://www.we-online.com/redexpert/article/786201136?ad"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2DESCRIPTION" "Datasheet Link"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "RATED CURRENT" "250A"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CATEGORY" "REDCUBE PRESS-FIT"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PACKAGING" "Bulk"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "NUMBER OF PINS" "16"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OPERATING TEMPERATURE MAX" "150°C"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "OPERATING TEMPERATURE MIN" "-55°C"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATCH CODE" "WP-PFICFA"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER PART NUMBER" "786201136"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THREAD SIZE" "M6"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Press Fit"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THREAD LENGTH" "8mm"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENT TYPE" "Standard"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "13mm"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "AUTOMOTIVE" "Yes"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "11mm"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "PIN COUNT" "1"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DESIGN ITEM ID" "786201136"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "COMPONENTLINK2URL" "https://www.we-online.com/redexpert/spec/786201136?ad"
-			(at 141.986 163.576 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -13113,8 +11648,7 @@
 		)
 	)
 	(symbol
-		(lib_name "U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault_2")
-		(lib_id "Altium Content Vault:U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_5")
 		(at 172.72 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13131,7 +11665,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012108022"
+		(property "Value" "1µF 50V"
 			(at 175.26 127 90)
 			(effects
 				(font
@@ -13141,7 +11675,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 172.72 130.81 0)
 			(effects
 				(font
@@ -13159,7 +11693,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Cap, 10Uf, 50V, Mlcc, 1206 Rohs Compliant: Yes"
+		(property "Description" "MLCC 1µF ±10% 50V X5R 0603"
 			(at 172.72 130.81 0)
 			(effects
 				(font
@@ -13168,92 +11702,21 @@
 				(hide yes)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 170.434 122.682 0)
+		(property "Manufacturer" "Murata"
+			(at 175.26 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "LENGTH" "3.2mm"
-			(at 170.434 122.682 0)
+		(property "MPN" "GRM188R61H105KAALD"
+			(at 175.26 127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 170.434 122.682 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 170.434 122.682 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "5MΩ"
-			(at 170.434 122.682 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 170.434 122.682 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 170.434 122.682 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF/50V"
-			(at 177.8 128.27 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "50V"
-			(at 170.434 122.682 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -13267,6 +11730,93 @@
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 121.92 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "df21b5b9-c3fb-4c0d-8f45-205b7245a537")
+		(property "Reference" "C30"
+			(at 125.095 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µF 35V"
+			(at 125.095 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_4x5.8"
+			(at 121.92 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Eletrolítico 10µF ±20% 35V 105°C ESR ~1.35Ω - filtro LC de entrada da fonte isolada"
+			(at 121.92 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 121.92 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "EEE-FK1V100UR"
+			(at 121.92 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba62058e-66ec-48a4-95bf-5222b79bcd26")
+		)
+		(pin "2"
+			(uuid "53f7c262-2ffe-4f26-9b46-d929af6ea7cb")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -13335,7 +11885,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Chaveamento_1_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_2")
 		(at 172.72 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13352,7 +11902,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "1µF 50V"
 			(at 175.26 68.58 90)
 			(effects
 				(font
@@ -13362,7 +11912,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 172.72 72.39 0)
 			(effects
 				(font
@@ -13380,7 +11930,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 1µF ±10% 50V X7R 0805"
 			(at 172.72 72.39 0)
 			(effects
 				(font
@@ -13389,192 +11939,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 170.434 64.262 0)
+		(property "Manufacturer" "Murata"
+			(at 175.26 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 170.434 64.262 0)
+		(property "MPN" "GRM21BR71H105KA12L"
+			(at 175.26 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "1µF/50V"
-			(at 177.8 72.39 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 170.434 64.262 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -13588,6 +11967,93 @@
 			(project "Inv_Pot"
 				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 180.34 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ef900ccb-1d6f-4e1c-a81e-892df1ebd341")
+		(property "Reference" "R17"
+			(at 182.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3k"
+			(at 182.88 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 180.34 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor 3kΩ 1% 0.25W 1206 - carga mínima da fonte isolada (6.7mA)"
+			(at 180.34 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 180.34 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CRCW12063K00FKEA"
+			(at 180.34 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e1e5bde0-1853-4e4f-ac1a-4ac14a86ef37")
+		)
+		(pin "2"
+			(uuid "df25e665-689b-4011-8eb6-b44e1d124ea9")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -13656,6 +12122,481 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:L")
+		(at 107.95 52.07 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1ca3a7d-0299-45ff-97f5-19b52dc449b5")
+		(property "Reference" "L1"
+			(at 107.95 47.625 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10µH"
+			(at 107.95 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_Bourns-SRN4018"
+			(at 107.95 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SRN4018.pdf"
+			(at 107.95 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Indutor 10µH ±20% 1.3A semi-blindado - filtro LC de entrada da fonte isolada"
+			(at 107.95 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 107.95 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SRN4018-100M"
+			(at 107.95 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8b79da42-7cc3-48ad-bf56-95be51e1dc06")
+		)
+		(pin "2"
+			(uuid "bf8d83a9-f612-424d-aa8e-c9b51674cb79")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 78.74 52.07 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15dba657-b61c-4d28-95f1-2d68370c6ca2")
+		(property "Reference" "#FLG01"
+			(at 78.74 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 71.24 52.07 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 78.74 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Energia vem de fora desta rede (marcador para o ERC)"
+			(at 78.74 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f360715b-a9e8-47cd-a3cf-0d876ea7d8a2")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 78.74 85.09 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "937be5fe-14b5-4793-a5a3-97933d9b8bb9")
+		(property "Reference" "#FLG02"
+			(at 78.74 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 71.24 85.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 78.74 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Energia vem de fora desta rede (marcador para o ERC)"
+			(at 78.74 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "638ae08e-f20d-4b6f-bd00-4829c3b9203a")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 113.03 173.99 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ab31a5d-89cf-4038-b58c-f0d4f5f343af")
+		(property "Reference" "#FLG03"
+			(at 113.03 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 105.53 173.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Energia vem de fora desta rede (marcador para o ERC)"
+			(at 113.03 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "36306d78-5562-4e38-8863-d838a4e61188")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 113.03 191.77 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6fca7cb5-fae2-4461-874c-e73da49f809a")
+		(property "Reference" "#FLG04"
+			(at 113.03 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 105.53 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Energia vem de fora desta rede (marcador para o ERC)"
+			(at 113.03 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "71165617-7641-4032-8887-2953b9b10156")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 210.82 62.23 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "07a7272e-7505-49ec-8ebf-e5e5df4179a0")
+		(property "Reference" "#FLG05"
+			(at 210.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 218.32 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 210.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Energia vem de fora desta rede (marcador para o ERC)"
+			(at 210.82 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b7f242ca-ec22-4971-9ce9-a152a9e2ae8f")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 210.82 119.38 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b6a40bcf-4911-4c33-b269-c977887f30fd")
+		(property "Reference" "#FLG06"
+			(at 210.82 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 218.32 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 210.82 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Energia vem de fora desta rede (marcador para o ERC)"
+			(at 210.82 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d830bc2d-f235-44b8-9b34-5f336fc1c805")
+		)
+		(instances
+			(project "Inv_Pot"
+				(path "/ee9a39f4-71fa-4653-b631-5040056fd01c/1a63dedc-0bd4-4364-a228-21f5a4b488f3"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Capacitor_Wurth_WCAP-FTBP:P15L18W8H14_890303325010CS")
 		(at 127 182.88 0)
 		(unit 1)
@@ -13673,7 +12614,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220 nF"
+		(property "Value" "330 nF"
 			(at 132.08 160.02 0)
 			(effects
 				(font
@@ -13683,7 +12624,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "DC-lk:C_Wurth_WCAP-FTBP-P15L18W8H14"
+		(property "Footprint" "Capacitor_THT_TDK:C_TDK_B32922C_P15L18W8H14"
 			(at 132.08 162.56 0)
 			(effects
 				(font
@@ -13693,7 +12634,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/890303325010CS.pdf?ki"
+		(property "Datasheet" ""
 			(at 132.08 165.1 0)
 			(effects
 				(font
@@ -13703,7 +12644,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Film Capacitors Boxed Type Metallized Polypropylene"
+		(property "Description" "Capacitor de filme MKP X2 330nF ±20% 305VAC / 630VDC (≤85°C) P15 - snubber local"
 			(at 127 182.88 0)
 			(effects
 				(font
@@ -13712,7 +12653,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "TDK"
 			(at 132.08 167.64 0)
 			(effects
 				(font
@@ -13722,7 +12663,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer URL" "https://www.we-online.com"
+		(property "Manufacturer URL" "https://www.tdk-electronics.tdk.com"
 			(at 132.08 170.18 0)
 			(effects
 				(font
@@ -13732,17 +12673,7 @@
 				(hide yes)
 			)
 		)
-		(property "Created Date" "20250416"
-			(at 132.08 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Series" "WCAP-FTBP"
+		(property "Series" "B32922C"
 			(at 132.08 175.26 0)
 			(effects
 				(font
@@ -13772,7 +12703,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part Number" "890303325010CS"
+		(property "Part Number" "B32922C3334M000"
 			(at 130.81 181.6099 0)
 			(effects
 				(font
@@ -13782,7 +12713,17 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "220 nF"
+		(property "MPN" "B32922C3334M000"
+			(at 130.81 181.6099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Capacitance" "330 nF"
 			(at 123.19 184.658 90)
 			(effects
 				(font
@@ -13801,7 +12742,7 @@
 				(hide yes)
 			)
 		)
-		(property "C" "220 nF"
+		(property "C" "330 nF"
 			(at 132.08 185.42 0)
 			(effects
 				(font
@@ -13821,7 +12762,7 @@
 				(hide yes)
 			)
 		)
-		(property "dV/dt (V/us)" "220"
+		(property "dV/dt (V/us)" "340"
 			(at 132.08 190.5 0)
 			(effects
 				(font
@@ -13831,27 +12772,7 @@
 				(hide yes)
 			)
 		)
-		(property "DF @ 1 kHz (%)" "0.1"
-			(at 132.08 193.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "RISO" "30 Gohm"
-			(at 132.08 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature" "-40 °C up to +105 °C"
+		(property "Operating Temperature" "-40 °C up to +110 °C"
 			(at 132.08 198.12 0)
 			(effects
 				(font

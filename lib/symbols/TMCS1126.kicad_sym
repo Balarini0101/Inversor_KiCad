@@ -1,0 +1,113 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator "kicad_symbol_editor")
+	(generator_version "9.0")
+	(symbol "TMCS1126"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -10.16 8.89 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "TMCS1126"
+			(at 10.16 8.89 0)
+			(effects (font (size 1.27 1.27)) (justify right))
+		)
+		(property "Footprint" "Inverter_Footprints:TMCS1126_DVG0010A_HV"
+			(at 0 -13.969999999999999 0)
+				(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmcs1126.pdf"
+			(at 0 0 0)
+				(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Sensor de corrente Hall isolado 500 kHz, deteccao de sobrecorrente, SOIC-10W (DVG). Escolher sufixo de sensibilidade (ex. TMCS1126AxAQDVGR / BxAQDVGR)"
+			(at 0 0 0)
+				(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "current sensor hall isolated TMCS1126"
+			(at 0 0 0)
+				(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_fp_filters" "*TMCS1126*DVG*"
+			(at 0 0 0)
+				(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "TMCS1126_0_1"
+			(rectangle (start -10.16 7.62) (end 10.16 -7.62)
+				(stroke (width 0.254) (type default)) (fill (type background)))
+			(polyline (pts (xy -3.81 7.62) (xy -3.81 -7.62))
+				(stroke (width 0.254) (type dash)) (fill (type none)))
+			(text "ISO" (at -3.81 0 900) (effects (font (size 1.016 1.016))))
+		)
+		(symbol "TMCS1126_1_1"
+			(pin passive line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "IN+" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "IN-" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line
+				(at 12.7 5.08 180)
+				(length 2.54)
+				(name "VS" (effects (font (size 1.27 1.27))))
+				(number "4" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at 12.7 2.54 180)
+				(length 2.54)
+				(name "VOUT" (effects (font (size 1.27 1.27))))
+				(number "6" (effects (font (size 1.27 1.27))))
+			)
+			(pin output line
+				(at 12.7 0 180)
+				(length 2.54)
+				(name "VREF" (effects (font (size 1.27 1.27))))
+				(number "7" (effects (font (size 1.27 1.27))))
+			)
+			(pin input line
+				(at 12.7 -2.54 180)
+				(length 2.54)
+				(name "VOC" (effects (font (size 1.27 1.27))))
+				(number "5" (effects (font (size 1.27 1.27))))
+			)
+			(pin open_collector line
+				(at 12.7 -5.08 180)
+				(length 2.54)
+				(name "~{OC}" (effects (font (size 1.27 1.27))))
+				(number "3" (effects (font (size 1.27 1.27))))
+			)
+			(pin power_in line
+				(at -1.27 -10.16 90)
+				(length 2.54)
+				(name "GND" (effects (font (size 1.27 1.27))))
+				(number "9" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line
+				(at 1.27 -10.16 90)
+				(length 2.54)
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "8" (effects (font (size 1.27 1.27))))
+			)
+			(pin no_connect line
+				(at 3.81 -10.16 90)
+				(length 2.54)
+				(name "NC" (effects (font (size 1.27 1.27))))
+				(number "10" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(embedded_fonts no)
+	)
+)

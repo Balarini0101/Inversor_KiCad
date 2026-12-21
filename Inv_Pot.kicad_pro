@@ -488,16 +488,94 @@
         "wire_width": 2
       },
       {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "GLV",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)"
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
       },
       {
-        "name": "TS",
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "TS_DIV",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "TS_HS",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)"
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "TS_HVP",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "TS_LS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
       }
     ],
     "meta": {
@@ -507,16 +585,44 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "TS",
+        "netclass": "TS_HVP",
         "pattern": "HV+"
       },
       {
-        "netclass": "TS",
+        "netclass": "TS_LS",
         "pattern": "HV-"
       },
       {
-        "netclass": "TS",
-        "pattern": "PHASE"
+        "netclass": "TS_LS",
+        "pattern": "*_LS"
+      },
+      {
+        "netclass": "TS_LS",
+        "pattern": "/U_Chaveamento/*_L"
+      },
+      {
+        "netclass": "TS_LS",
+        "pattern": "/U_Leitor_De_Tensão/*"
+      },
+      {
+        "netclass": "TS_HS",
+        "pattern": "*_HS"
+      },
+      {
+        "netclass": "TS_HS",
+        "pattern": "/U_Chaveamento/*_H"
+      },
+      {
+        "netclass": "TS_HS",
+        "pattern": "/PHASE_*"
+      },
+      {
+        "netclass": "TS_DIV",
+        "pattern": "Net-(R8-Pad1)"
+      },
+      {
+        "netclass": "TS_DIV",
+        "pattern": "Net-(R10-Pad*)"
       },
       {
         "netclass": "GLV",
@@ -528,19 +634,47 @@
       },
       {
         "netclass": "GLV",
+        "pattern": "5V_GLV"
+      },
+      {
+        "netclass": "GLV",
         "pattern": "+3.3V"
       },
       {
         "netclass": "GLV",
-        "pattern": "PWM_H"
+        "pattern": "/PWM_*"
       },
       {
         "netclass": "GLV",
-        "pattern": "PWM_L"
+        "pattern": "/STGAP_EN"
       },
       {
         "netclass": "GLV",
-        "pattern": "STGAP_EN"
+        "pattern": "/OC_N"
+      },
+      {
+        "netclass": "GLV",
+        "pattern": "/I_*"
+      },
+      {
+        "netclass": "GLV",
+        "pattern": "/U_Conector_Entrada/*"
+      },
+      {
+        "netclass": "GLV",
+        "pattern": "Net-(C14-*"
+      },
+      {
+        "netclass": "GLV",
+        "pattern": "Net-(Fonte Isolada*"
+      },
+      {
+        "netclass": "GLV",
+        "pattern": "Net-(IC1-*"
+      },
+      {
+        "netclass": "GLV",
+        "pattern": "Net-(U3-*"
       }
     ]
   },
@@ -1277,6 +1411,10 @@
     [
       "c70b1c09-cc3d-4c4f-9433-9b4a75f382b0",
       "U_Leitor_De_Tensão"
+    ],
+    [
+      "9a8bdef7-0e82-4ac1-be9f-f6ddc854231d",
+      "U_Sensor_Corrente"
     ],
     [
       "ee9a39f4-71fa-4653-b631-5040056fd01c",

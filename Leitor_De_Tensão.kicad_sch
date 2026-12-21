@@ -5,7 +5,7 @@
 	(uuid "64ff8b20-ba08-414d-a748-f6c17cbbbfb7")
 	(paper "A3")
 	(lib_symbols
-		(symbol "*:U_Leitor_De_Tensão_0_ACPL-C87B-000E_*"
+		(symbol "Inversor_Importados:ACPL-C87B"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -61,7 +61,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_0_ACPL-C87B-000E_*_1_0"
+			(symbol "ACPL-C87B_1_0"
 				(rectangle
 					(start 25.4 2.54)
 					(end 5.08 -10.16)
@@ -221,7 +221,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Leitor_De_Tensão_0_Capacitor_Non-Polarized_Altium Content Vault"
+		(symbol "Inversor_Importados:Capacitor_7"
 			(pin_numbers
 				(hide yes)
 			)
@@ -283,7 +283,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_0_Capacitor_Non-Polarized_Altium Content Vault_1_0"
+			(symbol "Capacitor_7_1_0"
 				(polyline
 					(pts
 						(xy 2.54 0) (xy 3.302 0)
@@ -371,7 +371,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Leitor_De_Tensão_0_PM-REG-7805-SIL3_Altium Content Vault"
+		(symbol "Inversor_Importados:L78L05ABUTR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -427,7 +427,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_0_PM-REG-7805-SIL3_Altium Content Vault_1_0"
+			(symbol "L78L05ABUTR_1_0"
 				(rectangle
 					(start 15.24 0)
 					(end 0 -7.62)
@@ -485,7 +485,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 20.32 -2.54 180)
 					(length 5.08)
 					(name "VOUT"
@@ -506,7 +506,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault"
+		(symbol "Inversor_Importados:Resistor_2"
 			(pin_numbers
 				(hide yes)
 			)
@@ -568,7 +568,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault_1_0"
+			(symbol "Resistor_2_1_0"
 				(rectangle
 					(start 1.016 7.62)
 					(end -1.016 2.54)
@@ -619,7 +619,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Altium Content Vault:U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault"
+		(symbol "Inversor_Importados:Capacitor_8"
 			(pin_numbers
 				(hide yes)
 			)
@@ -681,7 +681,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault_1_0"
+			(symbol "Capacitor_8_1_0"
 				(polyline
 					(pts
 						(xy 0 -2.54) (xy 0 -3.302)
@@ -962,6 +962,147 @@
 					(length 0)
 					(hide yes)
 					(name "5V_GLV"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Inv_Pot-altium-import:GND_LS_POWER_GROUND"
+			(power)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND_LS"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "O símbolo de energia cria um rótulo global com o nome 'GND_LS'"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "power-flag"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_LS_POWER_GROUND_0_0"
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 0)
+					(length 0)
+					(hide yes)
+					(name "GND_LS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1330,7 +1471,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "U_Leitor_De_Tensão_0_Capacitor_Non-Polarized_Altium Content Vault_1"
+		(symbol "Inversor_Importados:Capacitor_9"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1392,7 +1533,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_0_Capacitor_Non-Polarized_Altium Content Vault_1_1_0"
+			(symbol "Capacitor_9_1_0"
 				(polyline
 					(pts
 						(xy 2.54 0) (xy 3.302 0)
@@ -1480,7 +1621,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault_1"
+		(symbol "Inversor_Importados:Resistor_3"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1542,7 +1683,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault_1_1_0"
+			(symbol "Resistor_3_1_0"
 				(rectangle
 					(start 1.016 7.62)
 					(end -1.016 2.54)
@@ -1593,7 +1734,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault_1"
+		(symbol "Inversor_Importados:Capacitor_4"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1655,7 +1796,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault_1_1_0"
+			(symbol "Capacitor_4_1_0"
 				(polyline
 					(pts
 						(xy 0 -2.54) (xy 0 -3.302)
@@ -1923,50 +2064,6 @@
 			)
 		)
 		(uuid "c6c6e75e-abba-4a84-8744-fcb5dc96acde")
-	)
-	(text_box "Capacitores C20, C21, C22, C23 (Bypass): Fabricante recomenda tântalo e perto do AmpOp."
-		(exclude_from_sim no)
-		(at 129.54 43.0022 0)
-		(size -12.7 12.7)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left top)
-		)
-		(uuid "37118732-e658-474b-b2ea-841729bc0c35")
-	)
-	(text_box "Amp. Op isolado com saida em par diferencial, leitura de 0-2V."
-		(exclude_from_sim no)
-		(at 160.02 124.2822 0)
-		(size -12.7 12.7)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left top)
-		)
-		(uuid "47bd5299-8a8e-4f29-8999-e865578de51d")
 	)
 	(junction
 		(at 195.58 58.42)
@@ -2537,7 +2634,7 @@
 		)
 	)
 	(symbol
-		(lib_id "*:U_Leitor_De_Tensão_0_ACPL-C87B-000E_*")
+		(lib_id "Inversor_Importados:ACPL-C87B")
 		(at 139.7 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2704,7 +2801,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Inv_Pot-altium-import:HV-_POWER_GROUND")
+		(lib_id "Inv_Pot-altium-import:GND_LS_POWER_GROUND")
 		(at 129.54 175.26 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2721,7 +2818,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "HV-"
+		(property "Value" "GND_LS"
 			(at 129.54 181.61 0)
 			(effects
 				(font
@@ -2766,7 +2863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor_2")
 		(at 25.4 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2810,8 +2907,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1206 680K 0.1%, CPF1206B680KE1"
+		(property "Description" "Resistor 680kΩ 0.1% 25ppm thin film 1206 - divisor HV"
 			(at 25.4 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 27.94 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CPF1206B680KE1"
+			(at 27.94 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2897,7 +3012,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor_2")
 		(at 25.4 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2941,8 +3056,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1206 680K 0.1%, CPF1206B680KE1"
+		(property "Description" "Resistor 680kΩ 0.1% 25ppm thin film 1206 - divisor HV"
 			(at 25.4 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 27.94 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CPF1206B680KE1"
+			(at 27.94 139.7 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2966,7 +3099,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Inv_Pot-altium-import:HV-_POWER_GROUND")
+		(lib_id "Inv_Pot-altium-import:GND_LS_POWER_GROUND")
 		(at 53.34 76.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2983,7 +3116,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "HV-"
+		(property "Value" "GND_LS"
 			(at 53.34 82.55 0)
 			(effects
 				(font
@@ -3028,7 +3161,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Inv_Pot-altium-import:HV-_POWER_GROUND")
+		(lib_id "Inv_Pot-altium-import:GND_LS_POWER_GROUND")
 		(at 116.84 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3045,7 +3178,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "HV-"
+		(property "Value" "GND_LS"
 			(at 116.84 85.09 0)
 			(effects
 				(font
@@ -3090,7 +3223,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_0_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_7")
 		(at 60.96 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3107,7 +3240,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF 50V"
 			(at 64.77 73.66 0)
 			(effects
 				(font
@@ -3134,7 +3267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "WCAP-CSGP 0805 (2012Metric) Ceramic Capacitor 0.079Lx0.049W 2.00mmx1.25mm X7R ±10% 0.22muF"
+		(property "Description" "MLCC 100nF ±10% 50V X7R 0805"
 			(at 60.96 71.12 0)
 			(effects
 				(font
@@ -3143,173 +3276,21 @@
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "10V"
-			(at 60.452 66.04 0)
+		(property "Manufacturer" "Murata"
+			(at 64.77 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (IMPERIAL)" "0805"
-			(at 60.452 66.04 0)
+		(property "MPN" "GRM21BR71H104KA01L"
+			(at 64.77 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "2mm"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (METRIC)" "2012"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "220nF"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.25mm"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "10V"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "0805"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.25mm"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "2.3GΩ"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.3462mm"
-			(at 60.452 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -3329,8 +3310,7 @@
 		)
 	)
 	(symbol
-		(lib_name "U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault_1")
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor_3")
 		(at 25.4 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3347,7 +3327,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "20K"
+		(property "Value" "10K"
 			(at 27.94 154.94 90)
 			(effects
 				(font
@@ -3356,7 +3336,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 25.4 160.02 0)
 			(effects
 				(font
@@ -3374,8 +3354,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, 20K, 0.25W, Thick Film, 1206 Rohs Compliant: Yes"
+		(property "Description" "Resistor 10kΩ 0.1% 25ppm thin film 1206 - divisor HV"
 			(at 25.4 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 27.94 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CPF1206B10KE1"
+			(at 27.94 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3399,7 +3397,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Inv_Pot-altium-import:HV-_POWER_GROUND")
+		(lib_id "Inv_Pot-altium-import:GND_LS_POWER_GROUND")
 		(at 25.4 172.72 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3416,7 +3414,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "HV-"
+		(property "Value" "GND_LS"
 			(at 25.4 179.07 0)
 			(effects
 				(font
@@ -3461,8 +3459,7 @@
 		)
 	)
 	(symbol
-		(lib_name "U_Leitor_De_Tensão_0_Capacitor_Non-Polarized_Altium Content Vault_1")
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_0_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_9")
 		(at 35.56 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3479,7 +3476,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "4.7µF 50V"
 			(at 39.37 73.66 0)
 			(effects
 				(font
@@ -3488,7 +3485,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 35.56 71.12 0)
 			(effects
 				(font
@@ -3506,7 +3503,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "WCAP-CSGP 1206 (3216Metric) Ceramic Capacitor 0.126Lx0.063W 3.20mmx1.60mm X7R ±10% 0.15muF"
+		(property "Description" "MLCC 4.7µF ±10% 50V X7R 1206 (WCAP-CSGP)"
 			(at 35.56 71.12 0)
 			(effects
 				(font
@@ -3515,173 +3512,21 @@
 				(hide yes)
 			)
 		)
-		(property "WIDTH" "1.6mm"
-			(at 35.052 66.04 0)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 39.37 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 35.052 66.04 0)
+		(property "MPN" "885012208094"
+			(at 39.37 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "3.3GΩ"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "VOLTAGE RATING" "16V"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.0414mm"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "16V"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "150nF"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "950µm"
-			(at 35.052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -3701,8 +3546,7 @@
 		)
 	)
 	(symbol
-		(lib_name "U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault_1")
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_4")
 		(at 38.1 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3719,7 +3563,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012208094"
+		(property "Value" "100pF 50V"
 			(at 35.56 156.21 90)
 			(effects
 				(font
@@ -3729,7 +3573,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 38.1 152.4 0)
 			(effects
 				(font
@@ -3747,7 +3591,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "4.7μF ±10% 50V Ceramic Capacitor X7R 1206 (3216 Metric)"
+		(property "Description" "MLCC 100pF ±5% 50V C0G 0805 - filtro de entrada do ACPL-C87B"
 			(at 38.1 152.4 0)
 			(effects
 				(font
@@ -3756,192 +3600,21 @@
 				(hide yes)
 			)
 		)
-		(property "CASE CODE (METRIC)" "3216"
-			(at 35.814 151.892 0)
+		(property "Manufacturer" "Murata"
+			(at 35.56 156.21 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "VOLTAGE RATING" "50V"
-			(at 35.814 151.892 0)
+		(property "MPN" "GRM2165C1H101JA01D"
+			(at 35.56 156.21 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "REACH SVHC" "Unknown"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MATERIAL" "Ceramic"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "20MΩ"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "125°C"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "THICKNESS" "1.905mm"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "100pF"
-			(at 40.386 159.766 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING (DC)" "50V"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "DIELECTRIC" "X7R"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LENGTH" "3.2mm"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE CODE (IMPERIAL)" "1206"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "TOLERANCE" "10%"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MOUNT" "Surface Mount"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CASE/PACKAGE" "1206"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 35.814 151.892 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -3961,7 +3634,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_8")
 		(at 195.58 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3978,7 +3651,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012108022"
+		(property "Value" "100nF 50V"
 			(at 193.04 74.93 90)
 			(effects
 				(font
@@ -4006,7 +3679,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Cap, 10Uf, 10V, Mlcc, 1206 Rohs Compliant: Yes"
+		(property "Description" "MLCC 100nF ±10% 50V X7R 0805"
 			(at 195.58 71.12 0)
 			(effects
 				(font
@@ -4015,92 +3688,21 @@
 				(hide yes)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 193.294 70.612 0)
+		(property "Manufacturer" "Murata"
+			(at 193.04 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "LENGTH" "3.2mm"
-			(at 193.294 70.612 0)
+		(property "MPN" "GRM21BR71H104KA01L"
+			(at 193.04 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 193.294 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 193.294 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "5MΩ"
-			(at 193.294 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 193.294 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 193.294 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "0.1µF"
-			(at 198.12 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "50V"
-			(at 193.294 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
@@ -4182,7 +3784,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_0_PM-REG-7805-SIL3_Altium Content Vault")
+		(lib_id "Inversor_Importados:L78L05ABUTR")
 		(at 45.72 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4208,7 +3810,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Inverter_Footprints:LDK320ADU30R"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
 			(at 45.72 55.88 0)
 			(effects
 				(font
@@ -4396,7 +3998,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor_2")
 		(at 25.4 114.3 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4440,8 +4042,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1206 680K 0.1%, CPF1206B680KE1"
+		(property "Description" "Resistor 680kΩ 0.1% 25ppm thin film 1206 - divisor HV"
 			(at 25.4 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 27.94 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CPF1206B680KE1"
+			(at 27.94 109.22 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4465,7 +4085,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_1_WRIS-RSKS_Altium Content Vault")
+		(lib_id "Inversor_Importados:Resistor_2")
 		(at 25.4 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4509,8 +4129,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1206 680K 0.1%, CPF1206B680KE1"
+		(property "Description" "Resistor 680kΩ 0.1% 25ppm thin film 1206 - divisor HV"
 			(at 25.4 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 27.94 119.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CPF1206B680KE1"
+			(at 27.94 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4596,7 +4234,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Altium Content Vault:U_Leitor_De_Tensão_3_Capacitor_Non-Polarized_Altium Content Vault")
+		(lib_id "Inversor_Importados:Capacitor_8")
 		(at 116.84 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4613,7 +4251,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "885012108022"
+		(property "Value" "100nF 50V"
 			(at 114.3 74.93 90)
 			(effects
 				(font
@@ -4641,7 +4279,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Cap, 10Uf, 10V, Mlcc, 1206 Rohs Compliant: Yes"
+		(property "Description" "MLCC 100nF ±10% 50V X7R 0805"
 			(at 116.84 71.12 0)
 			(effects
 				(font
@@ -4650,92 +4288,21 @@
 				(hide yes)
 			)
 		)
-		(property "MIN OPERATING TEMPERATURE" "-55°C"
-			(at 114.554 70.612 0)
+		(property "Manufacturer" "Murata"
+			(at 114.3 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
-		(property "LENGTH" "3.2mm"
-			(at 114.554 70.612 0)
+		(property "MPN" "GRM21BR71H104KA01L"
+			(at 114.3 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "WIDTH" "1.6mm"
-			(at 114.554 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "ROHS" "Compliant"
-			(at 114.554 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "INSULATION RESISTANCE" "5MΩ"
-			(at 114.554 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MAX OPERATING TEMPERATURE" "85°C"
-			(at 114.554 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "HEIGHT" "1.6mm"
-			(at 114.554 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CAPACITANCE" "0.1µF"
-			(at 119.38 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "VOLTAGE RATING" "50V"
-			(at 114.554 70.612 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 				(hide yes)
 			)
 		)
